@@ -1,0 +1,2401 @@
+customer_id,signup_date,age,region,contract,internet_service,paperless_billing,tenure_months,support_calls,monthly_charges,total_charges,churn
+C100000,2022-06-30,55.0,Region 16,One year,Fiber,Yes,30.0,2,56.42,"$1,645.39",No
+C100001,2022-06-28,55.0,Region 15,One year,Fiber,No,30.0,0,69.48,"$2,147.64",No
+C100002,2021-04-09,34.0,Region 03,two year,No internet,No,44.0,0,24.15,$986.85,No
+C100003,2023-09-19,42.0,Region 07,Two year,No internet,No,15.0,0,33.88,$540.39,Yes
+C100004,2022-05-11,37.0,Region 08,One year,DSL,Yes,31.0,0,49.39,"$1,395.72",No
+C100005,2022-12-13,88.0,Region 14,One year,No internet,Yes,24.0,3,21.16,$480.17,No
+C100006,2023-12-29,40.0,Region 02,Month-to-month,No internet,No,12.0,0,22.69,$238.88,No
+C100007,2023-08-19,47.0,Region 14,Two year,DSL,Yes,16.0,3,44.64,$737.82,No
+C100008,2022-12-08,36.0,Region 13,One year,No internet,No,24.0,2,19.08,$449.90,No
+C100009,2023-12-18,43.0,Region 13,Month-to-month,DSL,Yes,12.0,2,52.14,$637.60,No
+C100010,2023-01-16,61.0,Region 04,Month-to-month,Fiber,Yes,23.0,4,49.11,"$1,187.02",Yes
+C100011,2020-05-19,51.0,Region 08,Month-to-month,Fiber,No,55.0,1,55.65,"$2,916.67",No
+C100012,2023-04-11,40.0,Region 04,Month-to-month,Fiber,Yes,20.0,2,68.16,"$1,430.99",No
+C100013,2022-09-12,62.0,Region 16,One year,Fiber,No,27.0,1,77.35,"$2,005.17",No
+C100014,2023-03-14,64.0,Region 15,Two year,No internet,Yes,21.0,1,20.59,$469.31,No
+C100015,2024-04-08,65.0,Region 03,Month-to-month,Fiber,No,8.0,2,61.81,$497.00,No
+C100016,2018-12-14,27.0,Region 09,Two year,No internet,No,72.0,2,17.36,"$1,267.61",No
+C100017,2021-11-18,31.0,Region 18,One year,Fiber,Yes,37.0,0,53.55,"$2,093.96",No
+C100018,2024-08-04,33.0,Region 13,Month-to-month,Fiber,Yes,4.0,4,67.29,$269.52,Yes
+C100019,2022-11-16,45.0,Region 03,One year,Fiber,Yes,25.0,3,73.49,"$1,800.30",No
+C100020,2023-11-22,65.0,Region 04,One year,DSL,Yes,13.0,1,50.84,$677.80,No
+C100021,2024-02-08,29.0,Region 18,Month-to-month,Fiber,Yes,10.0,3,69.05,$739.15,Yes
+C100022,2022-11-20,55.0,Region 14,Month-to-month,Fiber,Yes,25.0,2,74.57,"$1,614.94",Yes
+C100023,2023-09-27,57.0,Region 17,Month-to-month,No internet,Yes,15.0,1,18.58,$278.49,No
+C100024,2021-05-25,54.0,Region 15,Two year,No internet,Yes,43.0,1,24.54,"$1,039.47",No
+C100025,2024-01-23,36.0,Region 12,Month-to-month,Fiber,Yes,11.0,1,65.93,$698.76,Yes
+C100026,2023-09-30,51.0,Region 11,One year,DSL,Yes,15.0,1,37.24,$535.48,No
+C100027,2024-04-01,,Region 02,One year,DSL,No,9.0,1,42.73,N/A,No
+C100028,2023-01-23,48.0,Region 17,Month-to-month,DSL,No,23.0,1,44.51,"$1,033.33",Yes
+C100029,2023-06-16,30.0,Region 04,Month-to-month,DSL,No,18.0,0,57.02,"$1,057.49",No
+C100030,2022-07-23,77.0,Region 17,One year,DSL,Yes,29.0,2,47.29,"$1,336.20",Yes
+C100031,2024-04-17,50.0,Region 10,Month-to-month,DSL,No,8.0,1,46.26,$373.27,No
+C100032,2023-08-29,36.0,Region 15,Month-to-month,Fiber,Yes,16.0,3,76.25,"$1,221.61",No
+C100033,2021-08-16,47.0,Region 04,Two year,Fiber,No,40.0,1,52.93,N/A,No
+C100034,2022-08-21,42.0,Region 05,month-to-month,DSL,Yes,28.0,2,32.35,$912.53,Yes
+C100035,2023-06-15,30.0,Region 16,Month-to-month,DSL,No,18.0,1,44.78,$849.54,No
+C100036,2021-08-21,39.0,Region 11,One year,DSL,No,40.0,0,48.92,"$1,984.86",No
+C100037,2021-04-22,57.0,Region 03,Month-to-month,Fiber,Yes,44.0,2,67.35,"$2,942.37",Yes
+C100038,2024-07-16,42.0,Region 04,Month-to-month,No internet,Yes,5.0,1,24.2,$122.60,No
+C100039,2023-08-10,,Region 07,Month-to-month,DSL,Yes,16.0,1,47.88,$822.42,No
+C100040,2022-10-01,18.0,Region 15,One year,Fiber,Yes,27.0,1,45.99,"$1,109.85",No
+C100041,2024-04-27,56.0,Region 11,Month-to-month,DSL,Yes,8.0,3,44.19,$336.25,Yes
+C100042,2021-10-21,67.0,Region 16,Month-to-month,Fiber,Yes,38.0,1,56.77,"$2,205.53",Yes
+C100043,2023-01-31,41.0,Region 13,Month-to-month,Fiber,Yes,23.0,1,71.75,"$1,653.44",No
+C100044,2022-03-11,53.0,Region 16,Month-to-month,Fiber,No,33.0,0,71.24,"$2,135.65",No
+C100045,2022-08-04,56.0,Region 11,Month-to-month,Fiber,No,28.0,2,56.44,"$1,656.86",No
+C100046,2023-05-05,44.0,Region 07,Month-to-month,Fiber,Yes,19.0,0,61.67,"$1,114.35",No
+C100047,2024-10-22,52.0,Region 04,Month-to-month,DSL,Yes,2.0,0,36.45,$71.26,No
+C100048,2022-12-28,39.0,Region 02,One year,DSL,No,24.0,3,58.74,"$1,380.58",No
+C100049,2022-06-10,43.0,Region 04,one year,DSL,No,30.0,1,48.36,"$1,403.66",No
+C100050,2021-05-12,55.0,Region 10,Month-to-month,Fiber,Yes,43.0,2,77.08,N/A,No
+C100051,2021-10-17,48.0,Region 18,Two year,Fiber,Yes,38.0,3,73.64,"$2,990.78",No
+C100052,2022-05-28,28.0,Region 12,Month-to-month,DSL,Yes,31.0,1,44.54,"$1,311.48",Yes
+C100053,2024-07-29,39.0,Region 17,One year,DSL,Yes,5.0,1,47.04,$238.68,No
+C100054,2023-03-05,68.0,Region 15,Month-to-month,Fiber,Yes,21.0,1,55.36,"$1,173.23",Yes
+C100055,2022-10-28,42.0,Region 08,Month-to-month,DSL,Yes,26.0,0,44.74,"$1,135.76",No
+C100056,2021-06-09,30.0,Region 18,One year,DSL,Yes,42.0,0,43.02,"$1,842.73",No
+C100057,2022-12-04,64.0,Region 15,Two year,No internet,Yes,24.0,3,15.0,$375.58,No
+C100058,2022-03-23,28.0,Region 09,Month-to-month,No internet,Yes,33.0,1,15.0,$462.07,No
+C100059,2021-10-12,55.0,Region 14,Month-to-month,Fiber,Yes,38.0,2,68.73,"$2,670.87",Yes
+C100060,2024-07-29,90.0,Region 12,One year,Fiber,Yes,5.0,0,57.39,$290.99,No
+C100061,2021-12-29,68.0,Region 09,Month-to-month,Fiber,Yes,36.0,2,38.09,"$1,327.30",Yes
+C100062,2024-02-18,50.0,Region 11,Month-to-month,No internet,Yes,10.0,2,16.77,$163.67,No
+C100063,2021-12-03,60.0,Region 18,One year,No internet,No,36.0,1,28.39,"$1,111.18",No
+C100064,2023-09-03,77.0,Region 18,One year,No internet,Yes,15.0,2,28.24,$397.84,No
+C100065,2022-02-19,51.0,Region 17,One year,Fiber,No,34.0,3,67.66,"$2,460.62",No
+C100066,2022-07-18,71.0,Region 05,Month-to-month,DSL,Yes,29.0,0,39.94,"$1,156.47",No
+C100067,2024-01-10,43.0,Region 16,Two year,Fiber,Yes,11.0,0,64.61,$709.84,No
+C100068,2024-03-01,18.0,Region 09,Two year,Fiber,Yes,10.0,2,68.07,$620.25,No
+C100069,2024-04-29,44.0,Region 04,One year,DSL,Yes,8.0,1,37.38,$293.69,No
+C100070,2019-11-26,38.0,Region 02,One year,No internet,Yes,61.0,2,15.0,$910.78,No
+C100071,2023-02-06,45.0,Region 01,Month-to-month,Fiber,Yes,22.0,2,58.62,"$1,223.44",No
+C100072,2023-07-28,56.0,Region 04,One year,DSL,Yes,17.0,3,42.94,$695.73,No
+C100073,2022-04-12,46.0,Region 09,Two year,DSL,Yes,32.0,3,42.88,"$1,421.92",No
+C100074,2024-04-28,51.0,Region 03,Two year,No internet,No,8.0,0,15.0,$118.93,No
+C100075,2023-10-13,78.0,Region 12,Month-to-month,Fiber,No,14.0,6,67.21,$908.98,Yes
+C100076,2024-01-27,40.0,Region 02,One year,DSL,Yes,11.0,1,45.66,$495.95,No
+C100077,2019-05-07,63.0,Region 03,Two year,DSL,No,67.0,3,51.1,"$3,783.31",No
+C100078,2022-10-08,41.0,Region 03,Month-to-month,DSL,Yes,26.0,0,33.33,$798.90,Yes
+C100079,2023-01-25,75.0,Region 12,One year,Fiber,Yes,23.0,1,75.57,"$1,712.20",No
+C100080,2023-05-17,66.0,Region 13,Month-to-month,DSL,No,19.0,2,26.36,$496.28,Yes
+C100081,2022-08-17,53.0,Region 16,Month-to-month,No internet,No,28.0,0,20.23,$531.44,No
+C100082,2021-10-08,43.0,Region 07,Month-to-month,DSL,Yes,38.0,0,48.9,"$1,920.95",No
+C100083,2022-09-08,57.0,Region 08,one year,Fiber,Yes,27.0,3,72.39,"$1,839.15",No
+C100084,2023-03-23,,Region 01,Month-to-month,No internet,Yes,21.0,1,24.57,$504.43,No
+C100085,2022-11-24,22.0,Region 05,Month-to-month,Fiber,Yes,25.0,1,80.86,"$1,977.87",Yes
+C100086,2022-09-24,41.0,Region 09,Two year,No internet,Yes,27.0,1,17.51,$438.74,No
+C100087,2021-06-04,27.0,Region 15,Month-to-month,No internet,Yes,42.0,0,15.0,$627.64,No
+C100088,2024-04-27,18.0,Region 15,One year,Fiber,No,8.0,1,44.58,$365.57,No
+C100089,2020-04-09,42.0,Region 18,Month-to-month,Fiber,No,56.0,2,61.1,"$3,475.31",Yes
+C100090,2022-10-27,69.0,Region 15,One year,DSL,No,26.0,0,42.21,"$1,092.61",No
+C100091,2024-04-18,29.0,Region 01,One year,Fiber,No,8.0,0,52.83,N/A,No
+C100092,2022-11-17,60.0,Region 16,One year,DSL,Yes,25.0,2,51.22,"$1,275.97",Yes
+C100093,2022-09-13,71.0,Region 12,One year,DSL,No,27.0,2,52.62,"$1,440.00",No
+C100094,2020-07-20,45.0,Region 03,One year,No internet,Yes,53.0,0,20.7,"$1,130.85",Yes
+C100095,2024-11-12,31.0,Region 13,Two year,Fiber,Yes,1.0,0,65.54,$68.16,No
+C100096,2024-07-08,46.0,Region 10,Two year,Fiber,No,5.0,2,54.08,$258.92,No
+C100097,2022-09-14,53.0,Region 15,Month-to-month,Fiber,Yes,27.0,1,68.33,"$1,799.78",No
+C100098,2024-03-19,18.0,Region 04,Month-to-month,DSL,No,9.0,1,53.78,N/A,No
+C100099,2018-12-13,63.0,Region 11,Month-to-month,Fiber,Yes,72.0,0,61.39,"$4,309.61",No
+C100100,2022-06-01,58.0,Region 11,Two year,DSL,Yes,31.0,0,42.17,"$1,323.36",No
+C100101,2023-01-16,37.0,Region 01,Month-to-month,DSL,Yes,23.0,2,35.99,$856.69,No
+C100102,2018-12-10,54.0,Region 06,Month-to-month,Fiber,Yes,72.0,3,69.13,"$4,794.34",Yes
+C100103,2023-06-24,41.0,Region 06,Two year,DSL,No,18.0,1,37.24,N/A,No
+C100104,2023-11-21,58.0,Region 10,Month-to-month,Fiber,Yes,13.0,0,67.13,$920.50,No
+C100105,2023-09-29,44.0,Region 07,Month-to-month,Fiber,Yes,15.0,2,55.71,$773.06,Yes
+C100106,2024-04-07,50.0,Region 06,One year,No internet,Yes,8.0,1,16.13,N/A,Yes
+C100107,2023-04-16,54.0,Region 12,Month-to-month,Fiber,Yes,20.0,3,67.64,"$1,397.30",Yes
+C100108,2022-12-26,53.0,Region 14,Month-to-month,Fiber,Yes,24.0,3,62.28,"$1,476.20",No
+C100109,2021-08-11,28.0,Region 08,One year,DSL,Yes,40.0,0,44.94,"$1,904.29",No
+C100110,2023-03-26,36.0,Region 02,Month-to-month,DSL,Yes,21.0,1,41.01,$805.27,Yes
+C100111,2023-10-01,,Region 04,Month-to-month,No internet,Yes,15.0,0,15.0,$230.23,No
+C100112,2022-02-23,34.0,Region 07,One year,Fiber,Yes,34.0,2,71.45,"$2,391.94",No
+C100113,2023-12-07,60.0,Region 06,Two year,DSL,Yes,12.0,1,29.35,$362.13,No
+C100114,2022-05-22,22.0,Region 09,One year,Fiber,No,31.0,2,61.37,"$1,906.68",No
+C100115,2022-08-13,43.0,Region 01,One year,Fiber,Yes,28.0,2,69.65,"$2,043.93",No
+C100116,2021-08-15,53.0,Region 15,One year,Fiber,No,40.0,1,61.91,"$2,448.67",No
+C100117,2024-04-27,22.0,Region 07,Month-to-month,DSL,Yes,8.0,1,47.09,$377.75,No
+C100118,2023-04-20,25.0,Region 01,Two year,Fiber,No,20.0,1,55.46,"$1,168.06",No
+C100119,2024-07-31,50.0,Region 12,One year,DSL,No,5.0,2,48.73,$251.27,Yes
+C100120,2023-10-30,24.0,Region 13,Month-to-month,No internet,No,14.0,4,29.79,$406.61,No
+C100121,2021-12-04,55.0,Region 08,Month-to-month,Fiber,Yes,36.0,1,66.17,"$2,268.44",No
+C100122,2022-06-05,54.0,Region 17,Month-to-month,DSL,No,30.0,0,33.93,$963.66,Yes
+C100123,2023-02-27,60.0,Region 10,Month-to-month,DSL,No,22.0,2,38.47,$882.20,No
+C100124,2023-12-17,52.0,Region 13,One year,DSL,Yes,12.0,1,57.45,$706.28,No
+C100125,2023-08-29,33.0,Region 16,Two year,No internet,Yes,16.0,0,25.27,$382.76,No
+C100126,2022-11-07,68.0,Region 10,Two year,Fiber,No,25.0,5,61.54,"$1,394.35",Yes
+C100127,2023-05-08,56.0,Region 05,One year,DSL,Yes,19.0,1,40.57,$790.25,No
+C100128,2021-12-14,,Region 16,Month-to-month,No internet,No,36.0,1,21.14,$766.59,No
+C100129,2024-03-18,48.0,Region 06,Two year,Fiber,No,9.0,1,64.89,$579.81,No
+C100130,2024-06-15,75.0,Region 17,Two year,DSL,Yes,6.0,1,51.09,$310.95,No
+C100131,2023-02-28,37.0,Region 07,One year,DSL,Yes,22.0,1,47.55,"$1,015.76",No
+C100132,2024-02-10,47.0,Region 17,Month-to-month,Fiber,Yes,10.0,0,69.08,$672.71,Yes
+C100133,2022-06-12,35.0,Region 10,Month-to-month,DSL,Yes,30.0,1,57.86,"$1,686.52",No
+C100134,2018-12-14,33.0,Region 03,Month-to-month,Fiber,Yes,72.0,3,61.68,"$4,558.89",Yes
+C100135,2023-12-13,52.0,Region 17,Two year,DSL,No,12.0,2,33.67,$421.10,No
+C100136,2023-01-28,36.0,Region 04,Two year,No internet,Yes,23.0,2,15.43,$372.34,No
+C100137,2021-12-01,68.0,Region 15,Month-to-month,Fiber,Yes,37.0,1,73.86,"$2,792.38",Yes
+C100138,2023-09-01,48.0,Region 15,One year,Fiber,Yes,16.0,2,65.11,"$1,007.29",No
+C100139,2022-03-22,29.0,Region 16,Two year,No internet,No,33.0,1,17.04,$536.28,No
+C100140,2022-04-10,,Region 17,Month-to-month,DSL,Yes,32.0,2,42.39,"$1,428.32",No
+C100141,2023-11-06,18.0,Region 02,Two year,Fiber,Yes,13.0,1,48.98,$616.89,No
+C100142,2023-05-10,50.0,Region 04,Two year,Fiber,Yes,19.0,2,64.46,"$1,262.65",No
+C100143,2021-01-13,59.0,Region 14,Month-to-month,No internet,Yes,47.0,3,15.0,$697.82,Yes
+C100144,2021-08-02,46.0,Region 07,Month-to-month,DSL,No,41.0,4,57.66,"$2,545.38",No
+C100145,2022-08-05,56.0,Region 06,Month-to-month,DSL,No,28.0,2,37.03,"$1,094.94",No
+C100146,2021-10-28,50.0,Region 05,Month-to-month,DSL,No,38.0,1,36.68,"$1,547.11",No
+C100147,2023-06-07,27.0,Region 09,Month-to-month,DSL,Yes,18.0,1,39.99,$691.21,Yes
+C100148,2023-04-02,38.0,Region 15,Two year,No internet,Yes,21.0,2,25.19,$523.10,No
+C100149,2023-11-15,52.0,Region 18,One year,No internet,Yes,13.0,1,15.0,$192.92,Yes
+C100150,2023-06-15,34.0,Region 15,Two year,Fiber,Yes,18.0,0,65.57,"$1,126.53",No
+C100151,2023-01-08,42.0,Region 06,Month-to-month,Fiber,No,23.0,1,56.56,"$1,375.86",No
+C100152,2021-03-29,38.0,Region 03,One year,No internet,Yes,45.0,3,39.05,"$1,726.11",No
+C100153,2019-12-09,45.0,Region 18,Two year,No internet,No,60.0,2,26.76,"$1,744.48",No
+C100154,2023-12-19,39.0,Region 02,Month-to-month,DSL,Yes,12.0,1,43.71,$516.73,No
+C100155,2023-03-13,69.0,Region 07,Month-to-month,Fiber,No,21.0,1,62.3,"$1,321.26",No
+C100156,2023-01-03,63.0,Region 14,Month-to-month,DSL,Yes,23.0,1,47.57,"$1,157.83",No
+C100157,2020-01-10,81.0,Region 11,Two year,DSL,Yes,59.0,1,32.94,"$2,016.49",No
+C100158,2023-10-16,40.0,Region 10,Two year,No internet,No,14.0,1,21.37,$295.72,Yes
+C100159,2023-07-26,43.0,Region 14,Month-to-month,No internet,Yes,17.0,1,32.15,$484.29,No
+C100160,2024-03-27,52.0,Region 01,Two year,DSL,No,9.0,1,32.77,$286.46,No
+C100161,2023-04-27,75.0,Region 14,One year,DSL,Yes,20.0,2,34.24,$711.50,No
+C100162,2021-03-30,43.0,Region 08,Month-to-month,Fiber,No,45.0,4,54.2,"$2,239.80",Yes
+C100163,2022-12-23,37.0,Region 18,One year,DSL,No,24.0,4,46.7,"$1,071.87",No
+C100164,2024-05-31,60.0,Region 18,Two year,DSL,Yes,7.0,0,40.06,$280.28,No
+C100165,2023-01-24,30.0,Region 14,Month-to-month,Fiber,Yes,23.0,1,65.94,"$1,550.34",No
+C100166,2019-07-03,,Region 14,Month-to-month,No internet,No,66.0,3,30.29,"$2,078.92",No
+C100167,2022-08-18,73.0,Region 03,Month-to-month,Fiber,Yes,28.0,1,67.93,"$2,040.06",Yes
+C100168,2021-12-16,32.0,Region 07,One year,No internet,Yes,36.0,0,16.86,N/A,No
+C100169,2023-09-11,54.0,Region 17,One year,No internet,Yes,15.0,1,29.06,$417.62,No
+C100170,2021-12-25,55.0,Region 13,One year,DSL,No,36.0,2,33.98,"$1,229.02",No
+C100171,2023-12-04,34.0,Region 12,Two year,DSL,No,12.0,1,40.48,$487.25,No
+C100172,2021-05-20,42.0,Region 06,Month-to-month,Fiber,Yes,43.0,1,71.5,"$2,965.42",Yes
+C100173,2024-08-04,61.0,Region 12,One year,No internet,No,4.0,3,19.51,$77.83,Yes
+C100174,2022-04-23,35.0,Region 12,One year,No internet,Yes,32.0,0,36.02,"$1,130.65",No
+C100175,2023-06-09,46.0,Region 12,Month-to-month,Fiber,No,18.0,1,52.22,$886.10,No
+C100176,2024-03-18,53.0,Region 12,Two year,DSL,No,9.0,1,36.43,$308.70,Yes
+C100177,2023-09-01,42.0,Region 14,Month-to-month,Fiber,Yes,16.0,3,64.83,"$1,033.90",Yes
+C100178,2021-01-07,41.0,Region 08,Two year,DSL,No,47.0,1,45.39,"$2,119.29",No
+C100179,2023-02-09,53.0,Region 15,Two year,Fiber,No,22.0,1,72.58,"$1,629.02",No
+C100180,2020-08-24,25.0,Region 16,Two year,Fiber,Yes,52.0,3,68.3,"$3,432.28",No
+C100181,2024-04-21,33.0,Region 12,Month-to-month,DSL,Yes,8.0,2,50.82,$383.82,No
+C100182,2021-08-28,25.0,Region 08,Month-to-month,Fiber,Yes,40.0,1,70.06,"$2,995.97",Yes
+C100183,2024-08-18,51.0,Region 02,One year,Fiber,Yes,4.0,4,55.93,$224.93,Yes
+C100184,2020-03-12,48.0,Region 11,Month-to-month,Fiber,No,57.0,0,62.57,"$3,483.23",No
+C100185,2024-04-18,48.0,Region 14,Month-to-month,DSL,Yes,8.0,1,40.88,$308.86,Yes
+C100186,2021-01-14,39.0,Region 09,Month-to-month,DSL,Yes,47.0,1,61.73,"$2,841.44",No
+C100187,2022-01-26,60.0,Region 18,Two year,Fiber,Yes,35.0,2,65.89,"$2,475.60",No
+C100188,2019-09-19,55.0,Region 09,One year,Fiber,Yes,63.0,3,73.4,"$4,537.07",No
+C100189,2021-02-14,25.0,Region 12,Two year,DSL,Yes,46.0,2,43.45,"$1,796.23",No
+C100190,2023-04-17,43.0,Region 02,Month-to-month,Fiber,Yes,20.0,2,66.98,"$1,370.83",Yes
+C100191,2020-09-26,61.0,Region 03,Month-to-month,No internet,No,51.0,1,24.51,"$1,242.76",No
+C100192,2023-12-14,23.0,Region 13,Two year,DSL,No,12.0,0,38.99,$474.40,No
+C100193,2021-08-30,26.0,Region 18,Month-to-month,Fiber,Yes,40.0,8,59.89,"$2,478.03",Yes
+C100194,2023-05-19,50.0,Region 09,month-to-month,Fiber,No,19.0,2,68.38,"$1,391.53",Yes
+C100195,2024-08-08,69.0,Region 12,Two year,No internet,No,4.0,2,23.69,$97.17,No
+C100196,2022-08-03,77.0,Region 07,One year,Fiber,Yes,28.0,2,73.83,"$1,948.02",No
+C100197,2021-10-01,73.0,Region 11,One year,No internet,No,39.0,0,15.73,$626.13,No
+C100198,2023-09-03,,Region 15,Two year,DSL,No,15.0,0,51.7,$740.72,No
+C100199,2022-01-08,50.0,Region 16,One year,DSL,Yes,35.0,1,53.2,"$1,806.88",No
+C100200,2022-06-01,55.0,Region 03,Month-to-month,Fiber,Yes,31.0,1,61.9,"$1,942.93",No
+C100201,2024-03-04,29.0,Region 09,Month-to-month,DSL,Yes,9.0,2,38.85,$372.92,Yes
+C100202,2021-08-26,21.0,Region 10,Month-to-month,DSL,Yes,40.0,2,39.22,"$1,554.34",No
+C100203,2023-06-24,35.0,Region 10,One year,No internet,No,18.0,0,23.03,$404.11,No
+C100204,2020-12-22,42.0,Region 05,Month-to-month,Fiber,No,48.0,5,48.45,"$2,126.85",Yes
+C100205,2023-11-17,50.0,Region 11,Month-to-month,No internet,No,13.0,1,31.28,$433.94,Yes
+C100206,2022-10-11,22.0,Region 12,Month-to-month,DSL,Yes,26.0,1,27.9,$763.43,Yes
+C100207,2022-12-22,46.0,Region 16,month-to-month,DSL,No,24.0,1,37.98,$951.44,No
+C100208,2021-12-21,39.0,Region 13,Two year,DSL,Yes,36.0,3,41.19,"$1,527.36",No
+C100209,2023-06-09,,Region 05,One year,DSL,No,18.0,0,44.46,$800.46,Yes
+C100210,2023-10-31,44.0,Region 15,Month-to-month,Fiber,Yes,14.0,3,58.9,$869.79,Yes
+C100211,2022-04-16,43.0,Region 10,One year,DSL,No,32.0,2,33.27,"$1,074.68",No
+C100212,2023-09-29,44.0,Region 12,Month-to-month,Fiber,Yes,15.0,2,61.42,$884.64,No
+C100213,2022-09-15,64.0,Region 18,Month-to-month,Fiber,No,27.0,4,78.0,"$2,162.92",Yes
+C100214,2023-11-05,78.0,Region 11,Two year,DSL,No,13.0,1,43.33,$569.65,No
+C100215,2022-12-04,37.0,Region 09,Month-to-month,No internet,No,24.0,0,27.67,$642.76,No
+C100216,2024-05-01,50.0,Region 06,Month-to-month,Fiber,No,8.0,3,56.73,$457.33,No
+C100217,2023-11-17,34.0,Region 16,Month-to-month,Fiber,Yes,13.0,0,68.87,$902.38,Yes
+C100218,2020-02-24,35.0,Region 16,Month-to-month,Fiber,Yes,58.0,2,78.0,"$4,695.49",Yes
+C100219,2022-06-26,38.0,Region 18,Month-to-month,Fiber,Yes,30.0,1,66.58,"$1,963.02",Yes
+C100220,2022-12-03,,Region 18,One year,DSL,No,24.0,1,36.48,$884.51,No
+C100221,2018-12-15,45.0,Region 17,Month-to-month,Fiber,No,72.0,0,73.95,"$5,802.14",No
+C100222,2023-05-25,79.0,Region 07,One year,DSL,No,19.0,1,55.22,"$1,012.76",No
+C100223,2023-08-26,44.0,Region 15,Month-to-month,Fiber,No,16.0,3,73.65,"$1,190.79",Yes
+C100224,2023-05-03,67.0,Region 01,Two year,Fiber,No,20.0,2,62.31,"$1,244.73",No
+C100225,2018-12-21,50.0,Region 09,Month-to-month,DSL,Yes,72.0,0,43.84,"$3,404.58",No
+C100226,2020-04-03,46.0,Region 01,Month-to-month,No internet,Yes,57.0,1,16.91,$892.48,No
+C100227,2022-11-12,71.0,Region 17,One year,DSL,No,25.0,1,40.78,$987.28,No
+C100228,2021-09-10,43.0,Region 16,Month-to-month,DSL,Yes,39.0,0,25.72,"$1,021.76",No
+C100229,2022-08-04,,Region 06,Two year,Fiber,No,28.0,1,69.76,"$2,024.59",No
+C100230,2023-05-31,33.0,Region 07,Month-to-month,Fiber,No,19.0,2,64.0,"$1,286.71",No
+C100231,2022-10-17,55.0,Region 14,Month-to-month,No internet,No,26.0,0,15.0,$378.08,No
+C100232,2024-01-04,29.0,Region 18,Month-to-month,DSL,No,11.0,0,49.92,$594.08,No
+C100233,2024-07-27,64.0,Region 07,Month-to-month,Fiber,No,5.0,1,51.47,$246.68,Yes
+C100234,2021-11-03,56.0,Region 11,One year,No internet,Yes,37.0,2,23.41,$834.48,No
+C100235,2022-07-16,48.0,Region 17,Month-to-month,No internet,Yes,29.0,1,25.46,$709.41,No
+C100236,2023-11-02,59.0,Region 14,Month-to-month,Fiber,Yes,13.0,1,76.15,N/A,Yes
+C100237,2022-02-21,21.0,Region 17,Month-to-month,DSL,Yes,34.0,0,32.43,"$1,093.99",No
+C100238,2022-05-13,44.0,Region 08,Month-to-month,DSL,Yes,31.0,2,43.3,"$1,326.69",Yes
+C100239,2023-03-01,64.0,Region 04,One year,Fiber,No,22.0,4,68.2,"$1,580.26",Yes
+C100240,2020-05-20,29.0,Region 07,One year,Fiber,No,55.0,1,57.47,"$3,114.87",No
+C100241,2024-01-13,70.0,Region 05,Two year,No internet,No,11.0,1,25.94,$317.73,No
+C100242,2022-10-23,54.0,Region 14,Two year,DSL,Yes,26.0,1,40.28,N/A,No
+C100243,2022-07-12,42.0,Region 14,Month-to-month,No internet,No,29.0,0,28.79,$910.61,No
+C100244,2023-07-29,27.0,Region 11,Month-to-month,No internet,No,17.0,0,20.92,$353.42,Yes
+C100245,2024-10-29,58.0,Region 07,Two year,DSL,No,2.0,0,52.83,$109.92,No
+C100246,2022-12-24,50.0,Region 10,Month-to-month,DSL,No,24.0,3,49.18,$995.02,Yes
+C100247,2018-12-31,20.0,Region 04,One year,Fiber,Yes,72.0,3,59.74,"$4,608.53",No
+C100248,2024-03-26,35.0,Region 14,Month-to-month,No internet,No,9.0,1,21.89,$190.77,Yes
+C100249,2020-10-06,54.0,Region 05,Month-to-month,Fiber,No,50.0,1,68.76,"$3,483.59",No
+C100250,2021-10-26,84.0,Region 17,Month-to-month,Fiber,Yes,38.0,0,67.9,"$2,659.88",No
+C100251,2022-08-23,36.0,Region 11,One year,No internet,No,28.0,1,27.87,$801.66,No
+C100252,2023-10-17,,Region 17,Two year,Fiber,No,14.0,0,68.88,$938.40,No
+C100253,2024-05-16,51.0,Region 16,Month-to-month,No internet,Yes,7.0,1,27.91,N/A,No
+C100254,2023-03-04,49.0,Region 11,Month-to-month,Fiber,Yes,21.0,2,59.39,"$1,182.46",Yes
+C100255,2022-09-01,50.0,Region 18,One year,Fiber,Yes,28.0,3,75.75,"$2,140.47",Yes
+C100256,2024-03-06,61.0,Region 18,Month-to-month,Fiber,No,9.0,0,68.98,$630.39,Yes
+C100257,2022-01-24,18.0,Region 05,One year,No internet,Yes,35.0,1,16.74,$634.15,No
+C100258,2019-08-30,,Region 06,One year,DSL,Yes,64.0,0,45.68,"$3,052.99",No
+C100259,2023-12-23,41.0,Region 17,One year,Fiber,No,12.0,1,57.35,$674.02,No
+C100260,2020-02-02,56.0,Region 15,Two year,DSL,Yes,59.0,3,39.42,"$2,440.33",No
+C100261,2023-09-25,,Region 02,One year,Fiber,No,15.0,0,71.99,"$1,007.54",No
+C100262,2021-12-05,21.0,Region 10,Month-to-month,No internet,No,36.0,1,28.08,"$1,004.72",No
+C100263,2024-05-30,51.0,Region 04,Month-to-month,Fiber,Yes,7.0,0,62.96,$426.52,No
+C100264,2019-01-01,30.0,Region 10,Month-to-month,Fiber,No,72.0,3,49.09,"$3,750.00",No
+C100265,2021-02-25,38.0,Region 05,One year,Fiber,Yes,46.0,1,56.92,"$2,667.38",No
+C100266,2021-02-23,53.0,Region 18,Month-to-month,No internet,Yes,46.0,2,25.56,"$1,129.31",No
+C100267,2021-08-14,57.0,Region 15,Month-to-month,Fiber,No,40.0,2,68.21,"$2,726.62",Yes
+C100268,2020-10-18,30.0,Region 13,Month-to-month,DSL,No,50.0,1,48.47,"$2,512.64",No
+C100269,2024-03-23,48.0,Region 04,Month-to-month,DSL,Yes,9.0,1,35.74,$324.13,No
+C100270,2020-07-23,,Region 06,Month-to-month,Fiber,Yes,53.0,3,62.24,"$3,470.80",No
+C100271,2023-09-07,71.0,Region 16,Two year,DSL,Yes,15.0,1,47.4,$711.78,No
+C100272,2024-07-28,31.0,Region 01,Month-to-month,DSL,No,5.0,2,48.88,$239.90,No
+C100273,2020-04-08,18.0,Region 01,One year,DSL,Yes,56.0,1,41.43,"$2,524.88",No
+C100274,2022-08-23,42.0,Region 14,Month-to-month,Fiber,No,28.0,0,63.2,"$1,736.08",No
+C100275,2022-08-03,,Region 17,Month-to-month,Fiber,Yes,28.0,1,67.66,"$1,841.11",Yes
+C100276,2021-04-12,,Region 05,month-to-month,Fiber,Yes,44.0,2,58.91,"$2,725.43",No
+C100277,2021-03-25,64.0,Region 08,Month-to-month,Fiber,No,45.0,3,57.0,"$2,578.12",Yes
+C100278,2022-09-07,47.0,Region 05,Month-to-month,Fiber,No,27.0,1,70.18,"$1,898.39",Yes
+C100279,2023-04-13,46.0,Region 08,One year,Fiber,Yes,20.0,2,65.6,"$1,350.13",No
+C100280,2020-12-04,52.0,Region 16,month-to-month,DSL,No,48.0,1,34.74,"$1,705.52",No
+C100281,2022-09-10,,Region 05,One year,DSL,No,27.0,1,54.45,"$1,430.39",No
+C100282,2022-05-09,52.0,Region 01,Month-to-month,No internet,Yes,31.0,1,32.33,$990.93,Yes
+C100283,2021-10-04,29.0,Region 17,Month-to-month,DSL,Yes,38.0,0,49.4,"$1,752.80",No
+C100284,2022-12-13,31.0,Region 09,One year,DSL,No,24.0,1,43.08,"$1,022.77",No
+C100285,2024-08-13,52.0,Region 04,Month-to-month,DSL,Yes,4.0,2,46.1,$188.86,Yes
+C100286,2023-04-01,45.0,Region 07,One year,Fiber,Yes,21.0,0,68.58,"$1,514.69",No
+C100287,2021-10-06,55.0,Region 08,Month-to-month,Fiber,Yes,38.0,2,61.07,"$2,305.84",No
+C100288,2021-03-23,51.0,Region 14,One year,Fiber,Yes,45.0,1,67.97,"$3,021.59",No
+C100289,2023-11-30,43.0,Region 14,Two year,DSL,Yes,13.0,4,38.22,$577.33,No
+C100290,2024-02-27,64.0,Region 08,One year,Fiber,No,10.0,0,64.15,$641.28,No
+C100291,2024-03-20,58.0,Region 07,Two year,Fiber,No,9.0,4,54.1,$460.59,No
+C100292,2024-11-08,60.0,Region 04,Two year,Fiber,No,1.0,0,60.39,$54.12,No
+C100293,2023-06-21,50.0,Region 02,One year,No internet,No,18.0,0,16.92,$302.14,No
+C100294,2024-07-13,44.0,Region 17,Month-to-month,Fiber,Yes,5.0,3,48.16,$243.50,Yes
+C100295,2023-09-30,61.0,Region 04,One year,Fiber,No,15.0,1,65.19,$975.22,No
+C100296,2022-05-14,53.0,Region 13,Month-to-month,No internet,No,31.0,0,22.31,$713.91,No
+C100297,2024-01-25,42.0,Region 09,Two year,No internet,Yes,11.0,1,25.37,$277.51,No
+C100298,2018-12-21,37.0,Region 12,Month-to-month,No internet,No,72.0,1,24.22,"$1,713.87",Yes
+C100299,2022-07-22,63.0,Region 05,One year,Fiber,Yes,29.0,0,65.01,"$2,024.59",No
+C100300,2023-01-19,63.0,Region 17,Two year,Fiber,Yes,23.0,1,55.21,N/A,Yes
+C100301,2024-06-26,57.0,Region 11,Month-to-month,Fiber,No,6.0,4,74.48,$448.32,Yes
+C100302,2018-12-13,18.0,Region 03,One year,No internet,Yes,72.0,0,17.61,"$1,237.99",No
+C100303,2022-12-24,47.0,Region 03,Month-to-month,DSL,Yes,24.0,0,30.2,$677.07,Yes
+C100304,2022-10-25,60.0,Region 07,Two year,Fiber,Yes,26.0,1,57.24,"$1,529.53",No
+C100305,2023-05-20,18.0,Region 13,One year,DSL,No,19.0,2,43.08,$838.72,No
+C100306,2021-09-29,,Region 18,Month-to-month,DSL,Yes,39.0,0,47.42,"$1,901.87",Yes
+C100307,2019-02-28,,Region 12,Month-to-month,Fiber,Yes,70.0,2,65.59,"$4,600.70",No
+C100308,2023-06-14,54.0,Region 05,Month-to-month,DSL,Yes,18.0,2,55.83,$964.34,No
+C100309,2024-01-13,42.0,Region 17,One year,No internet,Yes,11.0,1,15.0,$168.20,No
+C100310,2023-06-10,37.0,Region 07,Two year,DSL,Yes,18.0,1,42.81,$781.22,Yes
+C100311,2018-12-13,54.0,Region 14,Two year,Fiber,Yes,72.0,0,53.55,"$4,007.42",No
+C100312,2023-06-09,54.0,Region 16,Month-to-month,DSL,Yes,18.0,2,35.64,$664.92,Yes
+C100313,2024-09-23,32.0,Region 15,Month-to-month,DSL,Yes,3.0,2,52.69,$151.01,Yes
+C100314,2021-03-15,41.0,Region 16,Month-to-month,Fiber,Yes,45.0,1,64.88,"$2,914.67",No
+C100315,2023-08-09,60.0,Region 03,Month-to-month,Fiber,Yes,16.0,3,79.23,"$1,339.36",Yes
+C100316,2021-11-27,,Region 06,Month-to-month,Fiber,Yes,37.0,2,74.7,"$2,753.17",Yes
+C100317,2022-05-12,62.0,Region 03,Two year,Fiber,Yes,31.0,3,71.93,"$2,341.62",No
+C100318,2022-12-17,39.0,Region 08,Month-to-month,No internet,No,24.0,0,25.54,$567.67,No
+C100319,2023-12-24,25.0,Region 16,Two year,Fiber,Yes,12.0,2,58.62,$712.04,No
+C100320,2024-08-12,32.0,Region 06,One year,Fiber,Yes,4.0,5,60.22,$240.19,No
+C100321,2023-09-23,57.0,Region 10,two year,Fiber,No,15.0,4,62.65,$963.45,No
+C100322,2022-09-27,56.0,Region 12,One year,DSL,Yes,27.0,1,39.54,"$1,101.50",No
+C100323,2024-03-28,43.0,Region 01,Month-to-month,No internet,Yes,9.0,3,18.89,$162.35,Yes
+C100324,2023-07-29,41.0,Region 18,One year,DSL,Yes,17.0,0,59.26,$961.86,No
+C100325,2024-06-10,30.0,Region 14,One year,Fiber,Yes,6.0,3,67.89,$398.56,No
+C100326,2021-01-10,59.0,Region 09,Two year,No internet,No,47.0,1,17.43,$757.93,No
+C100327,2023-05-21,32.0,Region 14,Month-to-month,DSL,No,19.0,2,41.06,$784.34,Yes
+C100328,2022-09-04,,Region 18,Month-to-month,No internet,No,27.0,1,21.13,$544.39,No
+C100329,2024-10-30,59.0,Region 07,One year,DSL,Yes,2.0,0,55.72,$115.43,No
+C100330,2018-12-20,19.0,Region 10,Month-to-month,Fiber,Yes,72.0,4,66.02,"$4,693.20",Yes
+C100331,2020-09-16,39.0,Region 03,One year,Fiber,Yes,51.0,1,62.08,"$2,930.72",No
+C100332,2023-07-06,80.0,Region 05,Month-to-month,No internet,Yes,17.0,1,31.54,$497.23,Yes
+C100333,2021-07-08,28.0,Region 13,Two year,Fiber,Yes,41.0,2,62.35,"$2,594.15",No
+C100334,2023-09-03,58.0,Region 14,One year,Fiber,Yes,15.0,3,57.61,$836.32,No
+C100335,2024-01-11,37.0,Region 07,One year,DSL,Yes,11.0,1,40.19,$465.28,Yes
+C100336,2024-02-24,63.0,Region 11,One year,No internet,No,10.0,1,15.95,$158.13,No
+C100337,2024-03-24,69.0,Region 16,One year,Fiber,Yes,9.0,1,57.97,$485.15,No
+C100338,2022-08-13,56.0,Region 12,Month-to-month,DSL,Yes,28.0,1,46.41,"$1,256.22",No
+C100339,2024-01-13,43.0,Region 05,Month-to-month,No internet,No,11.0,2,33.19,$380.31,No
+C100340,2021-06-09,31.0,Region 10,One year,DSL,No,42.0,1,43.67,"$1,702.99",No
+C100341,2024-03-21,63.0,Region 01,Two year,DSL,Yes,9.0,1,31.37,$282.73,No
+C100342,2022-03-30,53.0,Region 15,Month-to-month,DSL,Yes,33.0,0,48.31,"$1,503.90",No
+C100343,2023-06-15,33.0,Region 18,Month-to-month,Fiber,Yes,18.0,1,70.1,"$1,262.95",Yes
+C100344,2023-12-11,47.0,Region 12,Two year,Fiber,Yes,12.0,1,59.0,$689.81,No
+C100345,2024-08-16,41.0,Region 13,One year,No internet,Yes,4.0,2,15.0,$55.07,No
+C100346,2023-09-24,,Region 04,Month-to-month,DSL,No,15.0,0,51.16,$756.74,No
+C100347,2023-09-19,48.0,Region 14,Month-to-month,Fiber,Yes,15.0,1,81.88,"$1,306.69",Yes
+C100348,2023-10-10,56.0,Region 03,Two year,DSL,Yes,14.0,0,41.23,$554.85,No
+C100349,2024-03-19,47.0,Region 15,Month-to-month,Fiber,Yes,9.0,1,81.1,$670.80,Yes
+C100350,2019-08-13,45.0,Region 14,One year,Fiber,Yes,64.0,2,77.88,"$4,893.79",No
+C100351,2023-10-06,21.0,Region 13,Month-to-month,Fiber,Yes,14.0,1,68.39,$977.90,No
+C100352,2024-04-19,50.0,Region 02,One year,DSL,Yes,8.0,3,42.11,$363.79,No
+C100353,2023-01-23,63.0,Region 08,Month-to-month,Fiber,Yes,23.0,2,50.15,"$1,159.49",No
+C100354,2021-03-31,43.0,Region 01,Month-to-month,DSL,No,45.0,0,47.1,"$2,142.75",No
+C100355,2023-07-27,38.0,Region 09,Month-to-month,DSL,No,17.0,0,37.1,$567.86,No
+C100356,2023-12-23,61.0,Region 11,Month-to-month,Fiber,No,12.0,3,74.78,$890.16,Yes
+C100357,2023-10-15,,Region 02,One year,No internet,Yes,14.0,2,17.09,$251.82,No
+C100358,2021-02-14,48.0,Region 12,Month-to-month,Fiber,Yes,46.0,1,73.47,"$3,491.04",No
+C100359,2021-06-22,,Region 18,Month-to-month,DSL,Yes,42.0,2,39.94,"$1,698.54",No
+C100360,2020-05-25,29.0,Region 11,One year,DSL,No,55.0,3,50.12,"$2,875.33",No
+C100361,2022-07-27,53.0,Region 11,Month-to-month,DSL,No,29.0,0,41.7,"$1,286.57",No
+C100362,2024-04-27,30.0,Region 07,Month-to-month,Fiber,Yes,8.0,1,71.85,$599.54,Yes
+C100363,2022-07-28,23.0,Region 12,One year,Fiber,Yes,29.0,1,55.0,"$1,506.72",No
+C100364,2021-12-29,24.0,Region 08,one year,Fiber,Yes,36.0,3,60.01,"$2,006.27",No
+C100365,2023-04-18,65.0,Region 11,Two year,Fiber,Yes,20.0,1,58.61,"$1,192.51",No
+C100366,2023-09-23,41.0,Region 10,Month-to-month,No internet,Yes,15.0,4,19.2,$280.45,Yes
+C100367,2021-03-09,56.0,Region 15,Two year,Fiber,Yes,45.0,3,83.09,"$3,947.58",Yes
+C100368,2020-08-04,20.0,Region 14,Two year,DSL,Yes,52.0,0,47.26,"$2,466.36",No
+C100369,2024-05-10,46.0,Region 08,Two year,No internet,No,7.0,4,17.25,$124.36,No
+C100370,2024-04-26,53.0,Region 15,One year,Fiber,No,8.0,1,58.26,$441.63,No
+C100371,2020-08-17,,Region 07,Month-to-month,Fiber,No,52.0,1,83.89,"$4,272.44",No
+C100372,2023-10-19,73.0,Region 08,One year,Fiber,No,14.0,0,82.12,"$1,197.94",No
+C100373,2022-09-14,,Region 10,One year,Fiber,Yes,27.0,3,65.12,"$1,676.02",No
+C100374,2022-10-09,50.0,Region 16,Month-to-month,Fiber,No,26.0,1,55.76,"$1,404.64",No
+C100375,2023-09-21,43.0,Region 04,Month-to-month,Fiber,No,15.0,2,49.42,$778.10,Yes
+C100376,2022-10-30,20.0,Region 08,Month-to-month,Fiber,No,26.0,0,73.01,"$1,764.74",No
+C100377,2024-01-21,,Region 15,month-to-month,Fiber,No,11.0,0,76.25,$875.63,No
+C100378,2022-09-27,29.0,Region 11,Month-to-month,DSL,Yes,27.0,1,37.78,$947.00,No
+C100379,2024-03-17,32.0,Region 18,Month-to-month,DSL,Yes,9.0,2,44.87,$394.41,No
+C100380,2021-04-26,31.0,Region 15,One year,No internet,No,44.0,0,23.21,$999.19,No
+C100381,2023-12-13,41.0,Region 05,Month-to-month,Fiber,No,12.0,2,70.27,$902.68,Yes
+C100382,2023-02-23,44.0,Region 17,Month-to-month,DSL,Yes,22.0,2,36.58,$820.65,Yes
+C100383,2023-07-21,69.0,Region 09,One year,DSL,Yes,17.0,1,40.64,N/A,No
+C100384,2023-05-11,33.0,Region 10,Month-to-month,Fiber,No,19.0,4,59.61,"$1,147.08",No
+C100385,2023-05-09,57.0,Region 06,Month-to-month,DSL,Yes,19.0,2,33.69,$570.24,No
+C100386,2023-06-24,58.0,Region 08,One year,DSL,No,18.0,0,48.1,$800.54,No
+C100387,2023-11-17,47.0,Region 02,One year,Fiber,Yes,13.0,1,60.15,$785.26,No
+C100388,2024-07-30,43.0,Region 12,Two year,DSL,Yes,5.0,5,56.82,$264.67,Yes
+C100389,2023-02-08,60.0,Region 15,Two year,DSL,Yes,22.0,2,48.32,"$1,107.10",No
+C100390,2024-04-30,51.0,Region 05,Month-to-month,No internet,Yes,8.0,2,16.65,$138.24,No
+C100391,2022-12-06,,Region 02,One year,Fiber,No,24.0,3,63.71,"$1,449.02",Yes
+C100392,2019-01-01,41.0,Region 15,Two year,DSL,Yes,72.0,1,41.36,"$2,748.12",No
+C100393,2024-04-09,36.0,Region 01,Two year,DSL,No,8.0,1,65.98,$515.50,No
+C100394,2020-05-19,63.0,Region 16,One year,No internet,No,55.0,2,18.13,"$1,032.47",No
+C100395,2023-11-03,37.0,Region 15,Month-to-month,Fiber,Yes,13.0,7,57.86,$723.66,Yes
+C100396,2021-06-02,20.0,Region 08,One year,Fiber,Yes,43.0,3,62.2,"$2,641.67",No
+C100397,2022-11-10,43.0,Region 08,month-to-month,Fiber,Yes,25.0,2,60.64,"$1,527.72",No
+C100398,2022-02-13,52.0,Region 18,Month-to-month,DSL,No,34.0,2,38.21,"$1,358.58",No
+C100399,2024-05-11,63.0,Region 10,Month-to-month,DSL,Yes,7.0,2,50.05,$360.10,No
+C100400,2023-08-31,41.0,Region 02,Month-to-month,Fiber,Yes,16.0,0,67.4,"$1,063.95",No
+C100401,2023-01-10,40.0,Region 02,Two year,Fiber,Yes,23.0,3,66.63,"$1,539.12",No
+C100402,2024-02-19,27.0,Region 09,Month-to-month,Fiber,Yes,10.0,1,72.65,$667.59,Yes
+C100403,2023-11-14,38.0,Region 13,Month-to-month,Fiber,Yes,13.0,5,73.36,$973.17,Yes
+C100404,2023-03-27,57.0,Region 18,One year,DSL,Yes,21.0,0,41.73,$938.69,No
+C100405,2023-10-06,42.0,Region 16,One year,Fiber,Yes,14.0,2,74.32,$984.08,No
+C100406,2021-01-14,44.0,Region 03,Month-to-month,DSL,Yes,47.0,0,48.29,"$2,213.34",Yes
+C100407,2023-06-07,43.0,Region 05,One year,Fiber,Yes,18.0,2,64.21,"$1,194.69",No
+C100408,2022-08-04,53.0,Region 10,Month-to-month,No internet,Yes,28.0,1,23.49,$696.76,No
+C100409,2022-10-08,59.0,Region 01,Month-to-month,Fiber,No,26.0,1,65.37,"$1,752.00",No
+C100410,2022-04-28,43.0,Region 02,month-to-month,No internet,Yes,32.0,2,15.0,$483.33,No
+C100411,2022-02-11,,Region 05,Month-to-month,No internet,Yes,34.0,3,18.47,$643.30,No
+C100412,2022-08-19,47.0,Region 02,Month-to-month,Fiber,No,28.0,3,51.32,"$1,401.41",Yes
+C100413,2023-05-13,37.0,Region 09,One year,Fiber,Yes,19.0,2,69.27,"$1,412.96",No
+C100414,2024-05-12,41.0,Region 15,Month-to-month,DSL,No,7.0,1,36.01,$241.15,No
+C100415,2023-03-17,,Region 09,Month-to-month,No internet,Yes,21.0,0,20.91,$419.99,Yes
+C100416,2021-12-07,53.0,Region 07,Month-to-month,DSL,No,36.0,2,46.3,"$1,621.84",No
+C100417,2020-09-27,34.0,Region 05,Two year,No internet,Yes,51.0,1,15.0,$753.93,No
+C100418,2023-01-09,27.0,Region 08,One year,DSL,Yes,23.0,0,53.33,"$1,275.30",No
+C100419,2023-08-21,56.0,Region 11,Month-to-month,DSL,No,16.0,2,40.62,$631.37,Yes
+C100420,2021-05-20,46.0,Region 02,Month-to-month,DSL,Yes,43.0,0,46.73,"$2,028.61",No
+C100421,2023-07-14,28.0,Region 11,Two year,DSL,No,17.0,3,38.63,$677.39,No
+C100422,2022-11-06,62.0,Region 07,Month-to-month,Fiber,Yes,25.0,2,72.06,"$1,896.10",No
+C100423,2019-08-09,41.0,Region 09,Month-to-month,Fiber,Yes,64.0,2,77.53,"$4,989.80",No
+C100424,2023-07-26,52.0,Region 02,One year,No internet,Yes,17.0,3,23.9,$381.20,No
+C100425,2021-09-17,27.0,Region 16,Month-to-month,Fiber,Yes,39.0,4,69.64,"$2,762.55",No
+C100426,2023-11-10,59.0,Region 18,One year,Fiber,No,13.0,3,59.46,$806.78,No
+C100427,2022-12-07,,Region 13,Month-to-month,DSL,No,24.0,0,47.68,"$1,268.05",No
+C100428,2020-02-27,66.0,Region 12,Two year,No internet,Yes,58.0,0,17.36,"$1,019.15",No
+C100429,2024-03-26,75.0,Region 05,Month-to-month,Fiber,No,9.0,0,76.94,$697.77,Yes
+C100430,2022-08-29,62.0,Region 10,Two year,Fiber,Yes,28.0,1,60.05,"$1,709.20",No
+C100431,2022-08-14,56.0,Region 07,Month-to-month,No internet,No,28.0,2,24.76,$639.92,No
+C100432,2022-05-14,78.0,Region 10,Month-to-month,Fiber,No,31.0,2,66.93,"$2,134.24",No
+C100433,2024-06-24,39.0,Region 12,Month-to-month,Fiber,Yes,6.0,2,76.8,$470.37,Yes
+C100434,2022-08-16,55.0,Region 18,Month-to-month,DSL,Yes,28.0,0,50.51,"$1,440.89",No
+C100435,2023-04-12,52.0,Region 11,Month-to-month,Fiber,Yes,20.0,1,49.61,$998.39,Yes
+C100436,2020-05-29,57.0,Region 02,Month-to-month,Fiber,Yes,55.0,2,75.88,"$4,457.34",No
+C100437,2023-12-26,49.0,Region 04,Two year,DSL,Yes,12.0,1,37.45,$416.90,No
+C100438,2022-06-30,47.0,Region 12,Month-to-month,DSL,No,30.0,4,51.61,"$1,497.00",Yes
+C100439,2023-06-27,46.0,Region 13,Month-to-month,No internet,No,18.0,0,15.0,$254.89,No
+C100440,2018-12-31,47.0,Region 05,One year,Fiber,Yes,72.0,1,65.28,"$4,174.60",No
+C100441,2022-12-07,50.0,Region 04,Month-to-month,Fiber,Yes,24.0,2,69.64,"$1,711.02",Yes
+C100442,2021-09-15,,Region 07,Month-to-month,No internet,Yes,39.0,2,15.0,$577.23,No
+C100443,2024-04-22,34.0,Region 17,Two year,DSL,Yes,8.0,1,32.8,$256.86,No
+C100444,2024-01-15,50.0,Region 15,One year,DSL,Yes,11.0,3,63.53,$710.53,Yes
+C100445,2020-11-01,34.0,Region 12,Month-to-month,Fiber,No,50.0,0,62.86,"$3,088.35",No
+C100446,2023-03-31,58.0,Region 09,Month-to-month,Fiber,Yes,21.0,2,79.88,"$1,934.76",Yes
+C100447,2023-02-05,55.0,Region 07,One year,No internet,No,22.0,1,21.61,$452.29,Yes
+C100448,2024-06-20,43.0,Region 08,Two year,DSL,Yes,6.0,1,40.15,$233.30,No
+C100449,2023-06-24,46.0,Region 13,Month-to-month,Fiber,Yes,18.0,4,61.47,"$1,099.79",Yes
+C100450,2023-03-23,45.0,Region 11,One year,DSL,Yes,21.0,1,42.25,$897.75,No
+C100451,2020-07-26,36.0,Region 15,One year,Fiber,No,53.0,3,63.93,"$3,475.27",No
+C100452,2024-06-21,50.0,Region 08,Month-to-month,Fiber,Yes,6.0,3,69.65,$434.62,Yes
+C100453,2024-06-13,18.0,Region 08,One year,Fiber,Yes,6.0,2,65.04,$394.71,Yes
+C100454,2022-10-31,57.0,Region 05,Two year,Fiber,Yes,26.0,3,75.47,"$1,879.92",No
+C100455,2021-01-14,27.0,Region 02,One year,Fiber,Yes,47.0,2,65.03,"$3,117.58",No
+C100456,2023-07-05,53.0,Region 16,One year,Fiber,Yes,17.0,4,58.3,"$1,000.37",No
+C100457,2023-03-12,,Region 17,Month-to-month,Fiber,Yes,21.0,0,68.83,"$1,415.48",Yes
+C100458,2022-09-16,,Region 11,One year,No internet,No,27.0,5,17.37,$454.33,No
+C100459,2023-05-26,78.0,Region 17,Month-to-month,DSL,No,19.0,0,53.5,$978.00,No
+C100460,2023-08-09,18.0,Region 18,One year,DSL,No,16.0,0,46.91,$764.60,No
+C100461,2023-12-07,45.0,Region 13,Month-to-month,DSL,Yes,12.0,0,40.53,$479.66,Yes
+C100462,2022-11-16,23.0,Region 08,Month-to-month,Fiber,Yes,25.0,2,68.38,"$1,644.99",Yes
+C100463,2021-09-04,18.0,Region 10,Month-to-month,DSL,No,39.0,0,39.44,"$1,649.28",No
+C100464,2021-07-31,23.0,Region 09,Month-to-month,Fiber,No,41.0,1,64.8,"$2,528.36",No
+C100465,2024-06-24,47.0,Region 11,Month-to-month,Fiber,No,6.0,2,55.86,$355.01,No
+C100466,2021-07-27,18.0,Region 12,Month-to-month,Fiber,Yes,41.0,2,82.63,"$3,367.90",Yes
+C100467,2021-10-09,34.0,Region 05,Two year,Fiber,Yes,38.0,3,62.65,"$2,518.53",No
+C100468,2021-05-04,40.0,Region 14,Month-to-month,DSL,Yes,43.0,0,36.39,"$1,644.83",No
+C100469,2022-06-06,41.0,Region 04,One year,DSL,Yes,30.0,0,26.88,N/A,No
+C100470,2021-10-21,43.0,Region 01,Month-to-month,Fiber,Yes,38.0,5,76.4,"$3,128.56",Yes
+C100471,2022-12-15,55.0,Region 09,Two year,Fiber,Yes,24.0,2,77.81,"$1,812.61",No
+C100472,2024-02-19,65.0,Region 13,Two year,Fiber,Yes,10.0,0,67.41,$707.66,No
+C100473,2023-08-04,59.0,Region 11,Month-to-month,No internet,No,16.0,1,15.0,$223.52,Yes
+C100474,2022-01-28,72.0,Region 10,Month-to-month,No internet,Yes,35.0,2,21.48,$780.35,No
+C100475,2021-06-11,39.0,Region 10,One year,DSL,Yes,42.0,1,40.35,"$1,756.86",No
+C100476,2022-12-11,52.0,Region 12,Month-to-month,Fiber,No,24.0,2,57.89,"$1,320.69",No
+C100477,2023-05-26,41.0,Region 14,Month-to-month,DSL,Yes,19.0,2,48.9,$877.12,Yes
+C100478,2024-04-15,52.0,Region 18,One year,DSL,Yes,8.0,1,50.43,$387.76,No
+C100479,2024-05-21,35.0,Region 02,One year,DSL,Yes,7.0,1,38.33,$272.71,No
+C100480,2021-05-06,,Region 07,One year,DSL,No,43.0,0,52.92,"$2,326.62",No
+C100481,2021-11-03,23.0,Region 02,Month-to-month,DSL,Yes,37.0,0,40.98,"$1,433.72",Yes
+C100482,2023-12-18,25.0,Region 16,Month-to-month,DSL,Yes,12.0,1,20.28,$226.04,No
+C100483,2021-05-26,36.0,Region 15,Month-to-month,No internet,Yes,43.0,2,15.0,$722.48,No
+C100484,2020-11-25,37.0,Region 11,One year,No internet,Yes,49.0,1,25.36,"$1,217.38",No
+C100485,2023-05-16,81.0,Region 15,One year,Fiber,Yes,19.0,2,66.38,"$1,224.06",No
+C100486,2024-03-04,52.0,Region 16,Month-to-month,Fiber,Yes,9.0,2,72.23,$704.71,Yes
+C100487,2021-03-24,,Region 09,Two year,Fiber,Yes,45.0,4,69.23,"$3,132.31",No
+C100488,2023-07-17,40.0,Region 03,Month-to-month,Fiber,Yes,17.0,1,76.09,"$1,276.75",Yes
+C100489,2023-08-01,59.0,Region 17,Month-to-month,No internet,Yes,17.0,4,15.0,$265.17,Yes
+C100490,2024-11-19,18.0,Region 12,Month-to-month,Fiber,No,1.0,1,71.9,$76.41,No
+C100491,2023-07-20,56.0,Region 17,Month-to-month,DSL,No,17.0,0,61.16,$957.77,No
+C100492,2022-09-19,50.0,Region 16,Month-to-month,No internet,Yes,27.0,2,16.78,$439.15,No
+C100493,2023-01-21,48.0,Region 06,Two year,DSL,Yes,23.0,1,34.87,$822.16,No
+C100494,2019-02-05,59.0,Region 14,Month-to-month,Fiber,Yes,70.0,3,64.25,"$4,425.38",No
+C100495,2023-06-10,30.0,Region 11,Two year,No internet,Yes,18.0,1,23.75,$428.68,No
+C100496,2024-01-20,43.0,Region 01,Month-to-month,Fiber,No,11.0,0,70.5,$735.63,No
+C100497,2024-07-01,,Region 09,Month-to-month,Fiber,No,6.0,2,69.52,$432.57,Yes
+C100498,2024-05-06,38.0,Region 15,Month-to-month,DSL,No,7.0,2,69.7,$490.31,No
+C100499,2023-01-26,41.0,Region 08,Two year,DSL,No,23.0,0,38.19,$926.57,No
+C100500,2022-07-19,66.0,Region 18,Two year,Fiber,Yes,29.0,3,59.05,"$1,565.51",Yes
+C100501,2019-01-03,59.0,Region 05,One year,DSL,No,72.0,2,50.78,"$3,449.26",No
+C100502,2023-02-15,58.0,Region 17,Month-to-month,DSL,No,22.0,1,40.67,$933.89,Yes
+C100503,2023-05-23,18.0,Region 15,Two year,No internet,No,19.0,1,16.4,$305.30,No
+C100504,2022-11-17,65.0,Region 16,Month-to-month,Fiber,Yes,25.0,3,65.9,"$1,691.84",Yes
+C100505,2021-11-24,,Region 13,Month-to-month,No internet,No,37.0,1,32.97,N/A,No
+C100506,2023-10-17,42.0,Region 14,Month-to-month,No internet,No,14.0,0,15.11,$231.03,No
+C100507,2018-12-23,53.0,Region 05,Month-to-month,DSL,Yes,72.0,0,33.83,N/A,No
+C100508,2022-03-13,70.0,Region 07,Two year,Fiber,No,33.0,2,68.04,"$2,167.24",Yes
+C100509,2020-01-08,45.0,Region 11,Month-to-month,Fiber,Yes,59.0,1,68.79,"$4,121.91",No
+C100510,2023-08-30,27.0,Region 15,Month-to-month,Fiber,Yes,16.0,2,77.47,"$1,149.49",Yes
+C100511,2023-06-11,47.0,Region 11,One year,DSL,No,18.0,0,44.93,$843.29,No
+C100512,2023-03-11,35.0,Region 05,One year,Fiber,No,21.0,3,64.22,"$1,329.61",Yes
+C100513,2022-07-31,56.0,Region 08,One year,DSL,Yes,29.0,2,42.6,"$1,255.54",No
+C100514,2021-12-18,28.0,Region 03,One year,DSL,Yes,36.0,2,44.49,"$1,596.01",No
+C100515,2021-03-20,32.0,Region 09,Two year,DSL,Yes,45.0,0,37.85,"$1,721.25",No
+C100516,2024-05-31,37.0,Region 09,Month-to-month,DSL,Yes,7.0,2,44.71,$328.50,Yes
+C100517,2024-01-18,36.0,Region 03,Month-to-month,Fiber,Yes,11.0,2,55.01,$616.56,Yes
+C100518,2021-07-18,55.0,Region 12,Month-to-month,No internet,No,41.0,0,24.92,"$1,055.36",No
+C100519,2023-09-28,37.0,Region 11,Month-to-month,Fiber,No,15.0,1,64.35,$951.37,No
+C100520,2022-10-01,36.0,Region 11,month-to-month,Fiber,Yes,27.0,2,67.41,N/A,Yes
+C100521,2024-07-19,46.0,Region 15,Month-to-month,No internet,No,5.0,1,15.0,N/A,Yes
+C100522,2024-07-20,22.0,Region 11,Month-to-month,DSL,No,5.0,2,44.83,$219.52,Yes
+C100523,2020-02-07,43.0,Region 06,Month-to-month,No internet,No,58.0,1,15.4,$891.73,No
+C100524,2022-02-19,46.0,Region 06,Month-to-month,DSL,Yes,34.0,0,59.5,"$2,016.93",No
+C100525,2023-10-26,49.0,Region 15,Month-to-month,Fiber,No,14.0,1,69.48,"$1,012.96",Yes
+C100526,2020-09-26,38.0,Region 16,Month-to-month,DSL,Yes,51.0,3,43.05,"$2,142.92",Yes
+C100527,2023-03-13,40.0,Region 02,Month-to-month,Fiber,Yes,21.0,3,69.27,"$1,531.69",Yes
+C100528,2022-10-23,48.0,Region 06,Month-to-month,Fiber,No,26.0,4,70.35,"$1,843.89",Yes
+C100529,2023-12-03,36.0,Region 02,Month-to-month,Fiber,No,12.0,1,66.13,$868.33,Yes
+C100530,2019-08-04,65.0,Region 03,Month-to-month,DSL,Yes,65.0,2,35.05,"$2,343.08",Yes
+C100531,2024-06-06,33.0,Region 05,One year,DSL,Yes,6.0,1,59.74,$363.98,No
+C100532,2024-04-28,51.0,Region 10,Month-to-month,Fiber,Yes,8.0,2,64.58,$483.09,Yes
+C100533,2023-05-17,79.0,Region 04,Month-to-month,Fiber,No,19.0,0,61.83,N/A,No
+C100534,2023-10-23,39.0,Region 02,Month-to-month,Fiber,No,14.0,4,61.47,$831.49,Yes
+C100535,2024-02-29,63.0,Region 14,Month-to-month,DSL,No,10.0,0,51.34,$506.22,Yes
+C100536,2021-06-18,53.0,Region 17,Two year,DSL,Yes,42.0,1,42.33,"$1,808.85",No
+C100537,2024-01-24,64.0,Region 17,One year,Fiber,Yes,11.0,1,69.38,$758.46,No
+C100538,2022-05-02,72.0,Region 07,Two year,Fiber,Yes,32.0,2,67.11,"$2,189.23",No
+C100539,2023-05-13,40.0,Region 05,One year,Fiber,No,19.0,2,69.06,"$1,270.23",No
+C100540,2023-08-02,57.0,Region 12,Two year,Fiber,Yes,17.0,3,73.22,"$1,161.47",No
+C100541,2023-10-04,,Region 11,month-to-month,No internet,No,14.0,2,15.47,$231.77,No
+C100542,2022-12-21,40.0,Region 18,Month-to-month,DSL,No,24.0,1,31.57,$809.81,Yes
+C100543,2023-04-23,67.0,Region 10,Month-to-month,Fiber,Yes,20.0,1,61.26,"$1,296.93",No
+C100544,2024-02-26,32.0,Region 16,Month-to-month,No internet,Yes,10.0,2,21.44,$212.44,No
+C100545,2024-01-04,,Region 14,Two year,DSL,Yes,11.0,0,48.69,$550.90,No
+C100546,2022-05-17,35.0,Region 12,Two year,DSL,No,31.0,1,48.56,"$1,458.03",No
+C100547,2021-04-20,47.0,Region 01,Two year,DSL,Yes,44.0,0,36.92,"$1,807.96",No
+C100548,2020-04-20,48.0,Region 09,Two year,DSL,No,56.0,1,41.51,"$2,283.96",No
+C100549,2023-12-21,50.0,Region 11,Two year,Fiber,Yes,12.0,2,62.5,$749.14,No
+C100550,2022-11-22,68.0,Region 18,Two year,DSL,Yes,25.0,0,32.12,$790.72,No
+C100551,2023-09-08,19.0,Region 06,Month-to-month,Fiber,Yes,15.0,0,51.25,$755.24,No
+C100552,2021-11-27,20.0,Region 03,Month-to-month,Fiber,Yes,37.0,1,75.53,"$2,905.07",Yes
+C100553,2023-01-09,51.0,Region 05,One year,DSL,Yes,23.0,1,35.08,$774.72,No
+C100554,2021-04-22,78.0,Region 03,One year,No internet,No,44.0,2,18.95,$827.72,No
+C100555,2022-02-23,61.0,Region 11,Two year,DSL,No,34.0,3,39.29,"$1,411.66",No
+C100556,2022-12-22,45.0,Region 04,Month-to-month,DSL,Yes,24.0,4,44.06,"$1,113.01",No
+C100557,2022-11-11,,Region 01,Month-to-month,No internet,No,25.0,0,18.51,$466.43,No
+C100558,2022-11-22,39.0,Region 10,Two year,Fiber,Yes,25.0,1,58.94,"$1,572.50",No
+C100559,2022-07-31,35.0,Region 14,Two year,Fiber,Yes,29.0,2,53.98,"$1,501.30",No
+C100560,2023-04-06,48.0,Region 17,Month-to-month,Fiber,No,20.0,2,62.8,"$1,242.17",Yes
+C100561,2022-04-22,30.0,Region 14,Two year,Fiber,Yes,32.0,1,86.11,"$2,816.17",No
+C100562,2024-02-07,38.0,Region 12,Month-to-month,Fiber,No,10.0,2,69.9,$698.64,Yes
+C100563,2022-08-28,,Region 10,Month-to-month,Fiber,No,28.0,5,59.96,"$1,721.91",Yes
+C100564,2023-06-13,66.0,Region 06,Month-to-month,Fiber,Yes,18.0,4,71.01,"$1,355.94",Yes
+C100565,2022-09-01,34.0,Region 07,Month-to-month,Fiber,No,28.0,0,75.14,"$2,090.75",No
+C100566,2023-11-22,56.0,Region 15,Month-to-month,Fiber,Yes,13.0,1,57.84,N/A,Yes
+C100567,2022-05-09,,Region 08,One year,DSL,Yes,31.0,1,44.44,"$1,409.16",No
+C100568,2024-07-13,41.0,Region 01,Two year,No internet,Yes,5.0,0,24.33,$126.66,No
+C100569,2024-08-25,49.0,Region 08,Month-to-month,No internet,No,4.0,1,17.94,$70.17,No
+C100570,2024-01-31,50.0,Region 16,Month-to-month,DSL,Yes,11.0,1,41.46,$435.10,No
+C100571,2024-09-13,,Region 11,Month-to-month,No internet,No,3.0,2,25.25,$78.83,Yes
+C100572,2021-07-31,60.0,Region 04,Month-to-month,Fiber,No,41.0,5,63.73,"$2,819.07",No
+C100573,2021-12-04,53.0,Region 06,Two year,DSL,No,36.0,0,42.38,"$1,506.89",No
+C100574,2018-12-24,59.0,Region 11,Month-to-month,No internet,Yes,72.0,1,17.08,"$1,112.13",No
+C100575,2020-06-05,49.0,Region 18,One year,Fiber,Yes,54.0,0,67.82,"$3,814.63",No
+C100576,2023-05-10,59.0,Region 08,Two year,Fiber,Yes,19.0,5,71.91,"$1,460.35",Yes
+C100577,2019-09-27,32.0,Region 13,Month-to-month,DSL,Yes,63.0,3,41.18,"$2,784.33",No
+C100578,2023-08-06,49.0,Region 01,Month-to-month,No internet,Yes,16.0,1,29.99,$517.50,Yes
+C100579,2020-10-12,34.0,Region 16,One year,DSL,Yes,50.0,1,23.65,"$1,197.38",No
+C100580,2023-01-23,32.0,Region 05,Two year,Fiber,Yes,23.0,2,65.46,"$1,597.03",No
+C100581,2020-08-28,,Region 10,Month-to-month,Fiber,Yes,52.0,0,70.34,"$3,686.50",No
+C100582,2024-09-08,26.0,Region 16,One year,DSL,Yes,3.0,2,59.79,$174.46,No
+C100583,2024-04-03,55.0,Region 03,Month-to-month,Fiber,Yes,8.0,0,76.46,N/A,Yes
+C100584,2022-10-04,63.0,Region 05,Month-to-month,Fiber,No,26.0,2,50.66,"$1,311.97",No
+C100585,2023-09-30,60.0,Region 13,Two year,Fiber,Yes,15.0,4,63.81,$963.91,Yes
+C100586,2022-09-14,36.0,Region 17,Two year,Fiber,Yes,27.0,2,65.68,"$1,860.81",No
+C100587,2021-11-09,55.0,Region 04,Month-to-month,No internet,No,37.0,0,15.0,$548.18,No
+C100588,2021-10-29,31.0,Region 07,Month-to-month,Fiber,No,38.0,1,54.39,"$2,096.71",Yes
+C100589,2024-07-20,46.0,Region 01,Two year,Fiber,Yes,5.0,1,58.26,$276.85,No
+C100590,2020-12-14,48.0,Region 16,One year,Fiber,Yes,48.0,2,59.81,"$2,762.08",No
+C100591,2023-11-03,59.0,Region 10,Month-to-month,Fiber,Yes,13.0,1,68.23,$851.84,No
+C100592,2024-06-12,44.0,Region 16,Month-to-month,DSL,Yes,6.0,0,46.02,$262.80,No
+C100593,2022-02-11,33.0,Region 11,Two year,DSL,No,34.0,0,31.89,"$1,092.82",No
+C100594,2023-08-30,81.0,Region 08,One year,No internet,No,16.0,1,15.0,$225.13,No
+C100595,2023-11-01,61.0,Region 07,Month-to-month,No internet,No,14.0,1,15.0,$217.35,No
+C100596,2023-08-18,45.0,Region 02,Month-to-month,Fiber,Yes,16.0,0,75.38,"$1,323.69",No
+C100597,2022-12-22,53.0,Region 16,Two year,No internet,No,24.0,1,15.84,$432.77,No
+C100598,2023-06-12,23.0,Region 07,One year,DSL,No,18.0,0,42.12,$713.90,No
+C100599,2018-12-17,46.0,Region 15,Month-to-month,No internet,Yes,72.0,0,20.09,"$1,367.94",No
+C100600,2022-06-08,51.0,Region 05,One year,Fiber,Yes,30.0,2,60.65,"$1,728.76",No
+C100601,2021-06-06,45.0,Region 12,One year,No internet,Yes,42.0,0,30.12,"$1,159.44",No
+C100602,2019-11-04,18.0,Region 08,Month-to-month,Fiber,Yes,61.0,2,68.28,"$4,495.17",Yes
+C100603,2023-09-22,57.0,Region 01,Month-to-month,Fiber,Yes,15.0,4,71.24,"$1,012.09",No
+C100604,2022-05-30,25.0,Region 07,Month-to-month,Fiber,No,31.0,2,62.81,"$2,109.22",Yes
+C100605,2018-12-17,60.0,Region 03,month-to-month,No internet,Yes,72.0,0,24.47,"$1,702.42",No
+C100606,2024-04-20,50.0,Region 06,Month-to-month,DSL,No,8.0,1,39.23,$302.63,No
+C100607,2024-05-05,47.0,Region 18,Month-to-month,Fiber,No,7.0,1,70.25,$449.58,Yes
+C100608,2021-08-08,59.0,Region 18,month-to-month,DSL,No,40.0,0,46.15,"$1,917.98",No
+C100609,2024-03-09,,Region 18,Month-to-month,Fiber,Yes,9.0,4,72.43,$660.07,No
+C100610,2024-02-29,63.0,Region 08,Month-to-month,Fiber,No,10.0,1,60.01,$646.42,No
+C100611,2021-11-26,19.0,Region 12,month-to-month,Fiber,No,37.0,1,65.97,"$2,292.35",No
+C100612,2023-03-17,27.0,Region 02,Month-to-month,DSL,No,21.0,1,25.43,$514.71,No
+C100613,2022-08-10,39.0,Region 12,Month-to-month,DSL,No,28.0,0,33.24,$918.09,No
+C100614,2023-04-29,26.0,Region 15,Month-to-month,Fiber,Yes,20.0,0,65.2,"$1,317.18",No
+C100615,2024-05-22,46.0,Region 09,Month-to-month,Fiber,Yes,7.0,3,57.03,$396.15,Yes
+C100616,2023-11-14,51.0,Region 04,Month-to-month,Fiber,Yes,13.0,3,63.75,$882.88,Yes
+C100617,2020-06-18,68.0,Region 07,Month-to-month,DSL,Yes,54.0,2,59.81,"$3,385.21",No
+C100618,2022-11-01,53.0,Region 01,Month-to-month,DSL,No,26.0,2,38.32,"$1,023.65",No
+C100619,2022-08-01,,Region 11,Month-to-month,DSL,Yes,29.0,0,52.38,"$1,398.13",No
+C100620,2021-10-15,53.0,Region 08,Month-to-month,DSL,Yes,38.0,0,38.56,"$1,535.74",No
+C100621,2019-10-01,28.0,Region 15,Two year,Fiber,Yes,63.0,2,64.43,"$3,987.41",No
+C100622,2023-03-18,52.0,Region 17,Two year,DSL,Yes,21.0,0,48.36,"$1,030.99",No
+C100623,2022-03-20,25.0,Region 13,Month-to-month,DSL,Yes,33.0,2,42.38,"$1,372.75",Yes
+C100624,2021-06-07,43.0,Region 15,Two year,DSL,Yes,42.0,2,40.4,"$1,781.40",No
+C100625,2020-10-24,64.0,Region 13,Two year,DSL,No,50.0,1,52.24,"$2,596.11",No
+C100626,2023-01-05,,Region 07,Two year,DSL,No,23.0,1,55.32,"$1,379.48",No
+C100627,2023-02-03,28.0,Region 06,Month-to-month,DSL,Yes,22.0,1,34.44,$795.51,No
+C100628,2024-07-04,58.0,Region 14,Month-to-month,Fiber,No,5.0,2,60.47,$320.83,Yes
+C100629,2020-06-23,26.0,Region 15,two year,Fiber,No,54.0,2,68.09,"$3,766.59",No
+C100630,2023-06-30,45.0,Region 03,Month-to-month,DSL,No,18.0,0,56.67,"$1,009.05",No
+C100631,2024-03-03,38.0,Region 12,Two year,DSL,No,9.0,0,61.71,$513.50,No
+C100632,2022-01-04,18.0,Region 04,Month-to-month,Fiber,Yes,35.0,1,63.39,"$2,047.30",Yes
+C100633,2024-11-29,,Region 12,Two year,Fiber,Yes,1.0,3,73.78,$70.78,Yes
+C100634,2021-08-23,68.0,Region 09,Month-to-month,DSL,Yes,40.0,1,55.29,"$2,165.35",No
+C100635,2023-08-15,,Region 17,One year,DSL,Yes,16.0,2,40.18,$670.42,No
+C100636,2024-02-02,,Region 04,Month-to-month,Fiber,Yes,10.0,3,64.86,$678.07,No
+C100637,2021-08-02,32.0,Region 16,One year,Fiber,Yes,41.0,1,60.88,"$2,573.87",No
+C100638,2024-09-10,32.0,Region 16,Month-to-month,DSL,Yes,3.0,2,50.63,$141.70,Yes
+C100639,2019-10-09,69.0,Region 13,One year,DSL,Yes,62.0,1,43.33,"$2,672.67",No
+C100640,2021-07-16,76.0,Region 05,One year,DSL,No,41.0,0,49.44,"$2,063.90",No
+C100641,2023-06-10,42.0,Region 02,Two year,No internet,Yes,18.0,3,15.0,$262.15,No
+C100642,2022-05-28,33.0,Region 01,Month-to-month,DSL,Yes,31.0,0,36.17,"$1,203.40",No
+C100643,2023-06-08,44.0,Region 03,Two year,No internet,Yes,18.0,2,21.5,$404.91,No
+C100644,2024-04-15,46.0,Region 07,Two year,DSL,Yes,8.0,1,43.99,$366.16,No
+C100645,2023-10-29,67.0,Region 03,One year,Fiber,No,14.0,2,77.83,"$1,149.58",Yes
+C100646,2019-12-26,39.0,Region 07,Month-to-month,DSL,Yes,60.0,1,49.84,"$2,937.18",Yes
+C100647,2020-11-15,74.0,Region 09,Two year,DSL,Yes,49.0,2,56.14,"$2,535.25",No
+C100648,2021-08-31,44.0,Region 12,one year,No internet,Yes,40.0,0,26.72,"$1,043.73",No
+C100649,2018-12-30,41.0,Region 02,Month-to-month,Fiber,Yes,72.0,5,72.34,"$5,093.23",No
+C100650,2023-03-25,23.0,Region 01,One year,Fiber,No,21.0,2,47.72,"$1,019.64",No
+C100651,2023-06-25,50.0,Region 17,Month-to-month,DSL,Yes,18.0,2,38.59,N/A,Yes
+C100652,2022-07-15,51.0,Region 06,Month-to-month,DSL,No,29.0,1,38.53,"$1,073.34",No
+C100653,2024-11-18,34.0,Region 07,Month-to-month,Fiber,No,1.0,5,64.16,$59.88,Yes
+C100654,2022-03-04,45.0,Region 09,Month-to-month,No internet,Yes,33.0,0,21.75,$747.35,No
+C100655,2023-03-27,40.0,Region 07,Month-to-month,Fiber,Yes,21.0,2,71.27,"$1,383.14",No
+C100656,2021-01-27,38.0,Region 05,One year,DSL,Yes,47.0,1,46.42,"$2,059.26",No
+C100657,2019-11-07,49.0,Region 12,Month-to-month,Fiber,Yes,61.0,3,46.58,"$2,860.05",No
+C100658,2024-05-04,52.0,Region 13,Two year,DSL,Yes,7.0,1,58.17,$388.62,No
+C100659,2024-11-15,19.0,Region 12,One year,DSL,No,1.0,1,44.78,$42.28,No
+C100660,2020-06-13,65.0,Region 06,Month-to-month,DSL,Yes,54.0,0,47.48,"$2,599.21",No
+C100661,2022-11-22,63.0,Region 10,One year,DSL,Yes,25.0,3,42.19,"$1,063.84",No
+C100662,2022-08-03,42.0,Region 04,Two year,DSL,No,28.0,0,52.64,"$1,462.84",No
+C100663,2022-08-06,56.0,Region 11,month-to-month,DSL,Yes,28.0,1,50.59,"$1,411.34",No
+C100664,2021-09-22,41.0,Region 06,Month-to-month,DSL,No,39.0,2,35.36,"$1,421.77",No
+C100665,2021-02-12,62.0,Region 05,Two year,Fiber,Yes,46.0,1,62.61,"$2,798.70",No
+C100666,2021-07-01,39.0,Region 09,Month-to-month,DSL,Yes,42.0,1,50.47,"$2,076.22",No
+C100667,2023-07-25,42.0,Region 01,Month-to-month,DSL,Yes,17.0,1,50.63,$876.65,Yes
+C100668,2021-04-19,64.0,Region 09,Month-to-month,DSL,Yes,44.0,2,55.26,"$2,640.99",No
+C100669,2019-04-15,57.0,Region 05,One year,Fiber,Yes,68.0,0,63.1,"$4,357.14",No
+C100670,2023-09-05,20.0,Region 01,Month-to-month,Fiber,Yes,15.0,4,67.66,$928.26,Yes
+C100671,2022-11-23,,Region 18,Month-to-month,DSL,No,25.0,1,44.59,"$1,087.29",No
+C100672,2018-12-17,71.0,Region 01,Two year,Fiber,No,72.0,2,66.77,"$4,781.73",No
+C100673,2023-09-19,18.0,Region 10,Two year,Fiber,Yes,15.0,3,61.88,$915.44,No
+C100674,2021-12-13,38.0,Region 11,One year,Fiber,Yes,36.0,0,73.58,"$2,915.25",Yes
+C100675,2024-01-15,58.0,Region 15,Month-to-month,Fiber,Yes,11.0,3,57.33,$595.51,Yes
+C100676,2021-10-25,61.0,Region 16,One year,No internet,Yes,38.0,3,21.76,$869.08,No
+C100677,2024-11-17,52.0,Region 01,Month-to-month,Fiber,No,1.0,2,57.28,$54.99,Yes
+C100678,2023-04-19,36.0,Region 10,One year,Fiber,Yes,20.0,1,69.99,"$1,457.28",No
+C100679,2021-05-28,20.0,Region 10,One year,Fiber,Yes,43.0,1,66.5,"$2,744.97",No
+C100680,2024-03-11,41.0,Region 04,One year,Fiber,Yes,9.0,3,85.88,$753.89,No
+C100681,2023-04-07,38.0,Region 12,One year,DSL,No,20.0,0,41.05,$842.89,No
+C100682,2023-05-20,40.0,Region 16,One year,No internet,Yes,19.0,0,37.09,$733.26,No
+C100683,2022-07-11,38.0,Region 16,Two year,DSL,Yes,29.0,0,42.54,"$1,371.58",No
+C100684,2020-09-24,50.0,Region 10,Month-to-month,DSL,Yes,51.0,1,51.62,"$2,850.48",No
+C100685,2020-03-01,22.0,Region 11,Two year,Fiber,Yes,58.0,2,70.55,"$3,928.11",No
+C100686,2024-09-05,35.0,Region 13,Month-to-month,No internet,Yes,3.0,2,15.0,$42.34,Yes
+C100687,2024-02-04,42.0,Region 01,Month-to-month,DSL,Yes,10.0,0,46.57,$514.11,Yes
+C100688,2024-03-20,54.0,Region 02,Two year,Fiber,Yes,9.0,3,73.76,$687.35,No
+C100689,2023-05-25,63.0,Region 04,One year,DSL,Yes,19.0,0,35.98,$639.80,No
+C100690,2023-11-19,44.0,Region 06,Month-to-month,Fiber,No,13.0,0,75.94,$978.57,Yes
+C100691,2022-11-23,54.0,Region 14,Two year,DSL,Yes,25.0,0,33.57,$851.37,No
+C100692,2024-09-15,25.0,Region 09,One year,Fiber,No,3.0,1,69.01,$207.59,No
+C100693,2024-05-19,80.0,Region 14,Month-to-month,Fiber,Yes,7.0,0,58.65,$440.79,Yes
+C100694,2023-02-21,37.0,Region 04,Month-to-month,DSL,Yes,22.0,3,38.89,$844.45,Yes
+C100695,2023-07-22,60.0,Region 16,Two year,No internet,Yes,17.0,0,26.34,$447.22,No
+C100696,2024-09-05,56.0,Region 05,Month-to-month,Fiber,No,3.0,3,72.47,$186.97,Yes
+C100697,2024-01-04,45.0,Region 09,Two year,DSL,No,11.0,0,50.31,$555.83,No
+C100698,2023-01-12,37.0,Region 15,Month-to-month,DSL,No,23.0,1,42.52,"$1,007.26",No
+C100699,2023-05-02,55.0,Region 11,Two year,DSL,No,20.0,1,48.97,$946.20,No
+C100700,2022-05-05,40.0,Region 05,Two year,DSL,No,31.0,0,43.83,"$1,547.76",No
+C100701,2023-08-14,42.0,Region 02,One year,Fiber,No,16.0,2,72.67,N/A,No
+C100702,2024-03-26,39.0,Region 17,Month-to-month,No internet,Yes,9.0,2,15.0,$143.15,No
+C100703,2023-01-08,46.0,Region 08,One year,Fiber,Yes,23.0,2,66.81,"$1,585.05",No
+C100704,2022-02-26,,Region 05,Month-to-month,No internet,No,34.0,0,29.72,$888.98,No
+C100705,2022-09-28,46.0,Region 17,Month-to-month,No internet,Yes,27.0,2,17.03,N/A,No
+C100706,2024-04-23,47.0,Region 03,Month-to-month,No internet,No,8.0,0,16.26,$141.90,No
+C100707,2023-06-18,,Region 11,Two year,DSL,No,18.0,1,37.06,$657.70,No
+C100708,2021-10-30,,Region 04,Two year,DSL,No,38.0,1,45.62,"$1,647.99",No
+C100709,2022-11-18,70.0,Region 17,Month-to-month,No internet,No,25.0,1,17.33,$431.09,Yes
+C100710,2024-03-24,35.0,Region 06,Two year,Fiber,Yes,9.0,3,71.29,$642.74,No
+C100711,2023-06-01,51.0,Region 05,Month-to-month,No internet,No,19.0,1,15.0,$269.76,No
+C100712,2022-11-09,31.0,Region 06,Month-to-month,DSL,No,25.0,1,47.45,"$1,291.16",No
+C100713,2021-11-20,58.0,Region 17,Month-to-month,No internet,No,37.0,1,15.0,$507.67,No
+C100714,2023-10-09,34.0,Region 08,One year,No internet,No,14.0,2,15.0,$211.12,No
+C100715,2021-11-29,35.0,Region 09,One year,Fiber,Yes,37.0,0,56.29,"$2,111.59",No
+C100716,2023-10-02,58.0,Region 01,Month-to-month,DSL,Yes,15.0,0,30.39,$451.17,No
+C100717,2022-09-09,37.0,Region 05,Month-to-month,Fiber,Yes,27.0,0,46.03,"$1,306.70",No
+C100718,2024-11-26,41.0,Region 15,Two year,Fiber,No,1.0,1,58.92,$58.18,No
+C100719,2018-12-17,43.0,Region 01,Month-to-month,Fiber,Yes,72.0,2,81.72,"$6,183.90",No
+C100720,2022-01-26,37.0,Region 16,Month-to-month,Fiber,No,35.0,1,58.44,"$2,032.36",No
+C100721,2020-12-09,32.0,Region 08,Month-to-month,Fiber,No,48.0,2,67.0,"$3,260.78",Yes
+C100722,2024-01-26,69.0,Region 10,Two year,DSL,No,11.0,0,41.24,$465.51,No
+C100723,2023-11-15,18.0,Region 17,Two year,Fiber,Yes,13.0,1,54.96,$759.03,No
+C100724,2024-09-02,22.0,Region 04,Month-to-month,Fiber,Yes,3.0,3,67.35,$199.59,Yes
+C100725,2021-06-13,43.0,Region 15,Month-to-month,DSL,No,42.0,1,31.89,"$1,303.01",No
+C100726,2022-10-29,67.0,Region 01,Month-to-month,Fiber,Yes,26.0,2,73.34,"$1,892.98",No
+C100727,2024-03-03,73.0,Region 16,Month-to-month,No internet,Yes,9.0,3,15.0,$134.21,Yes
+C100728,2024-03-10,18.0,Region 10,Month-to-month,Fiber,No,9.0,2,78.39,$713.89,Yes
+C100729,2024-03-16,78.0,Region 11,Month-to-month,Fiber,Yes,9.0,0,71.9,$627.26,No
+C100730,2023-11-19,49.0,Region 13,Month-to-month,Fiber,Yes,13.0,1,66.93,$855.71,Yes
+C100731,2024-07-06,19.0,Region 17,Two year,DSL,No,5.0,1,44.0,$230.45,Yes
+C100732,2023-02-27,41.0,Region 08,Two year,DSL,No,22.0,1,42.59,$897.05,No
+C100733,2022-12-25,30.0,Region 05,Month-to-month,DSL,No,24.0,1,43.34,"$1,077.60",No
+C100734,2021-08-17,28.0,Region 05,Month-to-month,DSL,No,40.0,0,47.51,"$2,063.86",Yes
+C100735,2023-10-16,44.0,Region 09,Two year,No internet,Yes,14.0,3,24.64,$354.84,No
+C100736,2024-03-26,60.0,Region 17,One year,DSL,No,9.0,0,46.68,$406.94,Yes
+C100737,2020-01-10,58.0,Region 07,Month-to-month,DSL,No,59.0,1,42.08,"$2,485.37",No
+C100738,2024-09-21,56.0,Region 11,Month-to-month,DSL,Yes,3.0,2,47.4,N/A,No
+C100739,2023-12-31,34.0,Region 07,One year,Fiber,Yes,12.0,0,59.85,$655.60,No
+C100740,2024-01-04,41.0,Region 16,One year,DSL,No,11.0,1,53.9,$593.69,No
+C100741,2022-05-30,64.0,Region 14,Month-to-month,DSL,Yes,31.0,1,39.82,"$1,301.88",No
+C100742,2018-12-15,30.0,Region 14,Month-to-month,Fiber,No,72.0,2,71.73,"$5,282.77",No
+C100743,2020-03-27,34.0,Region 03,Month-to-month,DSL,No,57.0,1,40.46,"$2,392.84",No
+C100744,2023-07-10,25.0,Region 05,Month-to-month,Fiber,No,17.0,4,69.28,"$1,147.08",Yes
+C100745,2018-12-29,,Region 01,Two year,DSL,Yes,72.0,1,45.89,"$3,557.50",No
+C100746,2020-07-30,37.0,Region 08,Month-to-month,DSL,No,53.0,0,47.74,"$2,538.60",No
+C100747,2021-12-13,42.0,Region 07,One year,DSL,No,36.0,3,53.55,"$2,043.19",No
+C100748,2018-12-25,65.0,Region 06,One year,Fiber,Yes,72.0,1,62.85,"$4,298.15",No
+C100749,2021-08-04,29.0,Region 18,Month-to-month,No internet,No,40.0,3,15.0,$582.75,No
+C100750,2023-03-16,31.0,Region 09,Two year,Fiber,Yes,21.0,0,64.71,"$1,321.03",No
+C100751,2019-04-22,42.0,Region 04,Month-to-month,DSL,Yes,68.0,4,54.35,"$3,831.09",No
+C100752,2023-01-26,50.0,Region 17,Two year,No internet,Yes,23.0,1,37.25,$857.47,No
+C100753,2023-10-14,47.0,Region 06,Month-to-month,Fiber,Yes,14.0,0,61.51,$882.35,Yes
+C100754,2023-07-15,74.0,Region 07,One year,DSL,Yes,17.0,0,29.42,$525.83,No
+C100755,2023-12-26,39.0,Region 09,Month-to-month,DSL,Yes,12.0,0,38.2,$428.47,No
+C100756,2024-02-02,45.0,Region 11,Month-to-month,DSL,No,10.0,2,53.21,$566.26,No
+C100757,2024-04-27,54.0,Region 15,One year,Fiber,Yes,8.0,3,70.49,$548.04,Yes
+C100758,2019-05-23,35.0,Region 06,Month-to-month,DSL,Yes,67.0,0,57.34,"$3,517.16",No
+C100759,2023-11-12,34.0,Region 04,two year,Fiber,No,13.0,0,72.52,$995.87,No
+C100760,2023-12-01,46.0,Region 07,One year,Fiber,Yes,13.0,2,80.42,"$1,019.03",No
+C100761,2023-10-17,57.0,Region 15,Month-to-month,DSL,No,14.0,0,54.22,$807.79,Yes
+C100762,2020-02-18,,Region 11,One year,Fiber,No,58.0,3,70.57,"$4,223.54",No
+C100763,2020-04-10,38.0,Region 18,Month-to-month,DSL,Yes,56.0,0,61.64,"$3,896.37",No
+C100764,2022-08-30,52.0,Region 03,Month-to-month,Fiber,Yes,28.0,3,68.98,"$1,887.62",No
+C100765,2023-03-02,41.0,Region 18,Month-to-month,Fiber,Yes,22.0,2,67.5,"$1,346.59",No
+C100766,2023-02-22,35.0,Region 15,Month-to-month,Fiber,No,22.0,1,74.57,N/A,Yes
+C100767,2021-05-12,42.0,Region 06,One year,DSL,No,43.0,1,35.41,"$1,489.69",No
+C100768,2020-05-14,37.0,Region 15,Month-to-month,DSL,Yes,55.0,0,40.99,N/A,No
+C100769,2024-06-24,58.0,Region 08,two year,Fiber,No,6.0,2,60.99,$371.54,No
+C100770,2020-04-12,50.0,Region 13,Month-to-month,Fiber,No,56.0,1,68.31,"$3,693.21",No
+C100771,2020-12-05,72.0,Region 08,Two year,No internet,Yes,48.0,1,22.35,"$1,025.42",No
+C100772,2023-09-15,51.0,Region 12,Two year,Fiber,Yes,15.0,2,53.12,$774.54,No
+C100773,2023-07-13,41.0,Region 04,Two year,DSL,No,17.0,0,55.54,$993.44,No
+C100774,2022-08-11,68.0,Region 06,Month-to-month,Fiber,Yes,28.0,1,70.25,"$2,007.94",No
+C100775,2023-05-30,32.0,Region 03,One year,DSL,Yes,19.0,1,25.49,$556.23,No
+C100776,2023-07-21,44.0,Region 14,Month-to-month,Fiber,Yes,17.0,2,69.49,"$1,192.83",No
+C100777,2024-11-07,71.0,Region 13,One year,Fiber,No,1.0,2,57.35,$52.60,No
+C100778,2020-01-15,,Region 03,Month-to-month,DSL,No,59.0,0,35.21,"$2,151.35",No
+C100779,2023-07-22,42.0,Region 09,One year,Fiber,Yes,17.0,1,57.15,"$1,019.46",No
+C100780,2024-05-22,68.0,Region 08,One year,Fiber,No,7.0,1,81.09,N/A,No
+C100781,2024-06-10,50.0,Region 08,One year,Fiber,Yes,6.0,1,59.37,$333.60,No
+C100782,2022-05-27,26.0,Region 10,One year,Fiber,No,31.0,0,71.19,N/A,No
+C100783,2022-01-11,39.0,Region 15,Two year,DSL,Yes,35.0,2,47.44,"$1,568.87",No
+C100784,2022-02-04,57.0,Region 05,One year,Fiber,Yes,34.0,1,84.77,"$3,026.47",No
+C100785,2023-05-30,55.0,Region 12,Month-to-month,No internet,Yes,19.0,2,22.97,$427.83,No
+C100786,2024-03-10,52.0,Region 13,Month-to-month,Fiber,Yes,9.0,1,60.64,$521.70,Yes
+C100787,2023-08-01,52.0,Region 14,Two year,DSL,Yes,17.0,0,52.98,$892.37,No
+C100788,2024-03-03,52.0,Region 11,One year,No internet,No,9.0,1,33.09,$334.33,No
+C100789,2018-12-11,49.0,Region 13,One year,DSL,Yes,72.0,0,46.64,"$3,338.56",No
+C100790,2023-11-24,64.0,Region 03,Month-to-month,Fiber,Yes,13.0,1,73.45,$905.09,Yes
+C100791,2021-10-25,48.0,Region 10,Two year,No internet,Yes,38.0,0,15.0,$627.26,No
+C100792,2021-12-15,73.0,Region 15,month-to-month,Fiber,Yes,36.0,0,54.94,"$2,020.92",Yes
+C100793,2023-07-11,50.0,Region 10,Month-to-month,DSL,Yes,17.0,1,53.82,$916.17,No
+C100794,2023-08-26,28.0,Region 18,Month-to-month,No internet,Yes,16.0,0,20.08,$321.37,Yes
+C100795,2022-12-07,42.0,Region 10,One year,DSL,Yes,24.0,1,49.81,"$1,193.31",No
+C100796,2022-03-31,51.0,Region 01,Month-to-month,No internet,Yes,33.0,3,15.8,$546.76,No
+C100797,2022-06-05,35.0,Region 13,Two year,DSL,Yes,30.0,1,37.8,"$1,173.03",No
+C100798,2024-08-30,25.0,Region 08,one year,DSL,Yes,4.0,1,41.67,$161.83,No
+C100799,2022-03-05,18.0,Region 16,One year,DSL,No,33.0,1,41.4,"$1,427.74",No
+C100800,2021-01-19,,Region 06,Month-to-month,No internet,No,47.0,0,17.67,$822.72,No
+C100801,2023-10-14,30.0,Region 08,Two year,Fiber,Yes,14.0,4,61.71,$885.43,Yes
+C100802,2023-01-16,55.0,Region 18,Month-to-month,Fiber,Yes,23.0,2,59.25,"$1,236.01",No
+C100803,2024-04-04,25.0,Region 16,Month-to-month,Fiber,Yes,8.0,2,68.78,$524.11,Yes
+C100804,2021-02-27,62.0,Region 05,Month-to-month,DSL,Yes,46.0,1,37.66,"$1,774.78",No
+C100805,2023-09-05,50.0,Region 13,Two year,Fiber,No,15.0,2,44.54,$707.02,No
+C100806,2021-05-26,53.0,Region 05,One year,No internet,Yes,43.0,2,20.71,$868.64,Yes
+C100807,2018-12-22,40.0,Region 17,Month-to-month,No internet,No,72.0,1,30.29,"$2,180.17",No
+C100808,2022-05-17,26.0,Region 09,One year,Fiber,Yes,31.0,1,72.5,"$2,294.29",No
+C100809,2022-05-23,31.0,Region 04,Month-to-month,Fiber,Yes,31.0,3,71.04,"$2,245.18",No
+C100810,2023-12-30,59.0,Region 08,Month-to-month,DSL,Yes,12.0,0,41.13,$520.68,Yes
+C100811,2023-08-12,40.0,Region 17,One year,Fiber,Yes,16.0,3,56.57,$912.68,Yes
+C100812,2023-12-09,22.0,Region 03,Month-to-month,Fiber,Yes,12.0,2,52.68,$634.65,Yes
+C100813,2023-02-04,27.0,Region 03,One year,Fiber,Yes,22.0,2,64.66,"$1,442.93",No
+C100814,2024-03-16,27.0,Region 18,One year,No internet,No,9.0,2,18.78,N/A,No
+C100815,2023-09-19,50.0,Region 09,Month-to-month,Fiber,Yes,15.0,3,72.61,N/A,Yes
+C100816,2018-12-09,46.0,Region 16,Month-to-month,DSL,No,72.0,0,56.72,"$4,144.71",No
+C100817,2019-03-25,60.0,Region 13,One year,DSL,No,69.0,1,34.77,"$2,452.70",No
+C100818,2024-07-14,69.0,Region 16,one year,DSL,No,5.0,2,42.19,$209.20,No
+C100819,2024-07-20,32.0,Region 01,Month-to-month,Fiber,Yes,5.0,1,58.96,$285.37,No
+C100820,2023-05-14,,Region 04,Month-to-month,DSL,No,19.0,1,47.97,$974.20,No
+C100821,2021-10-03,32.0,Region 13,One year,Fiber,No,38.0,2,68.61,"$2,541.01",No
+C100822,2023-08-22,51.0,Region 05,One year,Fiber,Yes,16.0,1,63.64,$954.22,No
+C100823,2022-12-06,,Region 06,Month-to-month,No internet,Yes,24.0,1,25.65,$613.39,Yes
+C100824,2022-08-18,25.0,Region 09,Month-to-month,DSL,No,28.0,2,39.18,"$1,154.97",No
+C100825,2023-03-22,,Region 05,Two year,Fiber,Yes,21.0,1,76.56,"$1,659.85",No
+C100826,2024-04-17,53.0,Region 09,Month-to-month,DSL,Yes,8.0,1,52.53,$423.73,No
+C100827,2019-03-20,50.0,Region 09,Two year,DSL,Yes,69.0,1,54.88,"$3,856.33",No
+C100828,2021-10-26,45.0,Region 11,Month-to-month,No internet,Yes,38.0,0,29.58,"$1,143.72",No
+C100829,2022-06-09,38.0,Region 16,Month-to-month,No internet,Yes,30.0,0,20.21,$602.74,No
+C100830,2023-07-01,57.0,Region 11,One year,DSL,No,18.0,2,26.97,$492.39,No
+C100831,2022-07-04,57.0,Region 01,month-to-month,No internet,No,29.0,0,38.03,"$1,093.66",No
+C100832,2022-01-05,55.0,Region 17,Month-to-month,No internet,No,35.0,2,15.0,$538.46,No
+C100833,2021-09-16,41.0,Region 04,Month-to-month,DSL,No,39.0,2,40.68,"$1,580.02",No
+C100834,2023-10-07,57.0,Region 03,Two year,Fiber,No,14.0,0,77.46,"$1,001.08",No
+C100835,2021-09-21,53.0,Region 15,One year,DSL,Yes,39.0,0,46.37,N/A,No
+C100836,2024-11-05,54.0,Region 04,Two year,DSL,No,1.0,2,46.32,$46.73,No
+C100837,2023-04-15,63.0,Region 12,Two year,No internet,No,20.0,0,29.71,$601.58,No
+C100838,2021-06-04,31.0,Region 07,One year,Fiber,Yes,42.0,0,49.75,"$2,170.07",Yes
+C100839,2023-08-01,50.0,Region 13,Two year,Fiber,Yes,17.0,4,71.41,"$1,158.15",No
+C100840,2024-05-22,56.0,Region 12,Month-to-month,Fiber,No,7.0,2,51.42,$361.23,Yes
+C100841,2022-03-06,24.0,Region 07,One year,DSL,No,33.0,0,42.05,"$1,337.08",No
+C100842,2023-10-26,70.0,Region 04,One year,DSL,No,14.0,0,56.57,$727.98,No
+C100843,2021-03-29,41.0,Region 17,Two year,No internet,No,45.0,2,23.29,"$1,025.70",No
+C100844,2020-05-23,49.0,Region 17,One year,Fiber,No,55.0,3,67.81,"$3,762.89",Yes
+C100845,2024-05-27,36.0,Region 17,One year,No internet,No,7.0,0,15.0,N/A,No
+C100846,2024-09-16,65.0,Region 07,Month-to-month,DSL,No,3.0,2,46.8,$144.63,Yes
+C100847,2021-08-19,33.0,Region 08,One year,Fiber,No,40.0,2,59.36,"$2,446.84",No
+C100848,2023-02-28,40.0,Region 01,One year,No internet,No,22.0,2,15.0,$301.97,No
+C100849,2020-06-21,,Region 14,Month-to-month,No internet,Yes,54.0,0,29.29,"$1,716.25",Yes
+C100850,2021-07-31,67.0,Region 10,Month-to-month,DSL,Yes,41.0,1,44.23,"$1,863.54",Yes
+C100851,2023-07-16,32.0,Region 16,Month-to-month,Fiber,Yes,17.0,2,68.41,"$1,128.22",No
+C100852,2023-10-18,50.0,Region 03,One year,DSL,Yes,14.0,2,41.6,$546.90,No
+C100853,2019-08-17,36.0,Region 05,Two year,DSL,Yes,64.0,1,52.73,"$3,423.75",No
+C100854,2024-06-17,28.0,Region 14,One year,Fiber,Yes,6.0,2,51.94,$312.16,No
+C100855,2021-12-01,18.0,Region 06,One year,DSL,No,37.0,1,35.02,"$1,242.10",No
+C100856,2020-10-01,37.0,Region 08,one year,Fiber,Yes,51.0,2,63.05,"$3,205.13",No
+C100857,2023-11-27,25.0,Region 04,Month-to-month,DSL,Yes,13.0,0,32.03,N/A,No
+C100858,2020-10-24,28.0,Region 04,Month-to-month,No internet,No,50.0,3,21.61,"$1,020.31",No
+C100859,2023-03-11,,Region 01,Two year,DSL,No,21.0,2,48.52,"$1,001.05",No
+C100860,2022-05-16,50.0,Region 06,One year,DSL,Yes,31.0,0,43.33,"$1,333.11",No
+C100861,2021-07-29,58.0,Region 05,Two year,Fiber,No,41.0,3,67.46,"$2,724.16",No
+C100862,2024-01-20,38.0,Region 04,One year,DSL,Yes,11.0,2,45.46,$515.62,Yes
+C100863,2024-01-30,43.0,Region 07,Month-to-month,Fiber,Yes,11.0,3,84.03,$969.68,Yes
+C100864,2024-01-01,82.0,Region 01,Month-to-month,DSL,Yes,12.0,0,49.74,$655.12,Yes
+C100865,2024-02-21,37.0,Region 11,Month-to-month,DSL,Yes,10.0,2,32.26,$325.95,Yes
+C100866,2023-11-18,,Region 06,Month-to-month,No internet,Yes,13.0,2,25.89,$331.64,No
+C100867,2022-05-09,,Region 05,Month-to-month,No internet,Yes,31.0,2,15.0,$446.44,No
+C100868,2022-03-06,44.0,Region 10,Month-to-month,DSL,Yes,33.0,0,55.58,N/A,No
+C100869,2022-05-17,73.0,Region 18,Two year,No internet,Yes,31.0,3,32.84,$979.87,No
+C100870,2023-03-31,37.0,Region 05,Month-to-month,Fiber,No,21.0,3,52.49,"$1,104.88",No
+C100871,2021-10-21,38.0,Region 08,Month-to-month,No internet,Yes,38.0,1,19.15,$780.93,No
+C100872,2019-02-18,49.0,Region 15,Month-to-month,Fiber,Yes,70.0,2,59.91,"$4,441.00",No
+C100873,2024-04-14,49.0,Region 12,One year,Fiber,Yes,8.0,4,61.07,$512.88,No
+C100874,2020-09-11,35.0,Region 09,Month-to-month,No internet,No,51.0,0,15.0,$749.43,No
+C100875,2021-10-29,18.0,Region 04,Month-to-month,DSL,Yes,38.0,0,49.6,"$1,861.46",No
+C100876,2018-12-25,48.0,Region 18,Month-to-month,DSL,Yes,72.0,0,47.06,"$3,533.56",No
+C100877,2019-09-17,26.0,Region 13,One year,DSL,No,63.0,3,38.9,"$2,510.41",No
+C100878,2023-08-16,36.0,Region 14,Two year,Fiber,No,16.0,2,45.44,$704.05,No
+C100879,2019-10-06,45.0,Region 16,Two year,DSL,No,62.0,2,43.77,"$2,505.19",No
+C100880,2024-01-09,63.0,Region 17,Month-to-month,No internet,No,11.0,1,15.0,$166.35,No
+C100881,2018-12-20,37.0,Region 15,Two year,No internet,Yes,72.0,1,36.25,"$2,690.02",No
+C100882,2019-12-05,32.0,Region 04,Two year,DSL,Yes,60.0,1,43.92,"$2,537.74",No
+C100883,2020-05-30,46.0,Region 11,Month-to-month,Fiber,Yes,55.0,1,68.73,"$3,793.91",No
+C100884,2023-04-06,61.0,Region 14,Month-to-month,Fiber,Yes,20.0,1,58.76,"$1,162.14",No
+C100885,2022-01-16,53.0,Region 04,Month-to-month,No internet,Yes,35.0,0,15.0,$500.28,No
+C100886,2022-07-04,40.0,Region 12,One year,No internet,No,29.0,1,18.22,$540.46,No
+C100887,2024-03-12,41.0,Region 06,Two year,Fiber,Yes,9.0,2,50.53,$437.73,No
+C100888,2023-01-29,29.0,Region 18,One year,DSL,Yes,23.0,2,54.3,"$1,181.21",No
+C100889,2022-03-04,44.0,Region 01,Month-to-month,Fiber,Yes,33.0,1,68.33,"$2,072.82",No
+C100890,2022-02-03,51.0,Region 03,Month-to-month,Fiber,Yes,34.0,4,79.09,"$2,583.43",No
+C100891,2022-10-03,45.0,Region 06,Two year,DSL,Yes,26.0,0,41.26,$992.23,No
+C100892,2020-02-13,27.0,Region 01,One year,Fiber,No,58.0,2,63.36,"$3,718.56",No
+C100893,2023-06-28,37.0,Region 01,Two year,No internet,Yes,18.0,3,34.1,$578.54,No
+C100894,2023-02-18,59.0,Region 09,One year,Fiber,Yes,22.0,3,68.91,"$1,453.06",No
+C100895,2023-09-23,47.0,Region 14,Month-to-month,Fiber,Yes,15.0,5,66.16,$997.23,Yes
+C100896,2023-10-04,37.0,Region 11,One year,DSL,Yes,14.0,1,46.57,$640.73,Yes
+C100897,2018-12-05,72.0,Region 10,Two year,No internet,No,72.0,0,15.93,"$1,120.77",No
+C100898,2023-06-24,53.0,Region 06,Month-to-month,DSL,No,18.0,1,37.28,$689.12,No
+C100899,2024-08-30,,Region 12,One year,DSL,No,4.0,1,44.36,$187.70,No
+C100900,2022-01-31,74.0,Region 14,Month-to-month,DSL,Yes,35.0,0,40.3,"$1,467.90",No
+C100901,2024-07-22,55.0,Region 11,Two year,No internet,Yes,5.0,1,15.0,N/A,No
+C100902,2024-03-20,49.0,Region 02,Month-to-month,No internet,Yes,9.0,1,15.0,$137.77,No
+C100903,2020-09-25,62.0,Region 15,One year,DSL,Yes,51.0,0,40.13,"$1,983.98",No
+C100904,2023-06-12,74.0,Region 03,Two year,DSL,No,18.0,1,33.32,$623.31,No
+C100905,2020-10-29,52.0,Region 13,Month-to-month,DSL,No,50.0,1,44.01,"$2,140.34",No
+C100906,2023-06-24,42.0,Region 05,Month-to-month,No internet,Yes,18.0,0,26.08,$492.31,No
+C100907,2021-08-08,44.0,Region 10,Two year,DSL,Yes,40.0,2,37.2,"$1,535.42",No
+C100908,2023-06-14,,Region 17,One year,Fiber,No,18.0,1,66.94,"$1,180.53",Yes
+C100909,2023-02-02,35.0,Region 14,Month-to-month,Fiber,Yes,22.0,1,60.82,N/A,Yes
+C100910,2023-10-15,58.0,Region 03,Month-to-month,Fiber,Yes,14.0,1,58.39,$734.93,Yes
+C100911,2021-11-22,18.0,Region 17,month-to-month,No internet,Yes,37.0,0,20.46,$752.00,No
+C100912,2023-04-27,25.0,Region 04,One year,No internet,Yes,20.0,1,15.0,$292.87,No
+C100913,2023-01-13,38.0,Region 14,Month-to-month,Fiber,No,23.0,2,67.64,"$1,500.24",No
+C100914,2022-08-13,21.0,Region 06,Month-to-month,Fiber,Yes,28.0,2,60.6,"$1,704.58",No
+C100915,2022-10-07,46.0,Region 11,One year,No internet,Yes,26.0,0,15.72,$413.65,No
+C100916,2021-02-05,,Region 12,One year,DSL,Yes,46.0,1,45.06,"$2,145.38",No
+C100917,2024-05-15,24.0,Region 02,Month-to-month,No internet,Yes,7.0,1,33.07,N/A,Yes
+C100918,2023-11-15,29.0,Region 18,One year,DSL,Yes,13.0,2,43.1,$547.82,No
+C100919,2022-01-15,46.0,Region 01,Two year,DSL,Yes,35.0,2,49.15,"$1,601.83",Yes
+C100920,2022-07-29,55.0,Region 01,Month-to-month,DSL,No,29.0,0,40.08,N/A,No
+C100921,2020-07-01,37.0,Region 06,Month-to-month,No internet,Yes,54.0,1,15.0,$821.59,No
+C100922,2022-01-31,44.0,Region 02,One year,Fiber,No,35.0,4,62.75,"$2,149.64",No
+C100923,2021-05-22,44.0,Region 01,One year,DSL,Yes,43.0,1,50.7,"$2,202.82",No
+C100924,2021-10-03,18.0,Region 15,two year,Fiber,Yes,38.0,3,67.85,"$2,602.94",No
+C100925,2022-08-19,43.0,Region 12,Month-to-month,Fiber,Yes,28.0,2,62.97,"$1,759.82",No
+C100926,2022-08-12,27.0,Region 11,Two year,DSL,No,28.0,2,55.99,"$1,584.77",No
+C100927,2022-11-06,,Region 11,Two year,Fiber,No,25.0,2,64.98,"$1,670.10",No
+C100928,2023-12-29,51.0,Region 16,Month-to-month,DSL,Yes,12.0,0,57.49,$733.05,No
+C100929,2024-06-17,33.0,Region 17,Two year,Fiber,No,6.0,2,58.8,$355.34,Yes
+C100930,2024-05-19,39.0,Region 03,Two year,DSL,No,7.0,2,44.54,$327.15,No
+C100931,2018-12-20,54.0,Region 04,Month-to-month,DSL,Yes,72.0,2,42.31,"$3,132.40",No
+C100932,2018-12-16,24.0,Region 18,One year,DSL,Yes,72.0,3,44.75,"$3,293.79",No
+C100933,2021-12-29,,Region 17,One year,Fiber,No,36.0,0,67.94,"$2,455.77",No
+C100934,2024-01-28,33.0,Region 03,Month-to-month,Fiber,No,11.0,3,67.69,$757.39,Yes
+C100935,2023-08-13,20.0,Region 06,Month-to-month,Fiber,Yes,16.0,3,58.61,$917.42,Yes
+C100936,2021-07-09,43.0,Region 11,Month-to-month,Fiber,Yes,41.0,1,53.71,"$2,107.91",Yes
+C100937,2024-07-27,82.0,Region 08,One year,Fiber,No,5.0,3,59.5,$301.26,No
+C100938,2023-11-14,50.0,Region 12,Two year,Fiber,Yes,13.0,1,60.35,$786.31,No
+C100939,2024-03-17,55.0,Region 04,Month-to-month,No internet,No,9.0,1,18.71,$193.39,No
+C100940,2019-01-02,,Region 18,Two year,Fiber,Yes,72.0,0,66.48,"$5,100.43",No
+C100941,2021-09-10,,Region 11,One year,No internet,Yes,39.0,2,17.16,$631.53,No
+C100942,2024-03-03,46.0,Region 11,One year,Fiber,No,9.0,3,71.77,$671.77,No
+C100943,2019-11-15,43.0,Region 17,One year,Fiber,No,61.0,0,61.38,"$3,718.65",No
+C100944,2019-03-10,48.0,Region 12,One year,DSL,No,69.0,0,32.19,"$2,174.03",No
+C100945,2023-11-13,30.0,Region 07,One year,Fiber,Yes,13.0,2,75.26,$902.86,No
+C100946,2022-04-26,50.0,Region 05,Month-to-month,No internet,Yes,32.0,1,27.2,$869.62,No
+C100947,2023-06-23,53.0,Region 05,Two year,Fiber,No,18.0,2,62.2,"$1,088.72",No
+C100948,2023-09-14,37.0,Region 09,month-to-month,No internet,No,15.0,1,27.19,$390.37,Yes
+C100949,2024-11-05,68.0,Region 10,Two year,Fiber,Yes,1.0,5,42.43,$42.02,No
+C100950,2023-08-05,57.0,Region 09,One year,DSL,No,16.0,2,41.22,$691.38,No
+C100951,2021-12-14,59.0,Region 13,Month-to-month,Fiber,Yes,36.0,1,50.33,"$2,003.78",Yes
+C100952,2022-04-19,21.0,Region 14,Month-to-month,DSL,No,32.0,1,45.16,N/A,Yes
+C100953,2021-12-02,30.0,Region 01,Month-to-month,DSL,Yes,37.0,1,42.81,"$1,420.76",No
+C100954,2020-03-31,40.0,Region 03,Two year,Fiber,Yes,57.0,1,63.89,"$3,809.11",No
+C100955,2023-05-15,62.0,Region 05,One year,DSL,No,19.0,3,44.04,$751.92,No
+C100956,2024-06-02,45.0,Region 09,One year,DSL,Yes,6.0,0,40.45,$231.11,No
+C100957,2022-09-22,48.0,Region 03,Two year,Fiber,Yes,27.0,4,62.79,"$1,785.64",No
+C100958,2020-06-17,20.0,Region 05,Two year,No internet,Yes,54.0,1,15.0,$810.40,No
+C100959,2024-05-05,43.0,Region 08,One year,No internet,No,7.0,1,20.4,$142.72,No
+C100960,2020-05-23,44.0,Region 13,Two year,Fiber,Yes,55.0,1,64.84,"$3,384.85",No
+C100961,2024-02-29,50.0,Region 15,Two year,DSL,No,10.0,0,35.21,$344.10,No
+C100962,2023-02-05,49.0,Region 04,Two year,No internet,Yes,22.0,1,33.83,$744.28,No
+C100963,2022-12-26,30.0,Region 09,Month-to-month,Fiber,Yes,24.0,1,54.33,"$1,243.86",Yes
+C100964,2022-01-28,38.0,Region 04,Month-to-month,No internet,No,35.0,1,15.17,$483.52,No
+C100965,2023-03-04,53.0,Region 06,One year,No internet,No,21.0,2,15.0,$312.81,No
+C100966,2023-02-09,65.0,Region 01,Month-to-month,No internet,Yes,22.0,0,15.0,$325.72,No
+C100967,2022-06-16,44.0,Region 14,One year,DSL,Yes,30.0,3,42.4,"$1,297.47",No
+C100968,2024-01-28,32.0,Region 13,Month-to-month,Fiber,No,11.0,0,74.03,$807.71,Yes
+C100969,2023-01-02,54.0,Region 01,One year,Fiber,Yes,23.0,3,73.88,"$1,714.91",No
+C100970,2019-01-03,58.0,Region 11,Two year,DSL,No,72.0,0,41.7,"$2,782.66",No
+C100971,2021-07-11,51.0,Region 09,One year,DSL,Yes,41.0,1,54.62,"$2,139.51",No
+C100972,2022-10-22,53.0,Region 08,Month-to-month,Fiber,No,26.0,5,67.43,"$1,582.74",Yes
+C100973,2023-01-21,40.0,Region 05,Month-to-month,Fiber,Yes,23.0,3,62.33,"$1,455.48",Yes
+C100974,2022-08-05,54.0,Region 01,One year,No internet,Yes,28.0,2,15.0,N/A,No
+C100975,2023-04-14,50.0,Region 03,Month-to-month,Fiber,No,20.0,2,74.88,"$1,543.07",Yes
+C100976,2018-12-05,32.0,Region 06,Two year,Fiber,Yes,72.0,2,77.67,"$5,720.21",No
+C100977,2023-07-11,79.0,Region 18,One year,No internet,Yes,17.0,0,24.74,$410.63,No
+C100978,2020-06-29,60.0,Region 14,One year,DSL,No,54.0,1,40.8,"$2,075.84",No
+C100979,2020-04-04,39.0,Region 16,One year,Fiber,Yes,56.0,2,69.36,"$3,712.73",No
+C100980,2023-01-09,49.0,Region 16,One year,Fiber,Yes,23.0,3,67.1,"$1,525.11",Yes
+C100981,2020-07-10,41.0,Region 16,One year,Fiber,Yes,53.0,2,62.24,"$3,261.94",No
+C100982,2022-04-29,41.0,Region 14,Month-to-month,DSL,Yes,32.0,2,43.63,"$1,406.88",No
+C100983,2023-07-30,90.0,Region 10,Two year,Fiber,No,17.0,3,60.63,$975.25,No
+C100984,2021-02-10,79.0,Region 14,Month-to-month,No internet,Yes,46.0,0,26.62,"$1,280.62",No
+C100985,2023-06-07,40.0,Region 14,Month-to-month,DSL,No,18.0,2,37.84,$658.91,No
+C100986,2022-10-08,47.0,Region 17,Month-to-month,DSL,Yes,26.0,1,28.77,$680.32,Yes
+C100987,2023-07-31,58.0,Region 12,One year,No internet,Yes,17.0,0,23.81,$427.15,No
+C100988,2019-04-20,52.0,Region 02,Month-to-month,Fiber,No,68.0,3,65.82,"$4,582.39",No
+C100989,2023-10-04,59.0,Region 12,Month-to-month,DSL,Yes,14.0,0,51.88,$723.49,No
+C100990,2023-04-19,57.0,Region 14,One year,DSL,Yes,20.0,0,41.12,$866.81,No
+C100991,2022-11-18,54.0,Region 05,One year,Fiber,Yes,25.0,2,66.91,"$1,650.67",No
+C100992,2021-12-01,37.0,Region 03,Two year,No internet,No,37.0,2,29.18,"$1,017.58",No
+C100993,2023-04-22,36.0,Region 17,Month-to-month,DSL,Yes,20.0,2,40.96,$830.11,Yes
+C100994,2024-01-11,49.0,Region 14,Month-to-month,DSL,Yes,11.0,0,36.34,$384.68,No
+C100995,2021-06-12,63.0,Region 12,Month-to-month,Fiber,Yes,42.0,3,59.55,"$2,351.19",No
+C100996,2024-05-03,53.0,Region 13,Month-to-month,Fiber,Yes,7.0,4,74.17,$498.65,Yes
+C100997,2024-07-29,,Region 10,Month-to-month,Fiber,Yes,5.0,4,58.25,$267.08,Yes
+C100998,2024-07-06,32.0,Region 10,Month-to-month,DSL,Yes,5.0,3,44.87,$222.30,Yes
+C100999,2018-12-12,71.0,Region 18,one year,No internet,Yes,72.0,1,19.29,"$1,442.95",No
+C101000,2020-03-09,49.0,Region 12,Month-to-month,DSL,No,57.0,0,49.66,"$2,726.53",No
+C101001,2021-08-21,40.0,Region 10,One year,Fiber,Yes,40.0,3,65.47,"$2,490.02",No
+C101002,2023-01-11,50.0,Region 17,Month-to-month,Fiber,Yes,23.0,2,70.27,"$1,660.34",Yes
+C101003,2023-05-25,59.0,Region 11,Month-to-month,Fiber,No,19.0,2,57.69,"$1,077.08",Yes
+C101004,2022-04-22,50.0,Region 08,One year,DSL,No,32.0,2,58.66,"$1,977.14",No
+C101005,2024-01-31,54.0,Region 08,Two year,Fiber,Yes,11.0,2,96.47,"$1,117.44",No
+C101006,2022-12-30,44.0,Region 09,Month-to-month,Fiber,No,24.0,2,66.89,"$1,585.05",No
+C101007,2019-12-06,54.0,Region 01,Month-to-month,No internet,No,60.0,1,18.47,"$1,119.67",No
+C101008,2023-10-14,61.0,Region 11,Two year,Fiber,No,14.0,0,53.26,N/A,No
+C101009,2020-09-28,43.0,Region 12,Two year,Fiber,Yes,51.0,2,73.75,"$3,870.08",No
+C101010,2023-06-05,54.0,Region 09,Month-to-month,Fiber,No,18.0,1,57.25,"$1,084.87",No
+C101011,2023-06-21,18.0,Region 13,Two year,No internet,No,18.0,2,27.75,$518.50,No
+C101012,2020-02-20,39.0,Region 10,Two year,Fiber,Yes,58.0,6,77.92,"$4,164.59",No
+C101013,2023-06-19,26.0,Region 06,Month-to-month,Fiber,Yes,18.0,0,73.99,"$1,248.22",No
+C101014,2023-07-02,31.0,Region 16,Two year,Fiber,Yes,18.0,1,78.22,"$1,333.59",No
+C101015,2024-06-13,52.0,Region 07,Month-to-month,DSL,Yes,6.0,1,35.03,$210.28,Yes
+C101016,2022-12-27,35.0,Region 03,month-to-month,DSL,Yes,24.0,0,31.57,$756.53,No
+C101017,2020-11-10,54.0,Region 04,Month-to-month,Fiber,No,49.0,3,76.49,"$3,525.38",No
+C101018,2020-02-13,56.0,Region 10,One year,DSL,Yes,58.0,2,46.25,"$2,775.13",No
+C101019,2022-03-29,60.0,Region 10,Two year,No internet,No,33.0,0,22.9,$801.43,No
+C101020,2022-08-13,36.0,Region 04,Two year,No internet,Yes,28.0,2,15.0,$464.32,No
+C101021,2022-11-24,45.0,Region 07,One year,Fiber,Yes,25.0,3,58.01,"$1,356.05",No
+C101022,2024-01-06,30.0,Region 04,Two year,No internet,Yes,11.0,1,15.0,$161.00,No
+C101023,2021-02-04,46.0,Region 18,Two year,DSL,No,46.0,1,31.16,"$1,342.52",No
+C101024,2022-01-16,55.0,Region 01,Month-to-month,DSL,No,35.0,0,51.1,"$1,803.00",No
+C101025,2023-07-17,75.0,Region 18,Two year,DSL,Yes,17.0,1,52.92,$944.03,No
+C101026,2023-01-17,43.0,Region 09,Month-to-month,DSL,Yes,23.0,4,48.82,"$1,094.25",Yes
+C101027,2022-11-12,39.0,Region 01,Month-to-month,DSL,No,25.0,2,51.85,"$1,287.58",Yes
+C101028,2023-09-30,41.0,Region 13,Month-to-month,DSL,Yes,15.0,1,41.76,$638.88,No
+C101029,2024-06-06,41.0,Region 02,One year,Fiber,No,6.0,2,49.36,$309.14,No
+C101030,2022-07-10,45.0,Region 10,One year,Fiber,Yes,29.0,3,58.07,"$1,765.68",Yes
+C101031,2023-03-22,29.0,Region 14,one year,DSL,No,21.0,0,54.39,"$1,241.43",No
+C101032,2020-11-03,18.0,Region 11,One year,Fiber,No,49.0,3,72.82,"$3,528.36",Yes
+C101033,2022-06-27,56.0,Region 08,Month-to-month,DSL,Yes,30.0,0,40.84,"$1,191.69",No
+C101034,2023-01-02,43.0,Region 11,Month-to-month,Fiber,No,23.0,1,65.07,"$1,375.33",No
+C101035,2023-12-24,28.0,Region 04,Month-to-month,No internet,Yes,12.0,1,27.83,$321.43,Yes
+C101036,2024-03-09,69.0,Region 15,Month-to-month,No internet,Yes,9.0,2,20.37,$186.92,No
+C101037,2023-09-04,53.0,Region 08,Month-to-month,Fiber,Yes,15.0,5,58.02,$873.03,Yes
+C101038,2022-09-14,58.0,Region 09,Month-to-month,Fiber,Yes,27.0,1,59.56,"$1,697.30",No
+C101039,2023-07-04,59.0,Region 18,Month-to-month,Fiber,Yes,17.0,3,67.41,"$1,050.23",Yes
+C101040,2019-06-04,39.0,Region 08,Month-to-month,Fiber,Yes,67.0,2,60.08,"$4,285.24",No
+C101041,2022-10-12,,Region 05,One year,No internet,No,26.0,2,24.95,$632.18,No
+C101042,2020-06-16,43.0,Region 03,Two year,Fiber,No,54.0,1,62.59,"$3,483.03",No
+C101043,2020-08-14,52.0,Region 14,Month-to-month,Fiber,Yes,52.0,3,67.98,"$3,709.43",No
+C101044,2022-10-16,50.0,Region 01,One year,Fiber,No,26.0,4,60.45,"$1,552.15",No
+C101045,2023-12-17,,Region 06,One year,DSL,Yes,12.0,0,46.36,$548.17,No
+C101046,2023-05-17,62.0,Region 06,Month-to-month,Fiber,No,19.0,3,68.69,"$1,192.10",Yes
+C101047,2018-12-15,28.0,Region 08,Month-to-month,Fiber,Yes,72.0,2,69.88,N/A,No
+C101048,2020-09-01,40.0,Region 03,Two year,Fiber,Yes,52.0,1,71.19,"$3,342.99",No
+C101049,2018-12-23,30.0,Region 13,One year,Fiber,Yes,72.0,4,82.8,"$5,546.88",No
+C101050,2024-04-05,53.0,Region 14,Month-to-month,Fiber,No,8.0,3,69.06,$563.66,No
+C101051,2024-02-09,49.0,Region 12,Month-to-month,DSL,No,10.0,3,43.63,$491.31,Yes
+C101052,2022-09-07,,Region 03,Month-to-month,Fiber,Yes,27.0,2,67.15,"$1,661.33",Yes
+C101053,2021-02-20,34.0,Region 08,Month-to-month,No internet,Yes,46.0,1,15.0,$713.02,No
+C101054,2022-04-11,52.0,Region 03,Two year,Fiber,Yes,32.0,3,62.02,"$2,054.88",No
+C101055,2023-11-14,55.0,Region 01,Month-to-month,DSL,Yes,13.0,1,39.43,$562.24,No
+C101056,2024-01-03,38.0,Region 08,One year,No internet,Yes,11.0,2,28.18,$314.75,Yes
+C101057,2021-08-14,,Region 03,Month-to-month,DSL,No,40.0,0,46.6,"$1,808.11",No
+C101058,2024-06-14,19.0,Region 02,One year,DSL,No,6.0,2,56.21,$340.74,No
+C101059,2024-03-19,25.0,Region 03,One year,Fiber,No,9.0,3,67.82,$596.20,Yes
+C101060,2023-07-07,65.0,Region 18,Month-to-month,DSL,Yes,17.0,1,40.15,$626.80,No
+C101061,2024-05-26,51.0,Region 01,One year,No internet,No,7.0,0,21.73,$147.59,No
+C101062,2023-11-04,24.0,Region 03,One year,No internet,No,13.0,2,15.0,$183.03,No
+C101063,2023-10-28,38.0,Region 04,Month-to-month,DSL,Yes,14.0,2,48.13,$673.21,Yes
+C101064,2022-10-13,31.0,Region 03,Month-to-month,No internet,Yes,26.0,1,24.36,$633.31,Yes
+C101065,2023-03-09,33.0,Region 01,Month-to-month,Fiber,Yes,21.0,1,63.46,"$1,224.80",Yes
+C101066,2020-12-04,22.0,Region 12,Two year,No internet,No,48.0,2,15.54,$784.35,No
+C101067,2022-09-04,38.0,Region 17,One year,Fiber,Yes,27.0,0,56.86,"$1,607.25",Yes
+C101068,2023-12-21,29.0,Region 10,Month-to-month,DSL,Yes,12.0,1,49.41,$563.48,Yes
+C101069,2023-11-05,62.0,Region 12,Two year,No internet,No,13.0,1,15.0,$195.11,No
+C101070,2020-06-02,53.0,Region 18,Month-to-month,DSL,Yes,55.0,2,54.35,"$3,157.00",No
+C101071,2022-04-18,55.0,Region 04,Month-to-month,DSL,Yes,32.0,0,54.19,"$1,624.24",No
+C101072,2018-12-18,57.0,Region 11,One year,Fiber,Yes,72.0,4,65.98,"$4,614.50",No
+C101073,2023-09-05,29.0,Region 11,Month-to-month,DSL,No,15.0,1,49.69,$684.67,No
+C101074,2024-02-24,72.0,Region 17,One year,Fiber,Yes,10.0,3,75.44,$742.67,No
+C101075,2022-09-29,56.0,Region 14,Month-to-month,DSL,Yes,27.0,0,49.39,"$1,407.90",Yes
+C101076,2022-07-18,36.0,Region 13,Month-to-month,DSL,No,29.0,1,44.58,"$1,288.84",No
+C101077,2024-09-10,40.0,Region 10,Month-to-month,DSL,No,3.0,2,41.22,$136.31,No
+C101078,2024-01-15,49.0,Region 05,One year,Fiber,No,11.0,3,65.61,$725.06,No
+C101079,2018-12-28,36.0,Region 11,One year,DSL,Yes,72.0,0,46.95,"$3,418.69",No
+C101080,2023-05-01,30.0,Region 09,One year,Fiber,Yes,20.0,0,65.56,"$1,260.70",No
+C101081,2024-05-16,44.0,Region 09,One year,DSL,Yes,7.0,1,49.59,$335.47,No
+C101082,2020-12-26,67.0,Region 17,One year,Fiber,Yes,48.0,4,50.38,"$2,556.88",No
+C101083,2022-10-26,54.0,Region 14,Month-to-month,DSL,No,26.0,0,35.69,$918.05,Yes
+C101084,2020-12-28,,Region 04,Month-to-month,Fiber,No,48.0,2,55.82,"$2,699.71",Yes
+C101085,2022-10-21,28.0,Region 05,Month-to-month,DSL,No,26.0,0,45.92,"$1,325.65",No
+C101086,2021-03-20,65.0,Region 11,Month-to-month,DSL,Yes,45.0,0,39.37,"$1,920.42",No
+C101087,2024-03-26,28.0,Region 10,One year,Fiber,No,9.0,3,60.66,$528.29,No
+C101088,2024-07-28,35.0,Region 05,Two year,Fiber,Yes,5.0,3,75.94,$363.92,No
+C101089,2022-09-30,40.0,Region 07,Month-to-month,No internet,Yes,27.0,1,36.48,$984.17,No
+C101090,2024-03-02,63.0,Region 14,Month-to-month,DSL,Yes,10.0,1,45.74,$468.30,Yes
+C101091,2019-09-22,40.0,Region 17,One year,DSL,Yes,63.0,1,39.16,"$2,529.96",Yes
+C101092,2019-01-05,57.0,Region 07,Month-to-month,DSL,Yes,71.0,2,37.83,"$2,807.98",No
+C101093,2024-06-16,23.0,Region 01,One year,No internet,Yes,6.0,1,20.94,$138.51,Yes
+C101094,2020-07-01,62.0,Region 04,One year,Fiber,Yes,54.0,3,50.92,"$2,624.84",No
+C101095,2024-09-24,55.0,Region 13,Two year,Fiber,Yes,3.0,1,67.8,$209.75,No
+C101096,2023-03-23,55.0,Region 14,one year,DSL,No,21.0,3,36.66,$761.18,No
+C101097,2024-11-21,27.0,Region 02,Month-to-month,DSL,No,1.0,2,57.69,$57.26,Yes
+C101098,2021-05-22,49.0,Region 10,Month-to-month,DSL,Yes,43.0,1,39.98,"$1,697.75",No
+C101099,2024-09-28,61.0,Region 08,month-to-month,DSL,Yes,3.0,0,43.34,$121.44,No
+C101100,2019-04-21,51.0,Region 11,Two year,DSL,No,68.0,1,36.91,"$2,528.95",No
+C101101,2023-10-19,27.0,Region 13,Two year,No internet,No,14.0,0,27.28,$349.65,No
+C101102,2022-01-19,66.0,Region 12,Two year,DSL,No,35.0,1,33.79,"$1,150.55",No
+C101103,2022-06-07,70.0,Region 14,One year,Fiber,No,30.0,4,65.29,"$2,051.79",No
+C101104,2021-07-06,21.0,Region 09,Two year,DSL,Yes,41.0,0,41.95,"$1,762.25",No
+C101105,2022-06-30,51.0,Region 16,Month-to-month,DSL,No,30.0,0,44.57,"$1,201.16",Yes
+C101106,2024-09-17,50.0,Region 17,Month-to-month,Fiber,Yes,3.0,4,64.27,$182.74,No
+C101107,2023-07-24,,Region 13,Month-to-month,No internet,No,17.0,0,19.45,$346.70,No
+C101108,2023-03-27,74.0,Region 13,Month-to-month,Fiber,Yes,21.0,3,68.16,"$1,453.25",No
+C101109,2019-12-01,25.0,Region 09,Month-to-month,DSL,Yes,61.0,1,45.89,"$2,882.71",No
+C101110,2024-04-15,38.0,Region 08,Month-to-month,Fiber,No,8.0,0,65.4,$512.57,No
+C101111,2023-11-12,57.0,Region 06,Month-to-month,Fiber,Yes,13.0,0,59.92,$746.30,Yes
+C101112,2023-08-13,35.0,Region 02,Two year,DSL,No,16.0,1,36.65,$585.43,Yes
+C101113,2024-02-14,28.0,Region 07,Two year,Fiber,Yes,10.0,1,57.51,$621.41,No
+C101114,2021-06-09,44.0,Region 01,Month-to-month,DSL,Yes,42.0,2,38.4,"$1,813.12",Yes
+C101115,2023-02-22,32.0,Region 14,One year,Fiber,Yes,22.0,4,49.9,"$1,112.40",Yes
+C101116,2024-02-26,47.0,Region 14,One year,Fiber,Yes,10.0,1,62.79,$627.72,No
+C101117,2023-09-17,,Region 10,One year,DSL,Yes,15.0,1,41.09,$637.64,No
+C101118,2023-03-09,52.0,Region 18,Two year,DSL,No,21.0,1,42.35,N/A,No
+C101119,2022-11-27,29.0,Region 10,One year,Fiber,Yes,25.0,1,68.01,"$1,593.80",No
+C101120,2022-10-24,32.0,Region 01,Month-to-month,DSL,Yes,26.0,1,50.73,"$1,278.17",Yes
+C101121,2022-12-23,67.0,Region 05,Month-to-month,DSL,No,24.0,0,39.88,$933.83,No
+C101122,2023-06-14,23.0,Region 08,Month-to-month,Fiber,No,18.0,1,60.32,"$1,099.23",No
+C101123,2021-08-06,34.0,Region 02,Month-to-month,DSL,No,40.0,1,39.78,"$1,676.20",No
+C101124,2019-08-23,64.0,Region 05,month-to-month,Fiber,No,64.0,2,74.05,"$4,532.61",Yes
+C101125,2023-07-19,51.0,Region 06,One year,Fiber,Yes,17.0,2,62.78,"$1,084.10",Yes
+C101126,2023-05-25,27.0,Region 12,One year,Fiber,No,19.0,3,55.11,$969.68,Yes
+C101127,2024-11-17,22.0,Region 04,Month-to-month,Fiber,No,1.0,0,59.44,$61.82,Yes
+C101128,2020-04-24,59.0,Region 12,Two year,Fiber,No,56.0,1,73.71,"$4,117.54",No
+C101129,2024-10-09,44.0,Region 02,Two year,DSL,No,2.0,3,48.84,$96.29,No
+C101130,2019-10-01,67.0,Region 16,One year,DSL,Yes,63.0,1,45.4,"$2,602.11",No
+C101131,2020-06-05,90.0,Region 02,Two year,DSL,Yes,54.0,2,46.8,"$2,688.63",No
+C101132,2020-08-21,34.0,Region 03,Month-to-month,Fiber,No,52.0,3,54.41,"$2,983.68",Yes
+C101133,2021-11-17,54.0,Region 02,Month-to-month,No internet,Yes,37.0,1,15.0,$506.78,Yes
+C101134,2020-05-24,85.0,Region 13,Month-to-month,Fiber,No,55.0,4,77.57,"$4,357.03",Yes
+C101135,2023-12-04,47.0,Region 17,one year,DSL,No,12.0,0,38.44,$455.67,No
+C101136,2021-08-18,61.0,Region 05,Two year,Fiber,Yes,40.0,0,64.38,"$2,768.75",No
+C101137,2020-04-13,39.0,Region 05,Two year,DSL,Yes,56.0,1,51.23,N/A,No
+C101138,2021-08-19,55.0,Region 17,One year,No internet,No,40.0,1,15.0,$596.31,No
+C101139,2021-07-01,55.0,Region 01,Month-to-month,DSL,No,42.0,2,48.24,"$1,970.20",No
+C101140,2023-03-28,43.0,Region 07,Month-to-month,Fiber,No,21.0,1,47.24,"$1,047.36",Yes
+C101141,2024-08-25,49.0,Region 08,Month-to-month,DSL,Yes,4.0,1,41.15,$179.42,No
+C101142,2023-02-06,48.0,Region 08,Month-to-month,Fiber,Yes,22.0,2,56.76,"$1,267.83",Yes
+C101143,2021-12-06,46.0,Region 06,Month-to-month,Fiber,Yes,36.0,3,56.06,"$2,109.01",Yes
+C101144,2024-01-30,37.0,Region 03,Two year,Fiber,No,11.0,1,57.68,$616.46,No
+C101145,2023-02-14,54.0,Region 01,Month-to-month,DSL,Yes,22.0,2,40.63,$916.02,No
+C101146,2023-03-19,30.0,Region 10,Month-to-month,DSL,No,21.0,5,24.38,$549.65,Yes
+C101147,2023-11-15,71.0,Region 08,Month-to-month,Fiber,Yes,13.0,2,70.66,$874.34,No
+C101148,2022-08-30,28.0,Region 06,Month-to-month,Fiber,No,28.0,2,57.06,"$1,599.81",Yes
+C101149,2024-01-25,60.0,Region 04,Month-to-month,DSL,No,11.0,0,57.24,$657.66,No
+C101150,2024-06-25,48.0,Region 09,Month-to-month,Fiber,Yes,6.0,3,66.87,$375.94,No
+C101151,2023-06-12,50.0,Region 01,One year,Fiber,Yes,18.0,1,66.62,"$1,282.63",No
+C101152,2020-05-06,40.0,Region 17,One year,No internet,Yes,55.0,2,29.28,"$1,595.61",No
+C101153,2024-07-22,35.0,Region 14,Month-to-month,Fiber,Yes,5.0,2,62.11,N/A,Yes
+C101154,2023-05-04,41.0,Region 17,Month-to-month,Fiber,No,19.0,3,71.8,"$1,403.31",No
+C101155,2022-10-24,45.0,Region 17,One year,Fiber,Yes,26.0,4,54.3,"$1,475.87",No
+C101156,2022-07-13,25.0,Region 07,Two year,DSL,Yes,29.0,1,50.72,"$1,522.92",No
+C101157,2020-08-27,24.0,Region 07,Month-to-month,DSL,No,52.0,2,37.18,"$1,786.38",No
+C101158,2023-08-12,49.0,Region 17,Two year,Fiber,Yes,16.0,1,68.01,"$1,067.47",No
+C101159,2023-03-24,36.0,Region 07,Two year,No internet,No,21.0,1,26.8,N/A,No
+C101160,2023-03-29,46.0,Region 10,One year,Fiber,Yes,21.0,2,68.75,"$1,524.31",Yes
+C101161,2023-08-07,28.0,Region 17,One year,Fiber,Yes,16.0,0,59.5,$998.43,Yes
+C101162,2023-01-27,73.0,Region 02,One year,Fiber,No,23.0,0,71.39,"$1,772.54",No
+C101163,2023-10-18,36.0,Region 05,Two year,Fiber,Yes,14.0,1,57.3,$836.26,No
+C101164,2023-10-22,47.0,Region 08,One year,No internet,No,14.0,1,22.89,$317.08,No
+C101165,2022-10-02,,Region 01,Month-to-month,Fiber,Yes,27.0,0,64.46,"$1,742.26",No
+C101166,2023-06-22,68.0,Region 07,Month-to-month,Fiber,No,18.0,3,71.53,"$1,321.99",Yes
+C101167,2024-01-11,45.0,Region 18,One year,DSL,Yes,11.0,1,53.38,N/A,No
+C101168,2024-08-25,18.0,Region 08,Month-to-month,No internet,Yes,4.0,1,19.45,$75.58,Yes
+C101169,2023-01-20,,Region 09,Month-to-month,DSL,No,23.0,1,37.87,$812.84,No
+C101170,2021-02-22,74.0,Region 13,One year,Fiber,Yes,46.0,1,58.17,"$2,838.46",No
+C101171,2021-05-14,,Region 18,Two year,Fiber,Yes,43.0,3,60.96,"$2,350.77",No
+C101172,2022-01-25,48.0,Region 08,One year,Fiber,No,35.0,3,61.52,"$2,077.73",No
+C101173,2024-04-14,66.0,Region 14,Month-to-month,Fiber,Yes,8.0,4,62.43,$466.07,Yes
+C101174,2021-10-12,42.0,Region 09,Two year,Fiber,No,38.0,0,63.25,"$2,536.62",No
+C101175,2019-04-23,64.0,Region 13,One year,Fiber,Yes,68.0,1,58.78,"$3,930.80",No
+C101176,2023-03-02,55.0,Region 16,Two year,No internet,Yes,22.0,2,15.0,N/A,No
+C101177,2022-05-10,20.0,Region 14,Two year,No internet,Yes,31.0,1,15.0,$476.87,No
+C101178,2023-05-24,62.0,Region 05,Month-to-month,Fiber,No,19.0,2,60.21,"$1,244.92",No
+C101179,2020-09-01,40.0,Region 08,One year,Fiber,Yes,52.0,1,75.64,"$3,903.75",No
+C101180,2022-04-12,,Region 05,Month-to-month,No internet,Yes,32.0,1,15.0,$433.18,No
+C101181,2022-04-08,55.0,Region 14,Month-to-month,DSL,Yes,32.0,1,42.89,"$1,402.14",Yes
+C101182,2021-01-12,18.0,Region 13,One year,Fiber,No,47.0,2,58.61,"$2,826.32",No
+C101183,2023-01-14,63.0,Region 14,Month-to-month,Fiber,Yes,23.0,1,52.45,"$1,136.95",No
+C101184,2022-10-27,34.0,Region 03,Month-to-month,No internet,No,26.0,0,19.52,$503.85,No
+C101185,2023-03-06,47.0,Region 06,two year,DSL,No,21.0,1,42.85,$923.14,No
+C101186,2024-01-13,51.0,Region 09,One year,No internet,No,11.0,4,23.16,$264.63,No
+C101187,2022-05-11,39.0,Region 07,Month-to-month,Fiber,Yes,31.0,1,77.78,"$2,341.88",No
+C101188,2024-11-16,50.0,Region 07,Month-to-month,DSL,Yes,1.0,1,34.19,$33.54,Yes
+C101189,2023-03-21,56.0,Region 10,Two year,No internet,Yes,21.0,0,46.74,"$1,013.79",Yes
+C101190,2022-12-14,53.0,Region 13,Month-to-month,DSL,No,24.0,2,49.93,"$1,155.06",No
+C101191,2024-06-14,66.0,Region 09,Two year,Fiber,Yes,6.0,1,67.98,$423.08,Yes
+C101192,2023-10-08,58.0,Region 02,Month-to-month,No internet,Yes,14.0,1,25.95,$350.03,Yes
+C101193,2023-03-30,18.0,Region 08,Month-to-month,Fiber,No,21.0,3,66.56,"$1,348.68",No
+C101194,2022-12-01,52.0,Region 18,Two year,Fiber,No,25.0,2,74.52,"$1,873.18",No
+C101195,2022-06-12,67.0,Region 17,Month-to-month,Fiber,Yes,30.0,1,57.46,"$1,665.20",No
+C101196,2024-07-08,41.0,Region 02,one year,No internet,No,5.0,0,15.0,$77.11,No
+C101197,2023-09-11,36.0,Region 02,Month-to-month,Fiber,No,15.0,0,55.62,$843.12,Yes
+C101198,2022-07-18,43.0,Region 15,One year,Fiber,No,29.0,1,64.28,"$2,066.60",No
+C101199,2022-08-04,57.0,Region 05,One year,No internet,No,28.0,1,20.85,$533.36,No
+C101200,2023-04-27,33.0,Region 13,Two year,DSL,No,20.0,3,40.78,N/A,No
+C101201,2023-11-25,52.0,Region 13,Month-to-month,No internet,Yes,13.0,2,30.51,$407.82,Yes
+C101202,2022-10-11,53.0,Region 11,two year,No internet,Yes,26.0,1,26.08,$692.28,No
+C101203,2024-04-24,61.0,Region 12,One year,Fiber,Yes,8.0,3,70.14,$514.85,Yes
+C101204,2022-04-11,33.0,Region 04,Month-to-month,Fiber,No,32.0,2,70.18,"$2,116.73",No
+C101205,2023-07-09,,Region 06,Two year,Fiber,Yes,17.0,2,67.75,"$1,136.93",Yes
+C101206,2021-04-28,37.0,Region 14,one year,Fiber,Yes,44.0,1,79.73,"$3,565.18",No
+C101207,2023-04-23,47.0,Region 17,Month-to-month,DSL,Yes,20.0,0,36.23,$741.41,No
+C101208,2022-04-25,72.0,Region 15,One year,Fiber,Yes,32.0,1,76.36,"$2,411.91",No
+C101209,2022-07-29,51.0,Region 12,Two year,DSL,Yes,29.0,2,53.49,"$1,453.81",No
+C101210,2023-08-17,39.0,Region 16,Month-to-month,No internet,No,16.0,1,15.0,$231.23,No
+C101211,2024-02-22,26.0,Region 04,Month-to-month,Fiber,No,10.0,2,62.57,$613.30,Yes
+C101212,2023-11-24,,Region 13,Month-to-month,No internet,Yes,13.0,1,20.25,$272.46,Yes
+C101213,2023-04-23,48.0,Region 11,Month-to-month,Fiber,No,20.0,4,75.29,"$1,566.45",Yes
+C101214,2022-05-08,65.0,Region 10,Two year,DSL,Yes,31.0,2,45.52,"$1,474.40",No
+C101215,2024-07-06,24.0,Region 13,Month-to-month,DSL,No,5.0,1,45.54,$225.24,No
+C101216,2024-10-11,37.0,Region 03,Month-to-month,Fiber,Yes,2.0,1,61.57,$121.22,Yes
+C101217,2021-09-10,41.0,Region 15,Month-to-month,No internet,Yes,39.0,3,18.72,$757.64,No
+C101218,2023-05-26,58.0,Region 05,One year,DSL,Yes,19.0,0,55.21,"$1,040.00",No
+C101219,2021-04-18,45.0,Region 15,One year,DSL,No,44.0,0,42.28,"$1,838.38",No
+C101220,2024-02-28,29.0,Region 04,Two year,No internet,Yes,10.0,0,15.0,$158.35,No
+C101221,2022-09-24,56.0,Region 01,Month-to-month,DSL,Yes,27.0,0,42.48,"$1,098.51",No
+C101222,2020-09-01,36.0,Region 18,Month-to-month,Fiber,No,52.0,2,63.17,"$3,462.10",Yes
+C101223,2022-08-24,65.0,Region 17,Month-to-month,Fiber,Yes,28.0,2,51.98,"$1,417.47",Yes
+C101224,2020-07-06,49.0,Region 03,Two year,No internet,No,53.0,2,15.0,$792.15,No
+C101225,2024-01-09,33.0,Region 08,Two year,No internet,No,11.0,0,20.23,$233.71,No
+C101226,2023-10-04,75.0,Region 15,Month-to-month,DSL,Yes,14.0,3,47.68,$615.92,Yes
+C101227,2020-06-16,40.0,Region 10,Two year,Fiber,Yes,54.0,3,63.99,"$3,564.84",No
+C101228,2024-01-01,57.0,Region 07,Month-to-month,No internet,No,12.0,0,26.87,$333.87,No
+C101229,2020-02-28,49.0,Region 02,Two year,Fiber,Yes,58.0,1,57.26,"$3,394.36",No
+C101230,2021-08-18,62.0,Region 10,Month-to-month,DSL,No,40.0,0,46.79,"$1,920.44",No
+C101231,2023-07-08,26.0,Region 12,Month-to-month,DSL,Yes,17.0,1,45.96,$743.31,No
+C101232,2023-06-06,55.0,Region 11,Month-to-month,No internet,No,18.0,2,15.0,$272.70,Yes
+C101233,2024-07-04,53.0,Region 01,Month-to-month,Fiber,No,5.0,4,71.56,$369.05,Yes
+C101234,2022-10-17,56.0,Region 06,One year,DSL,Yes,26.0,2,47.22,"$1,201.02",No
+C101235,2020-11-07,26.0,Region 02,Month-to-month,No internet,Yes,49.0,3,21.37,$960.73,No
+C101236,2021-09-26,50.0,Region 06,Month-to-month,DSL,Yes,39.0,0,50.16,"$1,896.60",No
+C101237,2023-12-24,55.0,Region 12,One year,DSL,No,12.0,1,34.65,$429.89,No
+C101238,2022-06-18,40.0,Region 18,One year,Fiber,No,30.0,1,51.89,"$1,478.68",No
+C101239,2022-02-11,42.0,Region 14,One year,Fiber,No,34.0,1,52.62,"$1,658.74",No
+C101240,2020-07-06,48.0,Region 08,One year,Fiber,Yes,53.0,1,58.04,"$3,028.92",No
+C101241,2023-07-29,,Region 09,Two year,Fiber,Yes,17.0,1,74.13,"$1,230.03",No
+C101242,2020-10-10,44.0,Region 14,Two year,DSL,Yes,50.0,2,50.55,"$2,477.49",No
+C101243,2023-02-19,29.0,Region 10,One year,DSL,Yes,22.0,1,44.48,$978.43,No
+C101244,2024-04-09,53.0,Region 06,Month-to-month,Fiber,Yes,8.0,1,60.11,$475.44,Yes
+C101245,2020-03-11,46.0,Region 06,Month-to-month,DSL,Yes,57.0,1,50.38,"$2,793.04",No
+C101246,2023-09-21,53.0,Region 15,One year,No internet,No,15.0,1,15.0,$238.24,No
+C101247,2021-01-27,60.0,Region 01,Two year,Fiber,Yes,47.0,1,73.57,"$3,677.90",No
+C101248,2020-12-22,52.0,Region 17,Month-to-month,No internet,Yes,48.0,1,15.38,$699.49,No
+C101249,2022-06-02,29.0,Region 03,One year,Fiber,Yes,31.0,1,68.51,N/A,No
+C101250,2020-10-28,,Region 12,One year,DSL,No,50.0,3,43.78,"$2,206.46",No
+C101251,2021-08-23,40.0,Region 04,Month-to-month,DSL,Yes,40.0,2,35.52,"$1,320.47",No
+C101252,2023-02-05,37.0,Region 16,One year,Fiber,Yes,22.0,1,69.52,"$1,509.10",No
+C101253,2018-12-05,18.0,Region 01,Two year,DSL,Yes,72.0,2,62.04,N/A,No
+C101254,2024-05-17,67.0,Region 13,Month-to-month,Fiber,Yes,7.0,3,65.94,$444.16,Yes
+C101255,2018-12-26,40.0,Region 10,Two year,Fiber,Yes,72.0,2,63.53,"$4,563.55",No
+C101256,2020-12-21,38.0,Region 03,One year,No internet,Yes,48.0,0,15.0,$753.81,Yes
+C101257,2023-08-29,48.0,Region 17,month-to-month,DSL,No,16.0,1,43.79,$688.35,Yes
+C101258,2023-06-07,27.0,Region 05,month-to-month,Fiber,No,18.0,2,72.57,"$1,330.47",Yes
+C101259,2021-12-29,78.0,Region 17,month-to-month,Fiber,Yes,36.0,1,51.06,"$1,869.70",No
+C101260,2018-12-25,53.0,Region 01,Month-to-month,Fiber,Yes,72.0,1,67.9,"$4,584.64",No
+C101261,2023-06-08,56.0,Region 07,Month-to-month,DSL,Yes,18.0,0,34.82,N/A,No
+C101262,2022-06-20,30.0,Region 09,One year,Fiber,No,30.0,0,69.53,"$2,016.54",Yes
+C101263,2020-02-29,38.0,Region 18,One year,DSL,No,58.0,0,54.06,"$3,100.99",No
+C101264,2023-01-13,43.0,Region 12,Two year,DSL,Yes,23.0,1,42.2,$975.82,No
+C101265,2023-05-28,32.0,Region 08,Month-to-month,Fiber,Yes,19.0,4,53.46,"$1,033.37",No
+C101266,2022-09-10,47.0,Region 03,Two year,DSL,No,27.0,0,41.6,"$1,159.58",No
+C101267,2023-12-24,42.0,Region 11,Two year,No internet,Yes,12.0,1,26.68,$312.50,No
+C101268,2022-02-06,43.0,Region 12,Two year,Fiber,No,34.0,2,60.65,"$1,948.07",No
+C101269,2023-09-24,26.0,Region 17,Two year,No internet,No,15.0,1,15.96,$232.29,No
+C101270,2020-06-29,56.0,Region 16,One year,DSL,Yes,54.0,2,40.66,"$2,074.38",No
+C101271,2021-01-09,73.0,Region 12,Month-to-month,DSL,No,47.0,1,52.86,"$2,469.23",No
+C101272,2021-01-07,52.0,Region 14,One year,Fiber,Yes,47.0,5,66.26,"$3,026.58",Yes
+C101273,2022-07-24,34.0,Region 12,Two year,Fiber,Yes,29.0,1,66.26,"$2,064.37",No
+C101274,2021-09-08,42.0,Region 11,Month-to-month,Fiber,Yes,39.0,1,53.88,"$2,192.70",No
+C101275,2022-12-20,59.0,Region 13,One year,No internet,Yes,24.0,3,32.22,$794.94,No
+C101276,2021-05-26,56.0,Region 10,Month-to-month,DSL,No,43.0,1,52.99,"$2,264.47",No
+C101277,2020-11-26,27.0,Region 02,Month-to-month,No internet,Yes,49.0,0,15.0,$723.35,No
+C101278,2023-02-18,49.0,Region 07,Two year,Fiber,No,22.0,2,50.12,"$1,142.93",Yes
+C101279,2024-05-03,67.0,Region 06,One year,DSL,Yes,7.0,1,44.69,$290.23,No
+C101280,2023-01-28,31.0,Region 02,Two year,DSL,No,23.0,3,42.48,"$1,031.54",No
+C101281,2023-08-29,23.0,Region 10,Two year,DSL,Yes,16.0,2,50.32,$773.72,No
+C101282,2024-02-23,65.0,Region 17,One year,No internet,No,10.0,2,18.99,$188.21,No
+C101283,2022-01-15,34.0,Region 10,One year,DSL,No,35.0,1,56.97,"$2,000.68",No
+C101284,2022-03-26,54.0,Region 01,Month-to-month,Fiber,Yes,33.0,0,74.43,"$2,296.46",No
+C101285,2023-10-03,45.0,Region 01,One year,DSL,Yes,14.0,0,44.75,$645.57,No
+C101286,2023-01-31,75.0,Region 13,Two year,DSL,No,23.0,1,43.96,$977.30,No
+C101287,2023-09-15,46.0,Region 01,Month-to-month,Fiber,No,15.0,4,75.62,"$1,187.48",Yes
+C101288,2024-06-07,69.0,Region 10,Month-to-month,DSL,Yes,6.0,1,45.99,$287.38,Yes
+C101289,2024-09-20,36.0,Region 16,One year,No internet,Yes,3.0,1,20.29,$63.85,No
+C101290,2023-07-19,31.0,Region 17,Month-to-month,Fiber,Yes,17.0,4,68.8,"$1,187.26",No
+C101291,2020-03-18,47.0,Region 18,Month-to-month,Fiber,No,57.0,1,69.12,"$3,995.20",No
+C101292,2021-01-16,48.0,Region 06,Month-to-month,DSL,No,47.0,1,56.43,N/A,No
+C101293,2020-09-14,50.0,Region 06,Month-to-month,DSL,No,51.0,1,31.5,"$1,584.95",Yes
+C101294,2024-09-10,37.0,Region 10,Two year,DSL,Yes,3.0,1,39.53,$118.57,No
+C101295,2021-03-25,,Region 08,Month-to-month,Fiber,Yes,45.0,2,58.19,"$2,599.92",No
+C101296,2021-06-04,63.0,Region 17,Month-to-month,Fiber,Yes,42.0,0,80.25,"$3,232.80",Yes
+C101297,2023-04-24,53.0,Region 13,Month-to-month,DSL,Yes,20.0,2,49.82,"$1,045.40",No
+C101298,2021-07-12,43.0,Region 10,One year,Fiber,Yes,41.0,3,65.31,"$2,636.21",No
+C101299,2022-08-27,27.0,Region 07,Month-to-month,No internet,Yes,28.0,0,28.11,$818.95,No
+C101300,2023-10-14,46.0,Region 08,Month-to-month,Fiber,Yes,14.0,4,46.46,$649.62,Yes
+C101301,2023-07-01,64.0,Region 18,Month-to-month,Fiber,Yes,18.0,0,62.7,"$1,111.56",No
+C101302,2022-12-25,68.0,Region 17,Month-to-month,DSL,Yes,24.0,0,41.77,"$1,034.17",No
+C101303,2021-12-24,45.0,Region 11,Month-to-month,Fiber,No,36.0,0,50.09,"$1,684.29",Yes
+C101304,2020-02-17,37.0,Region 09,Two year,Fiber,No,58.0,5,63.71,"$3,865.99",Yes
+C101305,2023-09-12,69.0,Region 07,Month-to-month,Fiber,No,15.0,4,56.97,$859.67,Yes
+C101306,2022-10-16,63.0,Region 13,Month-to-month,Fiber,No,26.0,1,58.57,"$1,450.61",No
+C101307,2024-03-22,37.0,Region 05,Month-to-month,Fiber,Yes,9.0,2,71.18,$632.89,Yes
+C101308,2023-09-17,38.0,Region 13,Month-to-month,Fiber,No,15.0,1,73.31,"$1,162.40",Yes
+C101309,2023-02-09,36.0,Region 12,One year,DSL,No,22.0,0,46.09,$944.14,No
+C101310,2022-10-06,57.0,Region 12,Month-to-month,Fiber,Yes,26.0,3,68.55,"$1,780.40",Yes
+C101311,2023-09-05,59.0,Region 10,Month-to-month,No internet,No,15.0,1,15.0,$237.78,Yes
+C101312,2023-12-08,60.0,Region 13,Month-to-month,Fiber,Yes,12.0,1,71.44,$869.78,Yes
+C101313,2018-12-22,24.0,Region 09,One year,Fiber,No,72.0,1,68.89,"$5,229.78",No
+C101314,2023-08-29,52.0,Region 04,month-to-month,No internet,Yes,16.0,2,15.0,$239.04,No
+C101315,2022-07-01,52.0,Region 02,Month-to-month,No internet,No,30.0,0,15.0,$442.51,No
+C101316,2023-01-10,41.0,Region 12,Month-to-month,No internet,No,23.0,1,26.24,$581.50,Yes
+C101317,2024-08-23,52.0,Region 17,Month-to-month,DSL,No,4.0,0,41.02,$165.66,Yes
+C101318,2023-02-09,54.0,Region 07,Two year,DSL,Yes,22.0,1,43.73,$995.28,No
+C101319,2021-08-17,67.0,Region 13,Two year,Fiber,Yes,40.0,3,72.36,"$3,001.13",No
+C101320,2022-11-08,66.0,Region 17,one year,DSL,No,25.0,3,44.22,"$1,108.26",No
+C101321,2021-02-11,70.0,Region 10,Month-to-month,Fiber,Yes,46.0,2,79.24,"$3,478.35",No
+C101322,2023-06-11,90.0,Region 09,Month-to-month,DSL,Yes,18.0,0,43.72,$801.65,No
+C101323,2022-02-10,39.0,Region 04,month-to-month,Fiber,Yes,34.0,2,43.05,"$1,351.92",No
+C101324,2023-12-08,,Region 13,One year,Fiber,No,12.0,2,72.76,$876.85,Yes
+C101325,2024-06-10,40.0,Region 06,One year,Fiber,Yes,6.0,1,62.85,$363.99,Yes
+C101326,2024-03-02,41.0,Region 06,Month-to-month,Fiber,No,10.0,0,51.62,$526.97,Yes
+C101327,2023-05-05,42.0,Region 06,Two year,Fiber,Yes,19.0,2,65.21,"$1,232.68",No
+C101328,2022-10-12,29.0,Region 05,One year,Fiber,Yes,26.0,2,62.81,"$1,572.49",Yes
+C101329,2023-02-27,,Region 06,Month-to-month,DSL,No,22.0,2,42.22,$915.67,Yes
+C101330,2024-07-15,42.0,Region 10,Month-to-month,Fiber,Yes,5.0,4,80.27,$374.10,Yes
+C101331,2020-07-01,48.0,Region 05,One year,Fiber,No,54.0,0,52.56,"$3,280.21",No
+C101332,2024-06-22,34.0,Region 02,Month-to-month,Fiber,No,6.0,2,60.57,$407.64,Yes
+C101333,2023-11-03,45.0,Region 12,Month-to-month,DSL,No,13.0,1,35.97,$478.16,Yes
+C101334,2022-04-06,46.0,Region 04,Month-to-month,Fiber,Yes,32.0,1,54.54,"$1,730.26",No
+C101335,2021-12-18,49.0,Region 18,Month-to-month,DSL,Yes,36.0,2,46.55,"$1,616.69",No
+C101336,2023-01-11,20.0,Region 03,One year,DSL,Yes,23.0,2,50.14,"$1,222.49",No
+C101337,2022-11-07,72.0,Region 15,Month-to-month,Fiber,No,25.0,4,71.33,"$1,819.85",Yes
+C101338,2023-10-16,44.0,Region 10,Month-to-month,Fiber,No,14.0,1,65.49,$950.24,Yes
+C101339,2021-05-19,44.0,Region 10,Month-to-month,No internet,Yes,43.0,1,15.0,$642.18,No
+C101340,2022-05-07,35.0,Region 02,Month-to-month,Fiber,Yes,31.0,0,65.33,"$2,017.83",No
+C101341,2023-02-22,33.0,Region 02,Month-to-month,DSL,Yes,22.0,0,46.08,"$1,065.65",No
+C101342,2022-01-31,62.0,Region 07,Month-to-month,Fiber,No,35.0,2,54.04,"$1,809.86",No
+C101343,2022-06-18,65.0,Region 18,Month-to-month,DSL,Yes,30.0,1,44.59,"$1,200.97",No
+C101344,2024-03-19,45.0,Region 13,One year,Fiber,Yes,9.0,5,76.9,$767.36,No
+C101345,2023-12-18,18.0,Region 10,Month-to-month,DSL,Yes,12.0,2,53.62,$655.99,Yes
+C101346,2024-06-30,29.0,Region 04,Month-to-month,No internet,No,6.0,1,18.28,$116.43,No
+C101347,2021-04-18,46.0,Region 13,Month-to-month,Fiber,Yes,44.0,1,62.35,"$2,765.40",No
+C101348,2023-03-28,29.0,Region 16,Month-to-month,Fiber,Yes,21.0,0,64.27,"$1,342.15",Yes
+C101349,2024-05-15,48.0,Region 08,Month-to-month,No internet,No,7.0,2,16.84,$114.72,Yes
+C101350,2022-03-04,,Region 18,Month-to-month,DSL,Yes,33.0,2,51.4,"$1,635.41",No
+C101351,2022-10-03,58.0,Region 05,Month-to-month,No internet,Yes,26.0,2,15.0,$360.47,No
+C101352,2020-08-28,68.0,Region 16,Month-to-month,Fiber,Yes,52.0,1,63.69,"$3,444.06",No
+C101353,2021-12-26,32.0,Region 11,One year,No internet,Yes,36.0,2,20.93,$708.09,No
+C101354,2024-09-26,48.0,Region 18,Two year,No internet,Yes,3.0,2,15.0,$47.36,No
+C101355,2021-11-14,63.0,Region 05,Two year,DSL,Yes,37.0,3,53.54,"$1,978.21",No
+C101356,2024-03-13,49.0,Region 10,Month-to-month,Fiber,Yes,9.0,5,68.24,$572.37,Yes
+C101357,2022-05-16,29.0,Region 17,Month-to-month,Fiber,Yes,31.0,1,73.71,"$2,239.83",Yes
+C101358,2023-09-24,,Region 01,Two year,DSL,Yes,15.0,2,48.48,$717.48,No
+C101359,2023-08-01,53.0,Region 14,One year,Fiber,Yes,17.0,2,58.44,$972.83,No
+C101360,2022-07-07,50.0,Region 05,Month-to-month,DSL,No,29.0,0,38.85,"$1,168.32",No
+C101361,2023-06-20,40.0,Region 03,Two year,DSL,No,18.0,1,53.91,$942.88,Yes
+C101362,2022-03-01,40.0,Region 04,Two year,Fiber,Yes,34.0,1,60.38,"$1,959.39",No
+C101363,2023-03-27,21.0,Region 08,Two year,DSL,Yes,21.0,0,54.64,"$1,122.28",No
+C101364,2023-12-29,52.0,Region 18,One year,Fiber,Yes,12.0,5,69.78,$858.79,No
+C101365,2024-06-16,22.0,Region 01,Two year,DSL,Yes,6.0,1,42.69,$266.15,No
+C101366,2023-10-30,72.0,Region 16,Two year,DSL,Yes,14.0,1,45.6,$650.02,No
+C101367,2020-05-18,51.0,Region 11,Month-to-month,Fiber,Yes,55.0,1,71.63,"$3,846.73",No
+C101368,2023-12-13,57.0,Region 10,Two year,No internet,Yes,12.0,2,20.25,$258.63,Yes
+C101369,2022-09-23,40.0,Region 12,One year,DSL,Yes,27.0,1,41.08,"$1,101.37",Yes
+C101370,2024-09-02,56.0,Region 01,Month-to-month,DSL,Yes,3.0,1,54.13,$152.62,Yes
+C101371,2022-02-27,37.0,Region 01,One year,Fiber,No,34.0,3,67.61,"$2,329.70",No
+C101372,2023-11-21,,Region 16,Month-to-month,DSL,Yes,13.0,0,51.58,$705.53,Yes
+C101373,2022-09-21,62.0,Region 13,Month-to-month,Fiber,Yes,27.0,2,63.43,"$1,843.80",Yes
+C101374,2022-01-14,,Region 11,Month-to-month,Fiber,Yes,35.0,3,67.32,"$2,392.25",Yes
+C101375,2024-09-21,52.0,Region 01,Month-to-month,Fiber,Yes,3.0,2,59.97,$199.65,Yes
+C101376,2023-09-29,43.0,Region 15,Month-to-month,No internet,Yes,15.0,0,15.0,$221.99,Yes
+C101377,2024-09-15,,Region 05,Month-to-month,No internet,No,3.0,0,15.11,$51.23,No
+C101378,2023-09-13,61.0,Region 12,Month-to-month,DSL,Yes,15.0,4,35.09,$536.82,Yes
+C101379,2021-03-26,35.0,Region 03,Month-to-month,Fiber,Yes,45.0,1,68.24,"$3,010.63",No
+C101380,2023-10-09,18.0,Region 15,Month-to-month,Fiber,No,14.0,0,66.25,$822.86,No
+C101381,2024-03-03,56.0,Region 14,One year,Fiber,Yes,9.0,1,75.42,$707.71,No
+C101382,2023-05-22,,Region 02,One year,Fiber,No,19.0,2,70.68,"$1,288.17",Yes
+C101383,2021-11-15,41.0,Region 11,Month-to-month,Fiber,Yes,37.0,1,55.99,"$1,975.61",Yes
+C101384,2021-03-29,62.0,Region 16,Two year,DSL,No,45.0,2,46.44,"$2,420.28",No
+C101385,2023-04-18,21.0,Region 10,Month-to-month,DSL,No,20.0,3,49.38,$931.49,No
+C101386,2024-11-18,35.0,Region 18,Month-to-month,DSL,No,1.0,2,24.32,$23.00,No
+C101387,2023-12-01,31.0,Region 02,Month-to-month,No internet,No,13.0,0,17.08,$220.59,No
+C101388,2024-03-31,32.0,Region 08,Two year,Fiber,Yes,9.0,1,64.0,$620.91,Yes
+C101389,2023-02-26,39.0,Region 13,One year,Fiber,Yes,22.0,3,62.24,"$1,355.07",No
+C101390,2022-07-08,37.0,Region 16,One year,Fiber,Yes,29.0,1,76.89,"$2,090.80",No
+C101391,2021-03-25,62.0,Region 01,One year,Fiber,No,45.0,3,62.1,"$2,868.07",No
+C101392,2021-09-27,46.0,Region 14,Two year,Fiber,Yes,39.0,1,73.06,"$2,770.49",No
+C101393,2023-07-26,34.0,Region 02,Month-to-month,Fiber,Yes,17.0,2,57.5,$993.95,Yes
+C101394,2019-12-13,64.0,Region 09,One year,Fiber,Yes,60.0,3,66.32,"$3,999.34",No
+C101395,2023-09-09,31.0,Region 16,Month-to-month,Fiber,No,15.0,3,63.84,$962.30,Yes
+C101396,2023-01-24,,Region 08,Month-to-month,DSL,No,23.0,3,55.22,"$1,246.54",Yes
+C101397,2024-06-08,42.0,Region 08,Month-to-month,Fiber,No,6.0,3,60.97,$375.48,Yes
+C101398,2023-03-13,38.0,Region 06,Month-to-month,No internet,Yes,21.0,0,15.0,$306.60,No
+C101399,2021-02-11,42.0,Region 11,Month-to-month,DSL,No,46.0,2,59.76,"$2,613.22",Yes
+C101400,2024-02-18,34.0,Region 15,Two year,Fiber,Yes,10.0,2,51.6,$546.04,No
+C101401,2021-06-11,63.0,Region 17,One year,Fiber,No,42.0,2,67.47,"$2,617.26",No
+C101402,2021-09-05,53.0,Region 02,Month-to-month,DSL,No,39.0,1,40.07,"$1,456.33",No
+C101403,2022-03-22,52.0,Region 05,Month-to-month,No internet,Yes,33.0,1,19.86,$649.08,No
+C101404,2021-10-04,59.0,Region 18,month-to-month,Fiber,Yes,38.0,1,69.26,"$2,626.73",No
+C101405,2022-02-18,48.0,Region 03,Two year,No internet,No,34.0,0,15.0,$527.31,No
+C101406,2019-06-06,44.0,Region 03,Month-to-month,DSL,No,66.0,2,51.34,"$3,122.76",No
+C101407,2024-05-24,25.0,Region 16,Two year,Fiber,No,7.0,5,63.88,$430.57,Yes
+C101408,2021-11-03,34.0,Region 15,Month-to-month,DSL,Yes,37.0,0,52.64,"$1,966.11",No
+C101409,2018-12-12,59.0,Region 02,Two year,No internet,Yes,72.0,4,18.25,"$1,247.17",No
+C101410,2024-02-02,52.0,Region 10,Two year,Fiber,No,10.0,2,76.62,$794.38,No
+C101411,2021-11-14,34.0,Region 18,One year,No internet,No,37.0,0,22.82,$778.03,No
+C101412,2024-03-21,59.0,Region 17,Two year,Fiber,No,9.0,6,59.34,$531.07,No
+C101413,2020-08-02,,Region 06,Month-to-month,Fiber,Yes,53.0,1,68.79,"$3,762.81",No
+C101414,2023-06-28,60.0,Region 06,Month-to-month,DSL,Yes,18.0,2,48.78,$907.93,No
+C101415,2021-10-17,67.0,Region 09,Month-to-month,No internet,Yes,38.0,3,18.81,$672.24,No
+C101416,2021-06-13,49.0,Region 07,Two year,Fiber,Yes,42.0,2,56.83,"$2,213.33",No
+C101417,2024-09-19,43.0,Region 09,Month-to-month,Fiber,No,3.0,3,56.57,$163.26,Yes
+C101418,2022-07-07,56.0,Region 07,Month-to-month,DSL,No,29.0,0,38.51,"$1,104.27",No
+C101419,2023-05-18,18.0,Region 15,One year,DSL,No,19.0,2,39.39,$843.20,No
+C101420,2022-08-07,,Region 14,Month-to-month,No internet,No,28.0,1,15.0,$409.21,No
+C101421,2022-01-29,35.0,Region 14,Month-to-month,DSL,No,35.0,0,36.88,"$1,284.47",No
+C101422,2023-01-04,22.0,Region 16,Month-to-month,Fiber,No,23.0,6,60.49,"$1,384.94",No
+C101423,2021-06-16,50.0,Region 14,Month-to-month,Fiber,No,42.0,4,58.34,"$2,571.37",No
+C101424,2024-01-09,79.0,Region 11,Month-to-month,Fiber,Yes,11.0,2,76.09,$856.75,Yes
+C101425,2020-11-27,,Region 07,Month-to-month,DSL,Yes,49.0,1,37.3,"$1,824.14",No
+C101426,2023-11-09,65.0,Region 13,Month-to-month,Fiber,Yes,13.0,2,63.96,$842.50,Yes
+C101427,2022-04-07,50.0,Region 01,Month-to-month,No internet,No,32.0,1,15.0,$430.15,No
+C101428,2020-10-23,18.0,Region 11,One year,DSL,Yes,50.0,2,55.34,"$2,506.45",No
+C101429,2021-12-19,45.0,Region 02,Month-to-month,No internet,Yes,36.0,2,18.8,$714.93,Yes
+C101430,2023-09-10,43.0,Region 08,Two year,No internet,Yes,15.0,1,27.84,$440.30,No
+C101431,2022-10-20,39.0,Region 15,Month-to-month,DSL,No,26.0,1,35.61,$932.20,Yes
+C101432,2024-01-16,27.0,Region 07,Month-to-month,Fiber,No,11.0,1,62.47,$675.52,No
+C101433,2018-12-21,23.0,Region 16,One year,Fiber,No,72.0,2,55.04,"$3,855.19",No
+C101434,2021-09-28,66.0,Region 11,One year,DSL,No,39.0,3,56.41,"$1,934.81",No
+C101435,2024-05-07,30.0,Region 08,One year,DSL,Yes,7.0,1,62.63,$421.03,Yes
+C101436,2019-06-26,60.0,Region 01,Two year,DSL,No,66.0,0,43.48,"$2,870.66",No
+C101437,2021-12-19,,Region 16,Month-to-month,No internet,Yes,36.0,3,25.11,$979.26,Yes
+C101438,2020-12-19,53.0,Region 12,Month-to-month,Fiber,Yes,48.0,4,64.43,"$3,022.71",Yes
+C101439,2021-10-05,50.0,Region 03,Two year,DSL,Yes,38.0,1,57.3,"$2,225.21",No
+C101440,2023-05-09,50.0,Region 04,Month-to-month,DSL,Yes,19.0,6,42.22,$811.56,No
+C101441,2023-03-11,,Region 15,Month-to-month,Fiber,Yes,21.0,2,67.7,"$1,471.68",Yes
+C101442,2023-04-11,53.0,Region 11,One year,Fiber,Yes,20.0,3,58.04,"$1,141.06",No
+C101443,2019-10-01,36.0,Region 16,Two year,Fiber,No,63.0,3,62.8,"$4,341.91",No
+C101444,2023-07-12,42.0,Region 01,Month-to-month,DSL,Yes,17.0,2,43.77,$681.31,Yes
+C101445,2020-05-01,54.0,Region 10,Month-to-month,Fiber,No,56.0,2,72.37,"$4,364.00",No
+C101446,2023-08-27,43.0,Region 04,one year,Fiber,No,16.0,2,67.81,"$1,168.35",No
+C101447,2021-12-30,58.0,Region 10,Two year,Fiber,Yes,36.0,0,60.87,N/A,No
+C101448,2023-03-15,71.0,Region 06,Two year,No internet,Yes,21.0,4,24.05,$514.10,No
+C101449,2022-06-15,64.0,Region 14,Month-to-month,DSL,No,30.0,0,47.67,"$1,359.90",No
+C101450,2022-02-03,52.0,Region 01,Month-to-month,No internet,Yes,34.0,1,15.0,$524.82,No
+C101451,2021-07-18,38.0,Region 02,Month-to-month,No internet,Yes,41.0,2,16.97,$671.58,Yes
+C101452,2022-11-07,,Region 07,Month-to-month,Fiber,Yes,25.0,3,70.28,"$1,824.75",No
+C101453,2023-09-14,64.0,Region 05,Month-to-month,DSL,No,15.0,0,41.82,$591.75,No
+C101454,2023-08-16,50.0,Region 07,Month-to-month,No internet,Yes,16.0,0,15.0,$221.77,Yes
+C101455,2018-12-14,65.0,Region 08,Month-to-month,Fiber,Yes,72.0,2,75.32,"$5,559.16",No
+C101456,2022-07-10,,Region 08,Month-to-month,Fiber,No,29.0,2,64.8,"$1,951.46",No
+C101457,2024-04-06,,Region 14,Month-to-month,DSL,Yes,8.0,1,44.49,$372.22,No
+C101458,2024-07-24,31.0,Region 06,One year,Fiber,No,5.0,1,78.74,$399.12,No
+C101459,2019-01-02,37.0,Region 18,Two year,Fiber,Yes,72.0,1,60.2,"$4,398.86",No
+C101460,2022-02-03,44.0,Region 11,Month-to-month,Fiber,Yes,34.0,1,67.11,"$2,285.22",No
+C101461,2022-02-10,41.0,Region 09,one year,No internet,Yes,34.0,1,15.0,$513.00,No
+C101462,2022-08-03,35.0,Region 04,Month-to-month,No internet,Yes,28.0,2,25.92,$726.19,No
+C101463,2018-12-11,56.0,Region 02,One year,No internet,Yes,72.0,2,15.0,"$1,072.63",No
+C101464,2023-06-18,44.0,Region 18,Month-to-month,Fiber,No,18.0,4,52.91,$971.13,Yes
+C101465,2024-04-29,,Region 18,One year,Fiber,Yes,8.0,3,65.72,$522.95,No
+C101466,2019-11-10,64.0,Region 03,Month-to-month,DSL,No,61.0,1,46.11,"$2,978.57",Yes
+C101467,2021-10-01,52.0,Region 08,Month-to-month,Fiber,No,39.0,0,79.61,"$3,076.95",No
+C101468,2022-04-08,46.0,Region 11,Two year,DSL,No,32.0,1,47.25,"$1,410.39",No
+C101469,2024-06-28,60.0,Region 08,Month-to-month,Fiber,Yes,6.0,1,61.94,$355.12,Yes
+C101470,2021-03-05,69.0,Region 04,Month-to-month,Fiber,Yes,45.0,1,62.3,N/A,No
+C101471,2022-12-22,46.0,Region 04,One year,Fiber,Yes,24.0,2,61.27,"$1,541.56",No
+C101472,2024-02-24,35.0,Region 06,One year,No internet,No,10.0,1,24.32,$230.53,No
+C101473,2022-06-13,35.0,Region 13,Two year,DSL,No,30.0,2,40.5,"$1,086.27",No
+C101474,2023-08-30,62.0,Region 03,Month-to-month,DSL,No,16.0,2,40.16,$604.22,Yes
+C101475,2023-03-23,49.0,Region 06,Two year,DSL,No,21.0,2,42.1,$925.41,No
+C101476,2023-02-25,46.0,Region 10,One year,DSL,Yes,22.0,2,51.86,"$1,052.03",No
+C101477,2019-07-22,24.0,Region 15,Two year,Fiber,Yes,65.0,1,61.53,"$4,055.63",No
+C101478,2022-08-07,38.0,Region 10,Month-to-month,Fiber,Yes,28.0,5,66.82,"$1,831.91",No
+C101479,2021-12-06,75.0,Region 03,Two year,Fiber,No,36.0,0,49.4,"$1,764.51",No
+C101480,2023-04-21,42.0,Region 02,One year,DSL,Yes,20.0,1,46.52,$916.02,No
+C101481,2021-09-01,55.0,Region 11,One year,DSL,Yes,40.0,0,50.6,"$2,177.47",No
+C101482,2018-12-05,50.0,Region 06,Two year,No internet,Yes,72.0,2,15.0,"$1,025.38",No
+C101483,2021-11-29,28.0,Region 16,Two year,DSL,Yes,37.0,1,32.05,"$1,141.30",No
+C101484,2020-06-13,55.0,Region 07,Two year,Fiber,Yes,54.0,3,75.88,"$4,328.63",No
+C101485,2023-10-24,46.0,Region 03,Two year,Fiber,No,14.0,3,70.04,$993.63,No
+C101486,2021-09-10,18.0,Region 13,Month-to-month,No internet,No,39.0,1,15.0,$567.77,No
+C101487,2020-11-01,62.0,Region 15,One year,No internet,No,50.0,2,18.14,$888.26,No
+C101488,2019-01-01,,Region 15,Two year,No internet,Yes,72.0,0,21.06,"$1,478.61",No
+C101489,2022-02-06,47.0,Region 14,Month-to-month,Fiber,Yes,34.0,3,73.83,N/A,Yes
+C101490,2020-10-18,42.0,Region 02,Month-to-month,DSL,Yes,50.0,0,53.74,"$2,594.09",No
+C101491,2024-03-02,,Region 04,Month-to-month,DSL,No,10.0,0,51.85,$510.67,No
+C101492,2021-07-20,68.0,Region 14,Month-to-month,Fiber,Yes,41.0,1,76.56,"$3,146.20",Yes
+C101493,2022-06-04,23.0,Region 01,Month-to-month,Fiber,No,30.0,0,62.87,"$1,821.00",No
+C101494,2022-10-30,63.0,Region 03,Month-to-month,Fiber,Yes,26.0,3,65.88,"$1,828.34",Yes
+C101495,2021-12-18,55.0,Region 11,Month-to-month,DSL,No,36.0,0,41.15,"$1,517.23",No
+C101496,2023-12-28,46.0,Region 03,Month-to-month,No internet,Yes,12.0,3,26.07,$315.32,Yes
+C101497,2023-07-16,56.0,Region 04,Month-to-month,No internet,Yes,17.0,1,38.5,$610.29,No
+C101498,2023-07-10,73.0,Region 02,Month-to-month,No internet,Yes,17.0,1,22.23,$388.20,Yes
+C101499,2024-03-13,73.0,Region 08,Two year,No internet,Yes,9.0,2,16.0,$140.80,No
+C101500,2023-11-16,39.0,Region 01,Month-to-month,Fiber,No,13.0,0,51.99,$666.10,No
+C101501,2024-07-20,18.0,Region 09,Month-to-month,DSL,Yes,5.0,2,54.52,$267.61,Yes
+C101502,2023-07-20,,Region 16,Month-to-month,No internet,Yes,17.0,2,28.33,$466.62,Yes
+C101503,2020-02-10,41.0,Region 03,Month-to-month,Fiber,Yes,58.0,2,76.55,"$4,775.14",No
+C101504,2022-02-12,32.0,Region 04,One year,DSL,Yes,34.0,0,31.95,"$1,059.85",No
+C101505,2021-11-22,50.0,Region 17,Month-to-month,Fiber,Yes,37.0,1,68.96,"$2,758.77",No
+C101506,2020-07-22,50.0,Region 02,Two year,Fiber,Yes,53.0,2,52.3,"$2,769.80",No
+C101507,2022-02-26,39.0,Region 13,One year,DSL,No,34.0,0,27.41,$906.62,No
+C101508,2021-05-03,57.0,Region 03,One year,Fiber,No,44.0,2,61.1,"$2,735.69",No
+C101509,2022-02-09,52.0,Region 14,One year,No internet,Yes,34.0,2,15.48,$499.60,No
+C101510,2021-10-16,41.0,Region 06,Two year,DSL,No,38.0,0,40.13,"$1,574.85",No
+C101511,2023-11-10,33.0,Region 12,Month-to-month,Fiber,Yes,13.0,1,63.1,$776.72,No
+C101512,2024-07-16,62.0,Region 14,Month-to-month,Fiber,No,5.0,3,64.93,$324.03,Yes
+C101513,2024-03-21,53.0,Region 17,Month-to-month,No internet,Yes,9.0,0,31.7,$290.42,No
+C101514,2023-10-01,50.0,Region 18,One year,No internet,No,15.0,2,15.0,$233.92,No
+C101515,2023-11-30,37.0,Region 14,Month-to-month,No internet,Yes,13.0,1,15.0,$205.65,Yes
+C101516,2023-07-04,44.0,Region 06,One year,DSL,Yes,17.0,1,34.7,$594.80,No
+C101517,2022-03-28,57.0,Region 07,Two year,DSL,No,33.0,1,43.33,"$1,456.17",No
+C101518,2022-04-18,43.0,Region 15,Month-to-month,Fiber,No,32.0,0,49.66,"$1,568.33",No
+C101519,2024-08-21,61.0,Region 01,Month-to-month,Fiber,No,4.0,2,70.36,$288.54,Yes
+C101520,2021-08-18,28.0,Region 13,Two year,DSL,Yes,40.0,4,35.94,"$1,483.31",No
+C101521,2023-04-12,60.0,Region 17,One year,No internet,Yes,20.0,1,15.0,$282.29,No
+C101522,2020-08-09,36.0,Region 17,Two year,Fiber,Yes,52.0,3,56.35,"$2,868.18",No
+C101523,2023-05-02,65.0,Region 05,One year,Fiber,Yes,20.0,0,64.57,"$1,302.43",Yes
+C101524,2024-11-09,51.0,Region 04,Month-to-month,Fiber,Yes,1.0,2,56.42,$54.00,Yes
+C101525,2021-12-13,41.0,Region 01,Two year,Fiber,Yes,36.0,1,62.26,"$2,302.09",No
+C101526,2021-12-28,59.0,Region 14,Month-to-month,DSL,Yes,36.0,1,49.66,"$1,629.22",No
+C101527,2022-08-01,64.0,Region 15,Two year,Fiber,No,29.0,3,73.6,"$2,181.17",No
+C101528,2021-08-30,43.0,Region 03,Month-to-month,DSL,No,40.0,1,54.5,"$2,064.99",Yes
+C101529,2023-12-23,18.0,Region 05,Month-to-month,DSL,No,12.0,0,39.91,$468.92,No
+C101530,2023-05-30,65.0,Region 13,One year,DSL,Yes,19.0,1,47.28,$916.86,No
+C101531,2024-05-08,53.0,Region 18,Month-to-month,Fiber,Yes,7.0,4,54.76,$392.03,No
+C101532,2024-05-23,54.0,Region 08,One year,Fiber,Yes,7.0,2,67.65,$500.85,No
+C101533,2022-01-28,65.0,Region 18,Month-to-month,DSL,No,35.0,1,44.48,"$1,585.13",No
+C101534,2023-10-26,50.0,Region 16,one year,No internet,No,14.0,0,17.09,$233.47,No
+C101535,2022-03-28,32.0,Region 12,One year,Fiber,Yes,33.0,1,72.26,"$2,118.60",No
+C101536,2021-02-25,39.0,Region 10,Month-to-month,No internet,Yes,46.0,2,29.28,"$1,313.96",No
+C101537,2023-07-08,43.0,Region 04,Month-to-month,DSL,No,17.0,2,33.1,$567.24,No
+C101538,2021-09-27,37.0,Region 15,One year,DSL,Yes,39.0,2,47.3,"$1,732.15",No
+C101539,2023-01-16,70.0,Region 03,two year,DSL,Yes,23.0,1,41.43,$956.31,No
+C101540,2021-12-26,56.0,Region 17,Two year,Fiber,No,36.0,3,68.35,"$2,413.90",No
+C101541,2022-09-10,42.0,Region 03,Month-to-month,DSL,No,27.0,1,41.42,"$1,207.73",No
+C101542,2024-01-18,45.0,Region 01,Two year,DSL,Yes,11.0,1,46.26,$487.26,No
+C101543,2024-01-02,55.0,Region 07,Month-to-month,No internet,No,11.0,2,32.81,$339.21,No
+C101544,2021-01-11,60.0,Region 09,Month-to-month,DSL,Yes,47.0,0,51.37,"$2,499.29",No
+C101545,2023-05-03,26.0,Region 13,Month-to-month,No internet,No,20.0,3,15.0,$307.66,No
+C101546,2021-01-08,48.0,Region 13,One year,No internet,Yes,47.0,0,33.05,"$1,466.64",No
+C101547,2018-12-11,54.0,Region 12,Two year,DSL,Yes,72.0,3,29.67,"$2,420.01",No
+C101548,2024-02-27,39.0,Region 15,Month-to-month,Fiber,Yes,10.0,3,56.62,$546.39,Yes
+C101549,2023-05-24,22.0,Region 06,Two year,Fiber,Yes,19.0,4,59.54,"$1,098.16",No
+C101550,2020-06-08,47.0,Region 02,One year,No internet,Yes,54.0,1,19.66,"$1,095.12",No
+C101551,2021-09-25,35.0,Region 07,One year,Fiber,Yes,39.0,0,68.83,"$2,758.71",No
+C101552,2020-12-26,44.0,Region 05,One year,DSL,Yes,48.0,1,46.73,"$2,224.52",No
+C101553,2023-05-14,34.0,Region 08,Two year,No internet,No,19.0,0,20.42,$410.68,No
+C101554,2019-12-23,45.0,Region 02,One year,Fiber,No,60.0,1,64.45,"$3,842.17",No
+C101555,2020-05-19,,Region 18,One year,DSL,Yes,55.0,0,41.59,"$2,256.53",No
+C101556,2022-12-24,60.0,Region 07,Month-to-month,DSL,Yes,24.0,2,48.4,"$1,158.08",Yes
+C101557,2018-12-23,69.0,Region 09,Two year,Fiber,Yes,72.0,2,58.48,"$3,998.46",No
+C101558,2022-08-15,28.0,Region 09,One year,DSL,Yes,28.0,1,58.39,"$1,665.79",No
+C101559,2023-06-03,52.0,Region 11,Two year,No internet,Yes,18.0,3,15.0,$278.51,No
+C101560,2018-12-17,37.0,Region 01,One year,DSL,Yes,72.0,0,40.08,"$2,676.59",No
+C101561,2023-11-07,27.0,Region 03,Month-to-month,Fiber,Yes,13.0,2,78.46,"$1,131.32",Yes
+C101562,2024-04-29,30.0,Region 04,One year,No internet,Yes,8.0,1,22.56,N/A,No
+C101563,2021-10-21,47.0,Region 16,One year,No internet,Yes,38.0,0,15.0,$512.08,No
+C101564,2023-12-30,56.0,Region 12,Month-to-month,DSL,No,12.0,0,51.01,$680.11,Yes
+C101565,2021-11-13,18.0,Region 02,Month-to-month,No internet,No,37.0,2,26.28,$989.73,Yes
+C101566,2021-08-22,45.0,Region 13,two year,Fiber,No,40.0,2,65.6,"$2,729.83",No
+C101567,2023-10-05,57.0,Region 01,Two year,Fiber,No,14.0,2,64.99,$987.10,Yes
+C101568,2022-10-19,58.0,Region 14,Month-to-month,DSL,Yes,26.0,0,57.0,"$1,660.18",No
+C101569,2022-12-23,53.0,Region 12,Month-to-month,Fiber,Yes,24.0,5,57.25,"$1,379.97",Yes
+C101570,2023-01-14,,Region 06,One year,DSL,Yes,23.0,0,47.66,"$1,093.38",No
+C101571,2021-01-22,,Region 03,Month-to-month,No internet,No,47.0,1,20.37,$860.43,No
+C101572,2019-12-23,37.0,Region 11,Two year,Fiber,Yes,60.0,2,50.03,"$3,038.97",No
+C101573,2024-01-01,67.0,Region 02,Month-to-month,DSL,Yes,12.0,1,44.64,$493.17,No
+C101574,2022-10-27,30.0,Region 04,Month-to-month,DSL,Yes,26.0,1,37.34,$819.46,No
+C101575,2024-06-18,18.0,Region 01,Month-to-month,Fiber,Yes,6.0,1,68.77,$432.16,Yes
+C101576,2023-10-05,69.0,Region 11,One year,No internet,No,14.0,1,25.76,$353.72,No
+C101577,2022-12-10,44.0,Region 12,Month-to-month,Fiber,Yes,24.0,2,78.53,N/A,Yes
+C101578,2024-04-17,,Region 18,Two year,Fiber,Yes,8.0,1,58.47,$480.78,No
+C101579,2024-05-15,35.0,Region 02,Month-to-month,Fiber,No,7.0,3,75.67,$556.16,Yes
+C101580,2022-11-29,58.0,Region 07,Month-to-month,Fiber,Yes,25.0,1,50.15,"$1,280.02",Yes
+C101581,2024-05-22,43.0,Region 06,Month-to-month,No internet,No,7.0,0,15.0,$90.63,Yes
+C101582,2024-02-14,23.0,Region 07,One year,Fiber,No,10.0,1,77.92,$751.16,Yes
+C101583,2023-02-16,45.0,Region 11,Month-to-month,Fiber,No,22.0,0,61.63,"$1,388.44",No
+C101584,2022-01-27,52.0,Region 06,Month-to-month,DSL,Yes,35.0,4,47.69,N/A,Yes
+C101585,2022-04-01,43.0,Region 12,Month-to-month,No internet,Yes,33.0,1,15.13,$501.17,No
+C101586,2024-05-08,60.0,Region 04,Month-to-month,No internet,Yes,7.0,0,15.0,$101.53,Yes
+C101587,2020-03-02,64.0,Region 12,Two year,Fiber,Yes,58.0,2,72.44,N/A,No
+C101588,2023-10-12,,Region 15,Month-to-month,Fiber,Yes,14.0,5,60.24,$827.36,No
+C101589,2022-12-29,30.0,Region 08,month-to-month,Fiber,Yes,24.0,2,72.94,"$1,909.59",Yes
+C101590,2024-03-16,39.0,Region 05,One year,Fiber,Yes,9.0,1,64.17,N/A,Yes
+C101591,2021-12-29,38.0,Region 02,One year,DSL,Yes,36.0,1,51.7,"$1,747.16",No
+C101592,2021-08-04,45.0,Region 15,Two year,Fiber,No,40.0,1,84.75,"$3,392.39",No
+C101593,2020-12-23,66.0,Region 03,Month-to-month,No internet,Yes,48.0,0,22.21,"$1,040.58",No
+C101594,2023-03-07,43.0,Region 02,Month-to-month,Fiber,No,21.0,1,68.08,"$1,379.61",No
+C101595,2018-12-07,46.0,Region 02,One year,No internet,Yes,72.0,1,15.0,"$1,190.13",No
+C101596,2024-04-23,85.0,Region 07,Month-to-month,DSL,Yes,8.0,0,50.27,$429.32,No
+C101597,2023-05-01,43.0,Region 16,Two year,DSL,No,20.0,2,33.62,$690.60,No
+C101598,2021-08-24,39.0,Region 17,Month-to-month,Fiber,No,40.0,1,58.23,"$2,406.34",No
+C101599,2023-04-26,47.0,Region 13,Month-to-month,No internet,Yes,20.0,1,15.0,$296.75,No
+C101600,2024-04-13,45.0,Region 01,One year,No internet,No,8.0,1,20.43,$165.61,Yes
+C101601,2023-01-07,49.0,Region 03,Month-to-month,No internet,Yes,23.0,0,15.0,$374.38,No
+C101602,2023-10-26,56.0,Region 01,Month-to-month,No internet,No,14.0,0,24.98,$357.16,No
+C101603,2024-06-18,46.0,Region 16,Month-to-month,DSL,No,6.0,2,33.72,$208.16,No
+C101604,2023-10-20,38.0,Region 17,One year,DSL,Yes,14.0,1,58.04,$850.99,Yes
+C101605,2023-06-21,58.0,Region 03,Two year,Fiber,Yes,18.0,1,66.42,"$1,127.63",No
+C101606,2023-07-06,54.0,Region 04,One year,Fiber,No,17.0,1,63.9,"$1,054.12",No
+C101607,2022-06-20,67.0,Region 13,Month-to-month,No internet,Yes,30.0,1,20.38,$579.95,No
+C101608,2021-04-01,49.0,Region 07,one year,No internet,No,45.0,2,17.81,$785.10,No
+C101609,2022-08-25,63.0,Region 07,Two year,DSL,Yes,28.0,1,46.09,"$1,222.19",No
+C101610,2023-05-18,71.0,Region 14,Month-to-month,Fiber,No,19.0,1,54.68,$989.68,No
+C101611,2023-05-27,,Region 01,Month-to-month,DSL,Yes,19.0,0,47.11,N/A,Yes
+C101612,2024-07-30,39.0,Region 06,Two year,No internet,Yes,5.0,1,29.27,$138.46,No
+C101613,2023-09-16,44.0,Region 05,Two year,No internet,Yes,15.0,2,15.0,$231.12,No
+C101614,2023-06-25,50.0,Region 15,Month-to-month,No internet,Yes,18.0,0,15.0,$263.41,No
+C101615,2021-04-19,31.0,Region 13,One year,DSL,No,44.0,1,59.29,"$2,350.92",No
+C101616,2021-06-12,47.0,Region 18,One year,DSL,No,42.0,1,49.02,"$2,119.45",No
+C101617,2024-05-20,65.0,Region 09,Month-to-month,Fiber,Yes,7.0,1,56.72,$407.42,Yes
+C101618,2023-02-10,25.0,Region 03,One year,Fiber,Yes,22.0,1,57.73,"$1,259.28",No
+C101619,2022-12-18,36.0,Region 15,Two year,DSL,Yes,24.0,1,38.35,$909.26,No
+C101620,2020-09-01,33.0,Region 11,Two year,Fiber,Yes,52.0,2,56.75,"$2,800.15",No
+C101621,2023-12-29,37.0,Region 13,Two year,Fiber,No,12.0,2,70.84,$789.30,No
+C101622,2021-09-18,,Region 07,Two year,Fiber,No,39.0,0,60.62,"$2,287.01",No
+C101623,2024-10-14,36.0,Region 10,One year,Fiber,Yes,2.0,0,55.9,$120.09,Yes
+C101624,2023-07-17,67.0,Region 16,One year,Fiber,No,17.0,2,52.55,$840.66,No
+C101625,2022-10-07,,Region 03,Two year,DSL,No,26.0,1,43.76,"$1,041.91",No
+C101626,2020-10-10,21.0,Region 04,Two year,No internet,Yes,50.0,1,22.65,"$1,077.99",No
+C101627,2023-06-28,44.0,Region 02,One year,DSL,Yes,18.0,0,58.91,$959.11,No
+C101628,2021-09-24,46.0,Region 02,Month-to-month,DSL,No,39.0,1,29.2,"$1,195.69",No
+C101629,2021-08-08,57.0,Region 07,One year,DSL,Yes,40.0,1,46.02,"$1,873.47",No
+C101630,2018-12-11,32.0,Region 12,Two year,DSL,Yes,72.0,3,32.33,"$2,420.15",No
+C101631,2023-12-19,41.0,Region 04,Two year,Fiber,No,12.0,1,75.08,N/A,Yes
+C101632,2023-08-24,69.0,Region 13,Month-to-month,No internet,Yes,16.0,2,15.0,$265.55,No
+C101633,2021-03-08,42.0,Region 12,One year,DSL,Yes,45.0,1,46.52,"$2,080.66",No
+C101634,2023-04-18,50.0,Region 03,Month-to-month,Fiber,Yes,20.0,2,71.17,"$1,330.99",Yes
+C101635,2019-07-30,34.0,Region 05,Month-to-month,Fiber,Yes,65.0,2,61.9,"$4,090.18",No
+C101636,2024-01-24,26.0,Region 01,Month-to-month,Fiber,Yes,11.0,0,58.4,$694.38,No
+C101637,2019-04-08,40.0,Region 13,Two year,No internet,Yes,68.0,1,22.63,"$1,622.09",No
+C101638,2024-03-21,60.0,Region 13,Month-to-month,Fiber,No,9.0,1,74.75,$683.21,Yes
+C101639,2023-08-03,37.0,Region 05,Two year,Fiber,Yes,16.0,1,71.06,"$1,072.37",No
+C101640,2020-10-04,34.0,Region 11,One year,No internet,Yes,50.0,1,23.49,"$1,287.70",No
+C101641,2022-12-24,40.0,Region 06,Month-to-month,No internet,No,24.0,2,36.31,$899.10,Yes
+C101642,2020-01-26,74.0,Region 13,One year,DSL,No,59.0,1,46.88,"$2,676.81",No
+C101643,2024-01-23,51.0,Region 13,Month-to-month,DSL,Yes,11.0,2,47.2,$525.52,No
+C101644,2021-04-25,53.0,Region 14,One year,Fiber,Yes,44.0,1,58.17,"$2,522.57",No
+C101645,2022-03-25,58.0,Region 11,Two year,DSL,No,33.0,1,43.61,"$1,403.34",No
+C101646,2023-07-15,51.0,Region 01,two year,DSL,Yes,17.0,0,50.76,$901.25,No
+C101647,2023-05-27,51.0,Region 02,Month-to-month,DSL,Yes,19.0,0,38.68,$787.38,Yes
+C101648,2022-07-02,,Region 17,One year,DSL,No,30.0,4,42.87,"$1,299.47",No
+C101649,2021-09-18,36.0,Region 06,Month-to-month,Fiber,No,39.0,2,68.15,"$2,500.51",No
+C101650,2024-07-08,,Region 06,Month-to-month,No internet,Yes,5.0,2,16.22,$81.65,No
+C101651,2024-03-26,54.0,Region 08,Month-to-month,DSL,No,9.0,1,29.4,$258.35,Yes
+C101652,2023-06-17,55.0,Region 10,Month-to-month,Fiber,Yes,18.0,2,66.21,"$1,173.01",No
+C101653,2024-07-10,26.0,Region 01,Month-to-month,No internet,No,5.0,2,26.91,$141.85,No
+C101654,2020-08-08,72.0,Region 07,One year,Fiber,No,52.0,1,62.87,"$3,238.18",No
+C101655,2022-10-02,44.0,Region 03,Month-to-month,DSL,No,27.0,1,48.2,"$1,296.88",Yes
+C101656,2024-02-09,30.0,Region 18,Month-to-month,Fiber,No,10.0,2,52.71,N/A,No
+C101657,2024-01-19,56.0,Region 17,One year,No internet,Yes,11.0,1,27.18,$289.19,No
+C101658,2023-11-07,28.0,Region 02,Month-to-month,No internet,Yes,13.0,0,16.0,$192.06,No
+C101659,2020-09-24,61.0,Region 02,One year,No internet,No,51.0,0,19.86,"$1,108.99",Yes
+C101660,2024-02-28,69.0,Region 17,Month-to-month,DSL,Yes,10.0,3,37.65,$368.26,Yes
+C101661,2023-01-31,28.0,Region 18,Two year,Fiber,No,23.0,4,77.93,"$1,784.70",No
+C101662,2021-12-05,32.0,Region 12,One year,Fiber,No,36.0,2,66.83,"$2,494.54",No
+C101663,2024-05-30,56.0,Region 05,Month-to-month,Fiber,No,7.0,0,82.58,$547.22,No
+C101664,2022-03-29,18.0,Region 18,Two year,DSL,No,33.0,2,41.08,"$1,348.80",No
+C101665,2023-02-11,47.0,Region 18,one year,DSL,Yes,22.0,1,48.47,"$1,042.33",No
+C101666,2023-12-10,39.0,Region 09,Month-to-month,No internet,No,12.0,0,23.42,$260.44,No
+C101667,2018-12-24,25.0,Region 12,One year,Fiber,Yes,72.0,1,51.18,"$3,476.17",No
+C101668,2023-03-20,60.0,Region 16,Month-to-month,DSL,No,21.0,1,40.89,$855.39,Yes
+C101669,2020-09-20,42.0,Region 08,Month-to-month,No internet,Yes,51.0,0,16.58,$844.32,No
+C101670,2018-12-27,46.0,Region 14,Month-to-month,DSL,No,72.0,0,58.03,"$3,827.41",No
+C101671,2022-01-15,56.0,Region 15,Two year,No internet,No,35.0,1,22.56,$869.07,No
+C101672,2022-04-27,49.0,Region 15,Month-to-month,No internet,No,32.0,2,15.0,N/A,No
+C101673,2022-06-20,25.0,Region 15,Month-to-month,Fiber,No,30.0,2,68.15,"$1,854.53",Yes
+C101674,2023-02-08,34.0,Region 05,Month-to-month,DSL,Yes,22.0,1,30.1,$675.10,No
+C101675,2020-10-14,81.0,Region 02,two year,DSL,Yes,50.0,4,46.73,"$2,305.56",No
+C101676,2024-02-05,21.0,Region 03,One year,DSL,Yes,10.0,2,45.73,$462.40,No
+C101677,2023-11-09,38.0,Region 14,month-to-month,DSL,Yes,13.0,2,56.15,$752.99,No
+C101678,2024-07-18,,Region 04,Month-to-month,Fiber,Yes,5.0,5,64.56,$329.34,No
+C101679,2019-08-04,48.0,Region 08,Month-to-month,DSL,Yes,65.0,2,31.37,"$2,180.74",No
+C101680,2024-09-02,,Region 15,One year,Fiber,Yes,3.0,1,69.89,$207.79,No
+C101681,2023-10-01,54.0,Region 09,two year,DSL,No,15.0,0,62.7,$953.00,No
+C101682,2023-12-30,44.0,Region 11,Two year,DSL,No,12.0,1,39.78,$445.26,No
+C101683,2024-01-17,53.0,Region 02,Month-to-month,No internet,Yes,11.0,1,20.72,$220.39,Yes
+C101684,2022-05-22,49.0,Region 15,Month-to-month,Fiber,Yes,31.0,5,58.92,"$1,809.15",Yes
+C101685,2023-02-14,,Region 17,two year,No internet,Yes,22.0,3,20.95,$451.82,No
+C101686,2024-01-29,56.0,Region 03,Two year,No internet,No,11.0,1,15.0,$162.56,No
+C101687,2022-09-04,40.0,Region 13,Month-to-month,Fiber,No,27.0,3,74.63,"$2,092.36",No
+C101688,2024-09-16,35.0,Region 11,Month-to-month,No internet,Yes,3.0,1,38.63,$106.91,Yes
+C101689,2022-04-24,40.0,Region 15,One year,DSL,No,32.0,4,37.12,"$1,279.18",No
+C101690,2022-11-18,67.0,Region 18,One year,No internet,No,25.0,3,22.72,$600.55,No
+C101691,2022-03-19,,Region 01,Two year,Fiber,Yes,33.0,0,60.68,N/A,No
+C101692,2024-04-28,71.0,Region 08,One year,Fiber,No,8.0,1,65.84,N/A,No
+C101693,2021-11-15,31.0,Region 18,Month-to-month,DSL,Yes,37.0,4,53.9,"$1,926.90",No
+C101694,2020-03-26,45.0,Region 15,One year,DSL,Yes,57.0,1,51.19,"$2,836.99",No
+C101695,2024-04-27,,Region 12,One year,Fiber,Yes,8.0,3,77.82,$598.16,No
+C101696,2024-05-24,46.0,Region 11,Two year,Fiber,Yes,7.0,4,68.58,$496.88,Yes
+C101697,2023-04-17,36.0,Region 13,Two year,DSL,No,20.0,1,47.4,$904.35,No
+C101698,2021-04-13,37.0,Region 10,One year,DSL,Yes,44.0,0,68.13,"$3,228.08",No
+C101699,2023-12-10,40.0,Region 03,Month-to-month,Fiber,Yes,12.0,3,74.62,$873.23,Yes
+C101700,2023-10-24,25.0,Region 06,Month-to-month,Fiber,Yes,14.0,0,68.38,$942.74,No
+C101701,2022-05-25,59.0,Region 15,One year,Fiber,Yes,31.0,3,61.83,N/A,Yes
+C101702,2018-12-13,55.0,Region 02,One year,Fiber,Yes,72.0,1,69.52,"$4,797.99",No
+C101703,2023-10-26,53.0,Region 07,Month-to-month,Fiber,Yes,14.0,1,74.81,"$1,071.95",No
+C101704,2022-05-05,65.0,Region 03,Month-to-month,DSL,Yes,31.0,0,51.06,"$1,640.57",No
+C101705,2024-08-25,70.0,Region 06,One year,Fiber,Yes,4.0,2,65.32,$262.30,No
+C101706,2022-11-13,51.0,Region 12,Month-to-month,No internet,No,25.0,0,20.66,$534.74,No
+C101707,2024-11-15,28.0,Region 06,One year,No internet,Yes,1.0,1,20.93,$19.52,Yes
+C101708,2022-06-13,63.0,Region 14,One year,Fiber,Yes,30.0,3,58.43,"$1,776.31",No
+C101709,2024-03-27,63.0,Region 14,Month-to-month,Fiber,No,9.0,3,57.39,$507.56,Yes
+C101710,2023-07-12,36.0,Region 10,One year,No internet,Yes,17.0,0,15.0,$234.32,No
+C101711,2018-12-07,57.0,Region 02,Month-to-month,Fiber,Yes,72.0,2,60.85,"$4,230.25",No
+C101712,2023-06-30,29.0,Region 17,Month-to-month,DSL,No,18.0,0,56.48,"$1,012.28",No
+C101713,2023-10-25,48.0,Region 01,One year,No internet,Yes,14.0,2,21.11,$288.76,No
+C101714,2022-06-02,35.0,Region 17,Month-to-month,Fiber,Yes,31.0,0,56.07,"$1,727.79",No
+C101715,2021-05-04,49.0,Region 14,One year,Fiber,Yes,43.0,1,58.52,"$2,477.79",No
+C101716,2022-02-22,36.0,Region 03,Month-to-month,Fiber,Yes,34.0,2,49.98,"$1,888.83",No
+C101717,2023-04-09,52.0,Region 06,Month-to-month,Fiber,No,20.0,2,66.52,N/A,No
+C101718,2023-04-29,59.0,Region 03,Month-to-month,Fiber,Yes,20.0,1,72.89,"$1,544.09",No
+C101719,2024-03-24,46.0,Region 09,One year,No internet,No,9.0,0,15.0,$126.97,No
+C101720,2024-07-19,53.0,Region 12,Two year,DSL,Yes,5.0,0,37.87,$195.52,No
+C101721,2023-06-07,34.0,Region 03,Two year,Fiber,No,18.0,4,63.29,"$1,239.90",No
+C101722,2022-10-20,21.0,Region 12,Month-to-month,Fiber,Yes,26.0,1,68.62,"$1,593.42",Yes
+C101723,2023-06-27,18.0,Region 16,Month-to-month,No internet,No,18.0,1,22.95,$397.87,Yes
+C101724,2021-03-29,30.0,Region 10,Month-to-month,Fiber,Yes,45.0,2,64.86,"$2,993.26",Yes
+C101725,2024-07-16,,Region 02,One year,Fiber,No,5.0,1,69.96,$347.21,No
+C101726,2021-06-06,30.0,Region 18,One year,Fiber,No,42.0,2,63.03,"$2,566.26",No
+C101727,2019-08-15,53.0,Region 06,Month-to-month,DSL,Yes,64.0,1,46.96,"$2,908.46",No
+C101728,2022-10-23,,Region 11,One year,Fiber,Yes,26.0,3,76.9,"$1,925.74",Yes
+C101729,2023-09-24,24.0,Region 15,One year,Fiber,Yes,15.0,0,61.54,$862.92,No
+C101730,2021-04-30,57.0,Region 18,Month-to-month,Fiber,Yes,44.0,4,62.14,"$2,969.24",No
+C101731,2024-10-22,52.0,Region 16,Two year,No internet,No,2.0,1,27.91,$53.04,No
+C101732,2023-01-22,48.0,Region 11,Two year,Fiber,No,23.0,2,62.39,"$1,385.25",No
+C101733,2022-10-06,27.0,Region 03,Two year,Fiber,No,26.0,1,65.1,"$1,713.11",No
+C101734,2022-10-15,39.0,Region 08,Two year,Fiber,Yes,26.0,1,52.8,N/A,No
+C101735,2018-12-21,39.0,Region 03,Month-to-month,Fiber,Yes,72.0,2,60.05,"$4,213.43",No
+C101736,2022-04-05,63.0,Region 06,Two year,DSL,Yes,32.0,1,45.1,"$1,437.11",No
+C101737,2024-01-12,39.0,Region 14,Month-to-month,Fiber,Yes,11.0,4,67.6,$745.71,Yes
+C101738,2024-01-20,61.0,Region 02,Month-to-month,Fiber,No,11.0,3,70.78,$814.81,Yes
+C101739,2023-12-21,54.0,Region 01,Month-to-month,Fiber,No,12.0,2,71.76,N/A,Yes
+C101740,2024-07-01,30.0,Region 07,Two year,Fiber,No,6.0,2,68.7,$412.70,Yes
+C101741,2022-12-23,63.0,Region 13,One year,Fiber,No,24.0,3,66.32,N/A,No
+C101742,2019-01-23,59.0,Region 06,Two year,DSL,Yes,71.0,2,49.87,"$3,630.92",No
+C101743,2023-05-31,55.0,Region 06,Two year,Fiber,Yes,19.0,0,69.98,"$1,361.08",No
+C101744,2024-02-26,23.0,Region 07,One year,DSL,No,10.0,1,56.73,$547.23,No
+C101745,2023-02-04,40.0,Region 09,One year,DSL,No,22.0,0,44.48,"$1,026.44",No
+C101746,2022-11-30,46.0,Region 10,One year,DSL,No,25.0,0,46.4,"$1,167.86",No
+C101747,2024-03-23,,Region 12,month-to-month,Fiber,No,9.0,3,77.87,$722.96,Yes
+C101748,2023-03-25,78.0,Region 17,Month-to-month,DSL,No,21.0,1,52.14,"$1,060.47",Yes
+C101749,2021-11-17,60.0,Region 14,One year,No internet,Yes,37.0,2,15.0,$591.85,No
+C101750,2021-10-29,39.0,Region 18,Month-to-month,Fiber,No,38.0,0,63.23,"$2,402.43",No
+C101751,2024-02-07,54.0,Region 06,Two year,Fiber,No,10.0,3,64.79,$657.12,No
+C101752,2021-02-12,45.0,Region 09,Month-to-month,No internet,Yes,46.0,1,21.04,$896.16,Yes
+C101753,2020-12-07,29.0,Region 18,Month-to-month,No internet,Yes,48.0,0,15.0,$703.85,No
+C101754,2022-01-16,39.0,Region 14,Month-to-month,No internet,Yes,35.0,3,15.0,$552.02,No
+C101755,2021-09-23,45.0,Region 11,One year,DSL,Yes,39.0,4,51.67,"$2,049.69",Yes
+C101756,2024-06-28,29.0,Region 11,One year,Fiber,Yes,6.0,1,64.97,$403.53,No
+C101757,2023-04-20,63.0,Region 08,Two year,DSL,No,20.0,3,46.8,$955.15,No
+C101758,2021-01-28,30.0,Region 08,Month-to-month,Fiber,Yes,47.0,2,59.88,"$2,854.59",No
+C101759,2023-03-17,,Region 14,One year,Fiber,Yes,21.0,1,73.19,"$1,641.47",No
+C101760,2022-05-14,52.0,Region 14,month-to-month,Fiber,Yes,31.0,0,59.6,"$1,870.08",No
+C101761,2019-10-21,51.0,Region 08,Month-to-month,DSL,Yes,62.0,1,61.03,"$3,472.36",No
+C101762,2022-07-04,79.0,Region 16,Month-to-month,Fiber,Yes,29.0,2,64.02,"$1,869.96",Yes
+C101763,2023-07-13,33.0,Region 02,Two year,Fiber,No,17.0,2,80.03,"$1,366.29",No
+C101764,2021-04-03,41.0,Region 10,Month-to-month,No internet,Yes,45.0,2,22.61,$990.69,Yes
+C101765,2020-02-04,79.0,Region 02,One year,Fiber,Yes,58.0,1,67.02,"$3,974.73",No
+C101766,2021-08-07,43.0,Region 11,One year,No internet,No,40.0,0,30.34,"$1,328.94",No
+C101767,2023-07-01,,Region 16,Month-to-month,Fiber,Yes,18.0,1,64.38,"$1,150.31",Yes
+C101768,2023-06-08,72.0,Region 11,Month-to-month,No internet,No,18.0,0,22.8,$399.47,Yes
+C101769,2024-09-05,68.0,Region 12,Two year,Fiber,Yes,3.0,0,71.77,$200.46,No
+C101770,2021-12-19,70.0,Region 16,Month-to-month,DSL,Yes,36.0,0,32.85,"$1,117.43",No
+C101771,2023-07-11,49.0,Region 06,One year,No internet,Yes,17.0,0,21.93,$357.71,No
+C101772,2023-06-16,35.0,Region 03,One year,DSL,No,18.0,2,42.95,$752.53,Yes
+C101773,2023-12-13,48.0,Region 15,Two year,DSL,Yes,12.0,1,51.74,$604.84,No
+C101774,2022-10-20,35.0,Region 18,Two year,No internet,Yes,26.0,4,16.13,$413.40,No
+C101775,2023-05-12,49.0,Region 13,Month-to-month,Fiber,No,19.0,2,71.33,"$1,389.54",Yes
+C101776,2023-04-15,43.0,Region 15,Month-to-month,Fiber,No,20.0,1,60.64,"$1,115.67",No
+C101777,2024-08-20,36.0,Region 09,One year,Fiber,Yes,4.0,0,57.84,$239.17,Yes
+C101778,2024-01-14,51.0,Region 18,two year,No internet,Yes,11.0,0,16.9,$181.57,No
+C101779,2021-10-24,41.0,Region 14,Month-to-month,Fiber,Yes,38.0,3,77.9,"$2,942.66",No
+C101780,2022-02-28,32.0,Region 05,Two year,DSL,No,34.0,1,35.25,"$1,082.57",No
+C101781,2022-11-29,,Region 10,Two year,DSL,Yes,25.0,4,38.51,"$1,052.15",No
+C101782,2023-11-07,,Region 08,Month-to-month,DSL,No,13.0,3,49.28,$616.88,No
+C101783,2022-12-19,73.0,Region 14,Month-to-month,Fiber,No,24.0,1,54.36,"$1,358.09",No
+C101784,2024-04-23,,Region 06,Month-to-month,Fiber,Yes,8.0,2,71.08,$563.05,Yes
+C101785,2023-11-30,68.0,Region 17,Month-to-month,No internet,Yes,13.0,0,15.52,$205.44,Yes
+C101786,2020-12-13,21.0,Region 16,month-to-month,Fiber,Yes,48.0,3,60.73,"$2,891.59",Yes
+C101787,2023-07-05,49.0,Region 12,Month-to-month,Fiber,Yes,17.0,1,52.47,$932.98,No
+C101788,2018-12-07,58.0,Region 07,Month-to-month,Fiber,Yes,72.0,2,61.66,"$4,781.16",No
+C101789,2023-09-27,49.0,Region 16,One year,Fiber,Yes,15.0,2,73.24,"$1,101.70",No
+C101790,2024-04-12,37.0,Region 12,One year,Fiber,No,8.0,3,62.02,$516.42,Yes
+C101791,2024-08-20,35.0,Region 08,Month-to-month,DSL,No,4.0,0,47.23,$169.36,No
+C101792,2023-03-02,52.0,Region 14,One year,No internet,No,22.0,1,23.82,$534.50,No
+C101793,2024-06-19,41.0,Region 08,Two year,DSL,Yes,6.0,0,51.61,$294.11,No
+C101794,2022-12-13,59.0,Region 16,Two year,No internet,Yes,24.0,2,15.0,$326.59,No
+C101795,2020-09-13,53.0,Region 18,One year,Fiber,No,51.0,1,70.17,"$3,454.81",No
+C101796,2022-11-06,42.0,Region 14,Month-to-month,DSL,No,25.0,1,56.23,"$1,359.00",No
+C101797,2020-03-17,39.0,Region 02,Month-to-month,No internet,Yes,57.0,3,21.01,"$1,190.38",Yes
+C101798,2022-12-22,,Region 08,Month-to-month,DSL,Yes,24.0,0,38.47,$828.02,Yes
+C101799,2021-12-27,27.0,Region 15,Month-to-month,DSL,Yes,36.0,0,44.82,"$1,695.85",Yes
+C101800,2020-10-07,82.0,Region 14,Month-to-month,Fiber,Yes,50.0,4,54.93,"$2,770.90",No
+C101801,2023-12-13,79.0,Region 11,Month-to-month,Fiber,Yes,12.0,3,68.95,$825.63,Yes
+C101802,2024-09-30,,Region 02,Month-to-month,No internet,Yes,3.0,0,15.0,$43.57,No
+C101803,2022-10-10,69.0,Region 12,Month-to-month,DSL,Yes,26.0,2,41.8,"$1,163.38",Yes
+C101804,2023-02-09,48.0,Region 12,Month-to-month,Fiber,Yes,22.0,0,71.32,"$1,408.11",No
+C101805,2023-06-27,,Region 15,Month-to-month,DSL,No,18.0,1,35.9,$587.71,Yes
+C101806,2023-07-21,44.0,Region 06,Month-to-month,Fiber,Yes,17.0,0,62.83,"$1,065.90",Yes
+C101807,2023-06-23,37.0,Region 05,One year,Fiber,No,18.0,4,72.04,"$1,294.38",No
+C101808,2024-03-08,51.0,Region 04,month-to-month,Fiber,No,9.0,3,55.14,$506.49,Yes
+C101809,2020-09-27,49.0,Region 12,Month-to-month,Fiber,Yes,51.0,1,61.55,"$3,122.28",Yes
+C101810,2023-04-05,,Region 14,Month-to-month,Fiber,No,20.0,1,63.82,"$1,303.28",Yes
+C101811,2022-02-16,52.0,Region 06,One year,Fiber,Yes,34.0,2,54.11,"$1,848.99",No
+C101812,2023-09-06,58.0,Region 04,Two year,DSL,Yes,15.0,2,48.2,$769.61,No
+C101813,2021-05-19,48.0,Region 16,One year,Fiber,Yes,43.0,1,72.34,N/A,No
+C101814,2022-12-19,56.0,Region 07,Month-to-month,No internet,Yes,24.0,4,26.38,$642.45,No
+C101815,2021-02-28,18.0,Region 02,Month-to-month,Fiber,Yes,46.0,3,58.69,N/A,Yes
+C101816,2023-12-06,24.0,Region 16,Month-to-month,DSL,Yes,12.0,2,53.8,$705.54,Yes
+C101817,2023-10-03,61.0,Region 05,Two year,DSL,Yes,14.0,0,50.66,$780.42,No
+C101818,2022-06-23,,Region 06,Month-to-month,Fiber,Yes,30.0,1,63.77,"$1,922.69",No
+C101819,2023-01-06,55.0,Region 03,Month-to-month,No internet,Yes,23.0,0,24.39,$578.50,Yes
+C101820,2024-02-19,18.0,Region 10,Two year,DSL,Yes,10.0,0,42.21,$445.05,No
+C101821,2023-10-13,59.0,Region 15,Month-to-month,Fiber,Yes,14.0,1,66.22,$989.98,Yes
+C101822,2020-06-23,54.0,Region 05,Month-to-month,Fiber,No,54.0,2,73.38,"$4,245.09",Yes
+C101823,2024-05-06,35.0,Region 08,One year,DSL,No,7.0,1,47.72,$320.80,No
+C101824,2022-06-12,31.0,Region 01,Two year,No internet,Yes,30.0,2,29.48,$868.78,No
+C101825,2024-09-01,48.0,Region 02,Two year,DSL,No,3.0,1,42.06,$120.91,No
+C101826,2020-07-14,42.0,Region 16,One year,No internet,Yes,53.0,0,19.24,$992.85,No
+C101827,2022-11-17,29.0,Region 05,Month-to-month,Fiber,Yes,25.0,2,58.09,"$1,344.17",Yes
+C101828,2021-10-18,44.0,Region 03,Month-to-month,Fiber,No,38.0,2,66.01,"$2,432.94",No
+C101829,2022-12-05,48.0,Region 06,One year,DSL,No,24.0,0,48.09,"$1,213.93",No
+C101830,2021-02-27,35.0,Region 15,Month-to-month,Fiber,No,46.0,0,46.03,"$2,006.30",No
+C101831,2023-01-15,43.0,Region 04,One year,Fiber,Yes,23.0,3,54.29,"$1,352.59",Yes
+C101832,2022-12-21,40.0,Region 07,Two year,DSL,Yes,24.0,1,46.63,"$1,134.72",No
+C101833,2022-10-22,44.0,Region 02,Month-to-month,Fiber,No,26.0,3,63.01,"$1,650.20",Yes
+C101834,2023-02-06,20.0,Region 06,Two year,Fiber,Yes,22.0,2,51.34,"$1,067.28",No
+C101835,2023-07-14,36.0,Region 13,Month-to-month,DSL,Yes,17.0,0,41.81,$742.84,Yes
+C101836,2022-03-06,53.0,Region 06,Month-to-month,Fiber,Yes,33.0,5,76.63,N/A,Yes
+C101837,2018-12-24,18.0,Region 17,Two year,Fiber,Yes,72.0,1,67.44,"$4,613.26",No
+C101838,2022-11-08,39.0,Region 10,Month-to-month,DSL,No,25.0,1,33.79,$903.56,No
+C101839,2022-11-24,32.0,Region 04,Two year,No internet,Yes,25.0,0,18.44,$486.65,No
+C101840,2024-01-03,86.0,Region 18,Month-to-month,DSL,No,11.0,5,30.09,$340.11,Yes
+C101841,2019-06-30,52.0,Region 11,Two year,DSL,Yes,66.0,2,43.19,"$3,059.43",No
+C101842,2023-11-23,18.0,Region 15,One year,DSL,Yes,13.0,0,41.47,$543.87,No
+C101843,2022-08-18,45.0,Region 18,One year,Fiber,No,28.0,2,70.97,"$1,957.20",No
+C101844,2023-11-05,44.0,Region 16,Month-to-month,No internet,No,13.0,0,15.74,$202.82,No
+C101845,2023-12-15,47.0,Region 06,month-to-month,DSL,Yes,12.0,1,37.72,$425.16,Yes
+C101846,2023-08-16,30.0,Region 07,Two year,No internet,No,16.0,2,19.97,$344.48,No
+C101847,2022-04-24,48.0,Region 05,Month-to-month,Fiber,No,32.0,2,80.85,N/A,Yes
+C101848,2023-10-01,43.0,Region 11,One year,Fiber,Yes,15.0,2,59.33,$808.72,No
+C101849,2020-04-10,70.0,Region 10,Two year,DSL,Yes,56.0,0,49.95,"$2,653.76",No
+C101850,2019-12-03,32.0,Region 12,One year,DSL,No,61.0,3,38.23,"$2,434.16",No
+C101851,2023-04-17,37.0,Region 04,Two year,No internet,Yes,20.0,1,15.0,$310.23,No
+C101852,2023-09-15,47.0,Region 11,Month-to-month,DSL,Yes,15.0,1,46.87,$735.00,Yes
+C101853,2020-12-19,41.0,Region 09,One year,DSL,Yes,48.0,2,41.73,"$2,096.28",No
+C101854,2021-04-15,48.0,Region 16,Month-to-month,DSL,Yes,44.0,2,50.6,"$2,107.16",Yes
+C101855,2022-08-08,,Region 07,One year,Fiber,Yes,28.0,3,69.54,"$1,868.97",No
+C101856,2024-08-16,42.0,Region 03,Two year,No internet,No,4.0,2,25.04,$108.10,Yes
+C101857,2023-11-19,53.0,Region 18,One year,Fiber,No,13.0,1,64.78,$833.73,No
+C101858,2023-12-25,37.0,Region 11,Month-to-month,Fiber,Yes,12.0,1,71.88,$782.24,Yes
+C101859,2021-12-17,40.0,Region 14,One year,DSL,No,36.0,2,44.93,"$1,651.57",No
+C101860,2023-09-22,26.0,Region 09,Month-to-month,No internet,No,15.0,0,24.41,$358.20,No
+C101861,2022-09-17,56.0,Region 10,Month-to-month,Fiber,No,27.0,3,51.75,"$1,392.79",No
+C101862,2022-12-04,53.0,Region 04,Month-to-month,Fiber,Yes,24.0,1,64.93,"$1,503.67",Yes
+C101863,2023-08-02,55.0,Region 08,Month-to-month,DSL,No,17.0,2,46.17,$763.57,No
+C101864,2019-03-04,,Region 05,One year,DSL,No,70.0,1,48.81,N/A,No
+C101865,2023-03-29,40.0,Region 02,One year,Fiber,No,21.0,5,64.84,N/A,Yes
+C101866,2024-06-24,55.0,Region 02,Month-to-month,Fiber,Yes,6.0,5,70.4,$427.94,Yes
+C101867,2023-02-25,45.0,Region 13,Month-to-month,DSL,No,22.0,3,40.55,$999.48,Yes
+C101868,2022-06-10,41.0,Region 10,Month-to-month,DSL,Yes,30.0,5,37.42,"$1,224.15",Yes
+C101869,2023-11-22,41.0,Region 12,Month-to-month,Fiber,No,13.0,2,66.21,$870.84,Yes
+C101870,2022-03-28,46.0,Region 03,Two year,No internet,Yes,33.0,1,17.97,$584.21,No
+C101871,2022-05-25,24.0,Region 12,One year,Fiber,Yes,31.0,4,65.43,"$2,164.72",Yes
+C101872,2021-02-10,,Region 07,Month-to-month,Fiber,Yes,46.0,1,51.36,"$2,395.60",No
+C101873,2022-01-25,56.0,Region 17,Month-to-month,Fiber,Yes,35.0,2,54.12,"$2,013.22",Yes
+C101874,2024-03-14,55.0,Region 14,One year,DSL,Yes,9.0,1,55.95,$542.23,Yes
+C101875,2023-06-15,34.0,Region 15,Two year,DSL,No,18.0,1,50.57,$939.10,No
+C101876,2024-07-08,63.0,Region 07,Month-to-month,DSL,Yes,5.0,1,48.02,$239.04,Yes
+C101877,2024-03-07,62.0,Region 05,Two year,DSL,No,9.0,0,56.7,N/A,No
+C101878,2023-11-26,75.0,Region 10,Two year,Fiber,Yes,13.0,0,65.29,$907.79,No
+C101879,2024-10-15,48.0,Region 16,One year,DSL,No,2.0,0,54.09,$109.66,No
+C101880,2024-08-09,40.0,Region 09,Month-to-month,Fiber,Yes,4.0,1,61.65,$245.50,No
+C101881,2020-12-18,45.0,Region 14,Two year,Fiber,No,48.0,1,82.18,"$3,896.78",No
+C101882,2023-07-19,36.0,Region 09,Month-to-month,DSL,Yes,17.0,1,26.76,$422.31,Yes
+C101883,2024-07-23,44.0,Region 10,One year,DSL,Yes,5.0,2,44.7,$224.84,No
+C101884,2023-11-13,51.0,Region 03,Month-to-month,Fiber,No,13.0,3,46.31,$613.54,No
+C101885,2022-08-19,,Region 07,One year,DSL,Yes,28.0,0,46.84,"$1,247.96",No
+C101886,2022-09-15,,Region 04,Month-to-month,Fiber,No,27.0,0,71.71,"$2,047.85",No
+C101887,2023-06-11,34.0,Region 11,Two year,Fiber,Yes,18.0,3,68.5,"$1,310.93",No
+C101888,2021-02-17,41.0,Region 02,Month-to-month,Fiber,Yes,46.0,1,66.58,"$3,008.72",No
+C101889,2023-09-12,55.0,Region 17,Month-to-month,Fiber,No,15.0,2,65.59,$912.17,No
+C101890,2024-07-27,64.0,Region 10,One year,DSL,Yes,5.0,1,42.22,$227.74,No
+C101891,2021-11-18,40.0,Region 18,Two year,Fiber,No,37.0,6,60.86,"$2,080.54",No
+C101892,2023-04-30,,Region 16,One year,DSL,Yes,20.0,3,46.64,$883.44,No
+C101893,2023-03-12,45.0,Region 15,Month-to-month,No internet,Yes,21.0,1,21.64,$476.87,No
+C101894,2021-11-14,33.0,Region 10,Month-to-month,Fiber,Yes,37.0,1,76.86,"$2,575.35",No
+C101895,2024-09-03,,Region 13,Two year,No internet,Yes,3.0,2,22.86,N/A,No
+C101896,2023-09-28,46.0,Region 03,Month-to-month,Fiber,Yes,15.0,6,69.73,"$1,082.14",No
+C101897,2019-08-09,60.0,Region 11,Month-to-month,Fiber,No,64.0,0,67.83,"$4,156.80",No
+C101898,2020-10-27,48.0,Region 07,Month-to-month,DSL,Yes,50.0,0,40.61,"$2,122.28",No
+C101899,2019-03-26,76.0,Region 07,Month-to-month,Fiber,Yes,69.0,0,58.47,"$4,063.38",No
+C101900,2023-05-19,42.0,Region 05,Two year,Fiber,Yes,19.0,3,74.49,"$1,416.11",Yes
+C101901,2023-01-01,43.0,Region 08,two year,Fiber,No,24.0,1,56.25,"$1,195.19",No
+C101902,2021-04-05,56.0,Region 11,one year,DSL,Yes,44.0,0,48.28,"$2,283.77",No
+C101903,2019-01-19,61.0,Region 10,One year,Fiber,Yes,71.0,2,71.55,"$5,178.67",No
+C101904,2019-12-12,60.0,Region 12,Month-to-month,No internet,No,60.0,1,15.0,$935.09,No
+C101905,2021-09-02,36.0,Region 12,Month-to-month,No internet,Yes,40.0,1,34.49,"$1,454.09",Yes
+C101906,2020-01-25,25.0,Region 04,One year,No internet,Yes,59.0,0,24.28,"$1,453.29",No
+C101907,2022-11-04,57.0,Region 18,Month-to-month,DSL,No,25.0,2,44.62,"$1,161.23",No
+C101908,2023-06-04,48.0,Region 16,Month-to-month,DSL,Yes,18.0,0,42.31,$749.20,No
+C101909,2023-01-31,60.0,Region 06,Month-to-month,Fiber,Yes,23.0,2,76.83,"$1,801.55",Yes
+C101910,2021-12-27,62.0,Region 18,One year,No internet,No,36.0,1,15.0,$514.94,No
+C101911,2023-09-18,56.0,Region 06,Two year,Fiber,Yes,15.0,1,68.77,$969.93,No
+C101912,2024-09-05,43.0,Region 12,One year,DSL,Yes,3.0,1,42.63,$120.07,No
+C101913,2021-07-28,50.0,Region 08,Two year,DSL,Yes,41.0,3,57.14,"$2,171.87",No
+C101914,2024-01-09,39.0,Region 06,Month-to-month,No internet,Yes,11.0,0,21.54,$239.14,No
+C101915,2019-07-08,64.0,Region 17,Two year,No internet,No,65.0,2,16.69,"$1,046.28",No
+C101916,2021-11-25,56.0,Region 02,Month-to-month,No internet,No,37.0,2,29.33,"$1,052.61",Yes
+C101917,2022-12-11,36.0,Region 14,Month-to-month,No internet,Yes,24.0,0,17.01,$385.92,No
+C101918,2024-06-16,48.0,Region 14,Month-to-month,DSL,No,6.0,1,55.52,$321.25,Yes
+C101919,2024-06-26,32.0,Region 09,Two year,DSL,No,6.0,3,51.07,$306.66,No
+C101920,2022-10-06,56.0,Region 05,month-to-month,Fiber,Yes,26.0,2,67.66,"$1,647.36",Yes
+C101921,2019-09-12,,Region 12,Month-to-month,Fiber,Yes,63.0,1,72.76,N/A,No
+C101922,2024-03-06,42.0,Region 16,Month-to-month,Fiber,No,9.0,2,62.14,$581.18,No
+C101923,2019-03-15,35.0,Region 01,One year,DSL,Yes,69.0,1,50.29,"$3,636.10",No
+C101924,2023-07-27,51.0,Region 10,One year,No internet,No,17.0,2,16.25,$255.36,No
+C101925,2023-10-14,69.0,Region 17,Two year,Fiber,Yes,14.0,2,67.43,$931.20,Yes
+C101926,2023-06-17,34.0,Region 09,Month-to-month,No internet,No,18.0,2,15.0,$254.31,No
+C101927,2023-03-22,51.0,Region 02,Month-to-month,Fiber,Yes,21.0,1,75.01,"$1,701.89",No
+C101928,2020-12-07,21.0,Region 05,Month-to-month,DSL,No,48.0,1,29.57,"$1,367.99",Yes
+C101929,2023-12-16,69.0,Region 12,Month-to-month,DSL,No,12.0,0,35.75,$418.10,Yes
+C101930,2024-06-07,,Region 16,Month-to-month,Fiber,Yes,6.0,0,68.2,$419.66,Yes
+C101931,2023-09-22,20.0,Region 08,Two year,Fiber,Yes,15.0,0,66.2,"$1,043.61",No
+C101932,2020-06-09,35.0,Region 17,One year,DSL,No,54.0,2,51.84,"$2,702.43",No
+C101933,2018-12-18,24.0,Region 07,One year,Fiber,No,72.0,1,53.04,"$3,692.90",No
+C101934,2021-05-31,32.0,Region 11,Month-to-month,Fiber,Yes,43.0,3,60.88,"$2,503.08",No
+C101935,2024-05-12,38.0,Region 11,Two year,Fiber,Yes,7.0,0,67.53,$486.03,No
+C101936,2023-06-15,58.0,Region 08,Month-to-month,Fiber,No,18.0,3,62.76,"$1,138.54",No
+C101937,2023-07-04,47.0,Region 06,Month-to-month,No internet,Yes,17.0,1,20.09,$317.20,Yes
+C101938,2023-03-18,23.0,Region 03,Month-to-month,DSL,No,21.0,0,48.59,"$1,068.70",Yes
+C101939,2023-03-11,,Region 06,One year,DSL,No,21.0,1,45.25,"$1,000.95",No
+C101940,2024-04-17,54.0,Region 12,One year,Fiber,Yes,8.0,0,57.35,$485.48,No
+C101941,2021-02-10,54.0,Region 12,Month-to-month,DSL,Yes,46.0,4,31.34,"$1,496.69",No
+C101942,2022-09-14,57.0,Region 01,One year,Fiber,No,27.0,2,60.43,"$1,595.25",No
+C101943,2023-04-16,55.0,Region 17,Month-to-month,Fiber,Yes,20.0,4,56.15,"$1,146.55",No
+C101944,2022-11-03,54.0,Region 10,Month-to-month,DSL,Yes,25.0,0,31.19,$710.53,No
+C101945,2023-07-06,31.0,Region 13,Month-to-month,Fiber,No,17.0,0,69.06,"$1,227.55",No
+C101946,2024-08-12,24.0,Region 12,Month-to-month,Fiber,Yes,4.0,3,72.43,$275.62,Yes
+C101947,2022-05-29,36.0,Region 18,One year,Fiber,Yes,31.0,1,63.74,"$1,965.93",No
+C101948,2020-05-11,43.0,Region 18,Month-to-month,Fiber,Yes,55.0,1,75.89,"$4,344.73",No
+C101949,2024-11-30,60.0,Region 15,month-to-month,Fiber,No,1.0,1,75.45,$81.57,Yes
+C101950,2023-03-27,37.0,Region 17,Month-to-month,Fiber,No,21.0,3,68.9,"$1,413.60",Yes
+C101951,2022-04-27,56.0,Region 06,two year,Fiber,No,32.0,2,50.41,"$1,473.89",No
+C101952,2021-06-10,56.0,Region 09,Month-to-month,Fiber,No,42.0,2,63.15,"$2,796.23",No
+C101953,2023-04-18,41.0,Region 11,Month-to-month,No internet,No,20.0,0,31.45,$631.66,No
+C101954,2023-06-10,,Region 12,Two year,No internet,No,18.0,1,16.05,$286.88,No
+C101955,2022-02-24,49.0,Region 07,One year,No internet,Yes,34.0,1,26.96,N/A,No
+C101956,2020-03-21,,Region 12,Month-to-month,DSL,No,57.0,2,50.14,"$2,553.96",Yes
+C101957,2024-05-20,53.0,Region 16,One year,Fiber,No,7.0,3,60.17,$410.65,No
+C101958,2023-09-24,46.0,Region 07,Month-to-month,DSL,Yes,15.0,1,40.78,N/A,No
+C101959,2023-04-17,55.0,Region 05,One year,Fiber,No,20.0,2,67.12,"$1,266.85",Yes
+C101960,2020-11-04,27.0,Region 10,Month-to-month,Fiber,No,49.0,2,54.16,"$2,279.65",No
+C101961,2023-12-24,32.0,Region 05,Two year,Fiber,No,12.0,2,66.32,$783.20,No
+C101962,2020-02-27,56.0,Region 07,Month-to-month,Fiber,Yes,58.0,0,65.52,"$3,570.04",No
+C101963,2024-01-28,43.0,Region 01,Month-to-month,DSL,No,11.0,4,39.92,$457.30,No
+C101964,2023-02-05,42.0,Region 15,Month-to-month,Fiber,No,22.0,1,60.83,"$1,393.71",Yes
+C101965,2024-03-11,29.0,Region 12,Month-to-month,DSL,No,9.0,4,34.58,$311.64,Yes
+C101966,2023-04-14,36.0,Region 05,Month-to-month,No internet,No,20.0,1,15.0,$292.99,No
+C101967,2023-10-31,54.0,Region 13,Two year,DSL,Yes,14.0,2,36.36,$513.44,Yes
+C101968,2024-10-21,37.0,Region 06,Two year,DSL,No,2.0,0,63.22,$128.98,No
+C101969,2024-06-16,33.0,Region 04,One year,No internet,No,6.0,3,19.83,$119.00,No
+C101970,2020-10-21,72.0,Region 06,month-to-month,Fiber,Yes,50.0,2,65.18,"$3,304.04",Yes
+C101971,2023-03-27,22.0,Region 03,Month-to-month,No internet,Yes,21.0,0,16.42,$342.52,No
+C101972,2022-02-27,70.0,Region 08,Two year,DSL,No,34.0,0,47.9,"$1,646.69",No
+C101973,2021-10-09,36.0,Region 05,Two year,DSL,Yes,38.0,1,56.2,"$2,164.39",No
+C101974,2020-04-17,66.0,Region 14,Month-to-month,DSL,Yes,56.0,1,40.81,"$2,270.65",Yes
+C101975,2024-01-12,48.0,Region 17,Two year,Fiber,Yes,11.0,2,62.02,$701.72,No
+C101976,2019-02-07,57.0,Region 01,One year,DSL,Yes,70.0,0,49.29,"$3,399.53",No
+C101977,2018-12-11,30.0,Region 03,Month-to-month,No internet,Yes,72.0,0,22.32,"$1,682.51",No
+C101978,2023-10-29,67.0,Region 12,month-to-month,DSL,No,14.0,1,49.91,$689.99,No
+C101979,2023-09-03,38.0,Region 10,One year,Fiber,Yes,15.0,2,48.09,$703.30,No
+C101980,2024-01-15,26.0,Region 14,Month-to-month,Fiber,Yes,11.0,2,59.12,$626.98,Yes
+C101981,2022-07-18,41.0,Region 02,One year,Fiber,Yes,29.0,4,80.65,"$2,208.83",No
+C101982,2021-02-18,,Region 12,Two year,DSL,No,46.0,2,39.33,"$1,807.60",No
+C101983,2023-06-12,53.0,Region 08,Month-to-month,Fiber,No,18.0,5,69.65,"$1,268.88",Yes
+C101984,2022-10-23,,Region 11,One year,Fiber,No,26.0,0,75.1,"$1,933.53",No
+C101985,2021-07-12,38.0,Region 01,Month-to-month,No internet,No,41.0,2,25.98,"$1,091.23",Yes
+C101986,2022-10-06,33.0,Region 15,Month-to-month,Fiber,Yes,26.0,2,70.66,"$1,916.84",Yes
+C101987,2022-09-20,58.0,Region 13,Two year,Fiber,No,27.0,2,60.05,"$1,646.93",No
+C101988,2021-07-05,40.0,Region 15,Month-to-month,Fiber,Yes,41.0,2,47.13,"$2,065.19",No
+C101989,2019-11-27,35.0,Region 11,Month-to-month,No internet,No,61.0,1,18.39,"$1,088.48",No
+C101990,2023-03-25,25.0,Region 11,Two year,DSL,Yes,21.0,1,50.23,"$1,036.42",No
+C101991,2023-12-01,41.0,Region 08,Two year,DSL,Yes,13.0,2,45.74,$575.97,No
+C101992,2018-12-31,37.0,Region 06,Month-to-month,DSL,Yes,72.0,3,47.56,"$3,580.99",Yes
+C101993,2022-08-25,64.0,Region 03,One year,DSL,No,28.0,2,40.58,"$1,052.85",No
+C101994,2019-09-26,39.0,Region 01,Two year,Fiber,Yes,63.0,3,60.03,"$3,968.89",No
+C101995,2024-07-18,42.0,Region 16,Two year,No internet,Yes,5.0,0,17.88,$91.26,No
+C101996,2023-11-07,56.0,Region 12,Month-to-month,Fiber,Yes,13.0,0,69.16,$863.75,Yes
+C101997,2023-02-14,65.0,Region 07,Two year,Fiber,Yes,22.0,3,86.12,"$1,838.88",No
+C101998,2020-09-21,50.0,Region 16,Month-to-month,Fiber,Yes,51.0,2,65.67,"$3,151.20",No
+C101999,2024-05-20,37.0,Region 07,One year,Fiber,Yes,7.0,3,62.36,$438.32,Yes
+C102000,2023-03-17,51.0,Region 03,Month-to-month,No internet,Yes,21.0,1,21.27,$432.74,No
+C102001,2024-03-26,26.0,Region 03,One year,DSL,Yes,9.0,1,50.34,$447.04,No
+C102002,2024-07-13,55.0,Region 06,Month-to-month,No internet,Yes,5.0,1,23.35,$99.76,Yes
+C102003,2024-03-24,18.0,Region 18,One year,No internet,Yes,9.0,0,20.3,$199.02,No
+C102004,2018-12-06,45.0,Region 04,One year,No internet,No,72.0,2,15.0,"$1,199.51",No
+C102005,2022-10-20,39.0,Region 14,One year,DSL,No,26.0,0,42.73,N/A,No
+C102006,2023-09-17,34.0,Region 05,Month-to-month,Fiber,Yes,15.0,1,72.35,"$1,079.57",Yes
+C102007,2021-11-20,48.0,Region 04,Month-to-month,Fiber,Yes,37.0,2,72.98,"$2,633.20",No
+C102008,2023-06-25,38.0,Region 02,Month-to-month,No internet,Yes,18.0,1,15.0,$254.98,No
+C102009,2020-07-18,72.0,Region 06,Month-to-month,DSL,No,53.0,0,52.04,"$2,673.19",No
+C102010,2022-05-21,21.0,Region 17,Month-to-month,Fiber,No,31.0,3,56.96,"$1,689.45",No
+C102011,2021-09-12,,Region 17,Month-to-month,Fiber,No,39.0,2,82.42,N/A,Yes
+C102012,2023-09-05,63.0,Region 16,Month-to-month,DSL,Yes,15.0,1,48.99,$755.66,No
+C102013,2022-08-03,,Region 15,Two year,Fiber,No,28.0,4,72.77,"$1,926.39",No
+C102014,2023-05-15,87.0,Region 13,Month-to-month,Fiber,Yes,19.0,2,64.9,"$1,363.43",No
+C102015,2018-12-14,26.0,Region 08,Month-to-month,Fiber,No,72.0,1,66.43,"$4,363.53",No
+C102016,2022-10-21,61.0,Region 10,Month-to-month,DSL,Yes,26.0,1,57.18,"$1,548.58",No
+C102017,2020-03-23,64.0,Region 04,Two year,DSL,Yes,57.0,1,28.66,"$1,609.41",No
+C102018,2021-01-18,,Region 18,Month-to-month,DSL,Yes,47.0,2,42.17,"$2,073.37",No
+C102019,2021-01-01,38.0,Region 06,Month-to-month,No internet,No,48.0,2,30.94,"$1,501.21",No
+C102020,2021-03-22,,Region 03,One year,Fiber,Yes,45.0,2,61.62,"$2,795.70",Yes
+C102021,2024-04-12,48.0,Region 10,Month-to-month,Fiber,Yes,8.0,1,66.04,$540.08,Yes
+C102022,2022-03-28,73.0,Region 10,One year,DSL,Yes,33.0,1,37.88,"$1,204.40",No
+C102023,2024-08-10,31.0,Region 04,One year,Fiber,No,4.0,3,76.19,$319.93,No
+C102024,2023-06-27,48.0,Region 14,Month-to-month,DSL,No,18.0,1,30.42,$563.98,No
+C102025,2024-03-19,28.0,Region 03,Month-to-month,No internet,No,9.0,0,15.0,$145.90,Yes
+C102026,2022-10-31,18.0,Region 11,One year,Fiber,No,26.0,1,66.36,N/A,Yes
+C102027,2024-03-31,37.0,Region 16,month-to-month,Fiber,Yes,9.0,0,68.13,$630.42,Yes
+C102028,2023-09-28,45.0,Region 02,Two year,DSL,No,15.0,0,40.18,N/A,No
+C102029,2020-12-21,32.0,Region 01,One year,No internet,Yes,48.0,0,15.0,$704.98,No
+C102030,2020-12-30,60.0,Region 07,One year,Fiber,Yes,48.0,2,66.82,"$3,435.11",No
+C102031,2024-04-28,60.0,Region 10,Two year,Fiber,No,8.0,0,64.53,$553.82,No
+C102032,2024-01-30,49.0,Region 18,One year,Fiber,No,11.0,1,64.47,$717.43,No
+C102033,2019-04-29,37.0,Region 12,Month-to-month,Fiber,Yes,68.0,1,58.96,"$3,894.75",No
+C102034,2022-12-14,57.0,Region 15,One year,Fiber,Yes,24.0,1,59.28,"$1,376.89",No
+C102035,2023-06-10,47.0,Region 17,month-to-month,Fiber,No,18.0,3,73.5,"$1,278.56",Yes
+C102036,2023-05-06,34.0,Region 08,One year,DSL,Yes,19.0,2,52.2,"$1,062.23",No
+C102037,2023-06-29,42.0,Region 14,One year,Fiber,Yes,18.0,2,65.23,"$1,123.72",No
+C102038,2023-06-28,29.0,Region 07,Month-to-month,No internet,No,18.0,4,21.12,$366.43,No
+C102039,2023-02-25,50.0,Region 11,Month-to-month,Fiber,Yes,22.0,1,70.66,"$1,573.36",No
+C102040,2018-12-09,56.0,Region 17,One year,Fiber,Yes,72.0,1,78.62,"$6,094.51",No
+C102041,2024-06-19,37.0,Region 17,One year,Fiber,No,6.0,3,48.59,$295.04,No
+C102042,2022-12-19,54.0,Region 17,Month-to-month,DSL,Yes,24.0,4,53.66,"$1,274.26",No
+C102043,2018-12-15,44.0,Region 07,Month-to-month,Fiber,No,72.0,1,63.54,"$4,908.94",No
+C102044,2023-03-18,44.0,Region 07,Two year,Fiber,Yes,21.0,2,57.26,"$1,217.84",No
+C102045,2023-06-27,50.0,Region 17,One year,Fiber,No,18.0,2,62.49,"$1,156.37",No
+C102046,2024-06-05,60.0,Region 05,Month-to-month,Fiber,Yes,6.0,2,67.35,$390.78,Yes
+C102047,2024-01-25,,Region 03,Month-to-month,DSL,Yes,11.0,1,42.21,$500.71,Yes
+C102048,2024-08-18,73.0,Region 13,Month-to-month,DSL,No,4.0,2,45.05,$181.82,Yes
+C102049,2023-12-12,62.0,Region 03,Month-to-month,Fiber,Yes,12.0,1,64.61,$768.28,Yes
+C102050,2024-07-29,23.0,Region 02,One year,Fiber,Yes,5.0,2,57.74,$306.01,Yes
+C102051,2021-06-16,32.0,Region 07,Month-to-month,Fiber,Yes,42.0,0,66.13,"$2,662.91",No
+C102052,2021-08-10,54.0,Region 03,Month-to-month,DSL,No,40.0,1,44.48,"$1,797.11",Yes
+C102053,2022-04-06,32.0,Region 05,Two year,No internet,Yes,32.0,0,20.35,$607.78,No
+C102054,2018-12-26,82.0,Region 12,Month-to-month,Fiber,Yes,72.0,5,69.18,"$5,300.57",No
+C102055,2023-06-08,57.0,Region 13,Month-to-month,Fiber,Yes,18.0,1,68.8,"$1,216.10",No
+C102056,2023-09-13,52.0,Region 16,Month-to-month,Fiber,Yes,15.0,0,64.48,$975.46,Yes
+C102057,2023-05-02,30.0,Region 16,Month-to-month,DSL,No,20.0,4,47.52,$854.67,Yes
+C102058,2022-06-19,18.0,Region 09,One year,Fiber,No,30.0,1,70.44,"$2,238.57",No
+C102059,2023-10-18,41.0,Region 13,Month-to-month,DSL,No,14.0,1,47.22,$697.23,No
+C102060,2023-04-17,24.0,Region 13,Month-to-month,DSL,Yes,20.0,1,55.24,"$1,084.52",Yes
+C102061,2021-06-28,41.0,Region 17,Two year,No internet,Yes,42.0,0,15.0,$619.16,No
+C102062,2022-08-24,51.0,Region 01,Month-to-month,No internet,Yes,28.0,2,15.0,$453.07,No
+C102063,2024-01-15,46.0,Region 03,Month-to-month,DSL,Yes,11.0,1,29.81,$318.34,Yes
+C102064,2022-02-18,90.0,Region 12,Month-to-month,No internet,Yes,34.0,0,25.42,$859.07,No
+C102065,2022-10-09,27.0,Region 10,Month-to-month,Fiber,Yes,26.0,2,62.55,"$1,637.55",No
+C102066,2023-04-01,48.0,Region 06,Month-to-month,Fiber,No,21.0,1,62.21,"$1,268.12",No
+C102067,2021-09-18,56.0,Region 12,Month-to-month,No internet,No,39.0,1,31.76,"$1,224.77",No
+C102068,2019-04-25,37.0,Region 01,One year,DSL,Yes,68.0,1,52.14,"$3,661.53",No
+C102069,2022-12-23,73.0,Region 03,One year,Fiber,No,24.0,0,62.39,"$1,605.93",No
+C102070,2023-03-28,55.0,Region 15,Month-to-month,Fiber,Yes,21.0,4,63.0,"$1,279.96",Yes
+C102071,2022-02-27,46.0,Region 18,Month-to-month,DSL,No,34.0,2,46.69,N/A,No
+C102072,2019-04-12,57.0,Region 09,One year,Fiber,No,68.0,0,74.28,"$5,031.52",No
+C102073,2023-06-19,57.0,Region 01,One year,Fiber,No,18.0,2,64.52,"$1,176.09",No
+C102074,2023-06-21,18.0,Region 08,Month-to-month,DSL,No,18.0,1,46.18,$777.10,Yes
+C102075,2021-10-06,62.0,Region 14,Month-to-month,DSL,Yes,38.0,3,30.95,"$1,335.99",Yes
+C102076,2022-01-29,18.0,Region 15,Month-to-month,DSL,Yes,35.0,0,48.81,"$1,764.49",No
+C102077,2022-05-25,53.0,Region 07,Month-to-month,Fiber,Yes,31.0,1,63.35,"$1,985.54",No
+C102078,2022-05-23,65.0,Region 09,Month-to-month,No internet,Yes,31.0,0,15.0,$478.71,No
+C102079,2024-01-09,70.0,Region 13,Month-to-month,Fiber,No,11.0,4,52.62,$552.61,Yes
+C102080,2023-06-09,18.0,Region 01,Month-to-month,Fiber,No,18.0,3,70.18,"$1,189.18",Yes
+C102081,2022-07-01,39.0,Region 06,One year,Fiber,Yes,30.0,1,52.91,"$1,712.98",Yes
+C102082,2022-05-16,49.0,Region 02,Month-to-month,DSL,No,31.0,2,62.92,"$1,771.96",No
+C102083,2024-07-16,20.0,Region 16,Month-to-month,DSL,No,5.0,0,27.61,$151.18,Yes
+C102084,2020-06-20,48.0,Region 16,Month-to-month,DSL,Yes,54.0,1,40.73,"$2,119.74",No
+C102085,2020-09-12,46.0,Region 02,Month-to-month,No internet,No,51.0,1,15.0,$664.19,No
+C102086,2022-08-16,30.0,Region 02,Month-to-month,No internet,Yes,28.0,0,15.99,$416.16,No
+C102087,2023-11-25,48.0,Region 06,One year,Fiber,Yes,13.0,5,76.72,"$1,086.03",No
+C102088,2024-05-31,24.0,Region 01,Two year,DSL,Yes,7.0,0,37.5,$257.58,No
+C102089,2021-11-06,,Region 05,Month-to-month,Fiber,No,37.0,2,50.91,"$1,856.94",No
+C102090,2018-12-12,44.0,Region 16,Month-to-month,DSL,Yes,72.0,3,48.14,"$3,348.53",No
+C102091,2021-01-04,19.0,Region 02,Month-to-month,DSL,Yes,47.0,2,50.39,"$2,408.64",No
+C102092,2023-06-17,36.0,Region 05,Two year,DSL,Yes,18.0,1,46.07,$844.29,No
+C102093,2022-01-20,27.0,Region 18,Two year,Fiber,Yes,35.0,1,50.21,"$1,755.14",No
+C102094,2019-03-08,30.0,Region 05,Two year,DSL,Yes,69.0,1,48.37,"$3,173.13",No
+C102095,2022-06-06,33.0,Region 04,Month-to-month,DSL,Yes,30.0,1,36.0,"$1,070.43",Yes
+C102096,2022-09-16,58.0,Region 04,One year,No internet,No,27.0,0,18.83,$514.70,No
+C102097,2022-08-02,,Region 14,Month-to-month,DSL,No,29.0,2,58.53,"$1,741.80",No
+C102098,2024-01-05,76.0,Region 18,Month-to-month,DSL,Yes,11.0,0,35.59,$385.96,No
+C102099,2022-10-15,37.0,Region 05,One year,Fiber,No,26.0,1,73.98,"$2,022.21",No
+C102100,2021-01-20,57.0,Region 05,One year,DSL,Yes,47.0,0,48.26,"$2,149.91",No
+C102101,2024-09-20,47.0,Region 01,Two year,No internet,Yes,3.0,1,15.0,N/A,No
+C102102,2021-10-19,37.0,Region 14,Month-to-month,DSL,Yes,38.0,0,60.44,"$2,216.37",No
+C102103,2024-03-16,29.0,Region 17,Two year,Fiber,No,9.0,2,56.18,$472.05,Yes
+C102104,2024-03-20,58.0,Region 09,One year,DSL,No,9.0,0,43.71,$398.05,No
+C102105,2024-07-22,52.0,Region 15,Month-to-month,DSL,No,5.0,0,41.17,$200.30,No
+C102106,2021-04-05,67.0,Region 09,Two year,Fiber,Yes,44.0,2,71.99,"$3,335.92",No
+C102107,2021-08-10,45.0,Region 07,Two year,Fiber,Yes,40.0,4,59.21,"$2,308.36",Yes
+C102108,2020-11-25,49.0,Region 17,Month-to-month,Fiber,No,49.0,2,55.6,"$2,679.35",Yes
+C102109,2024-04-14,40.0,Region 03,Two year,No internet,No,8.0,0,29.31,$218.87,No
+C102110,2022-04-12,23.0,Region 08,Month-to-month,DSL,Yes,32.0,5,41.2,"$1,239.93",Yes
+C102111,2021-12-30,61.0,Region 18,Two year,DSL,Yes,36.0,0,47.17,"$1,581.37",No
+C102112,2023-09-21,24.0,Region 18,two year,Fiber,Yes,15.0,2,68.03,"$1,148.34",Yes
+C102113,2022-12-13,79.0,Region 11,Month-to-month,DSL,No,24.0,0,52.64,"$1,250.30",No
+C102114,2020-12-10,42.0,Region 11,Month-to-month,DSL,Yes,48.0,0,42.73,"$2,110.94",No
+C102115,2024-03-11,36.0,Region 01,Two year,Fiber,Yes,9.0,4,61.73,$533.93,No
+C102116,2023-08-04,41.0,Region 04,Month-to-month,DSL,No,16.0,1,43.96,$708.77,Yes
+C102117,2021-11-15,34.0,Region 09,Month-to-month,DSL,Yes,37.0,0,42.96,"$1,553.37",No
+C102118,2022-10-30,52.0,Region 07,Two year,Fiber,No,26.0,1,69.23,"$1,863.26",No
+C102119,2023-01-04,,Region 04,month-to-month,No internet,Yes,23.0,0,18.31,$429.11,No
+C102120,2021-07-27,45.0,Region 11,Two year,Fiber,Yes,41.0,2,56.59,"$2,246.65",No
+C102121,2023-02-26,39.0,Region 12,Month-to-month,Fiber,Yes,22.0,5,58.29,"$1,198.38",Yes
+C102122,2023-11-16,71.0,Region 07,Month-to-month,Fiber,Yes,13.0,1,65.26,$910.19,Yes
+C102123,2021-12-19,76.0,Region 16,Two year,No internet,Yes,36.0,1,20.82,$830.97,No
+C102124,2021-08-22,29.0,Region 11,Month-to-month,DSL,Yes,40.0,4,40.66,"$1,520.19",Yes
+C102125,2023-11-13,40.0,Region 08,one year,DSL,Yes,13.0,1,42.25,$521.89,No
+C102126,2022-02-12,66.0,Region 03,Month-to-month,DSL,No,34.0,2,45.92,"$1,405.98",Yes
+C102127,2024-09-10,64.0,Region 16,One year,No internet,Yes,3.0,1,21.84,$66.71,No
+C102128,2024-01-20,45.0,Region 14,Month-to-month,DSL,Yes,11.0,1,40.3,$466.59,No
+C102129,2023-10-10,29.0,Region 04,Month-to-month,No internet,Yes,14.0,1,15.0,$220.05,No
+C102130,2023-09-06,66.0,Region 07,Two year,Fiber,Yes,15.0,1,74.01,"$1,162.76",No
+C102131,2020-05-07,41.0,Region 02,One year,No internet,Yes,55.0,1,15.0,$834.61,No
+C102132,2023-08-13,36.0,Region 18,Month-to-month,DSL,Yes,16.0,0,44.22,$701.90,No
+C102133,2022-07-24,34.0,Region 07,Month-to-month,DSL,No,29.0,1,47.29,"$1,356.23",No
+C102134,2024-05-04,52.0,Region 01,Month-to-month,No internet,Yes,7.0,2,15.0,$105.07,Yes
+C102135,2023-01-08,,Region 01,Month-to-month,DSL,Yes,23.0,2,50.31,"$1,202.89",No
+C102136,2024-06-22,54.0,Region 03,month-to-month,DSL,Yes,6.0,0,36.31,$224.33,Yes
+C102137,2021-10-27,63.0,Region 08,Month-to-month,No internet,Yes,38.0,2,28.79,"$1,134.75",Yes
+C102138,2023-09-18,47.0,Region 02,Month-to-month,Fiber,No,15.0,3,70.67,"$1,021.52",Yes
+C102139,2023-10-28,59.0,Region 08,Month-to-month,No internet,No,14.0,1,19.07,$284.26,No
+C102140,2024-06-29,49.0,Region 06,One year,DSL,Yes,6.0,1,48.44,$292.65,No
+C102141,2022-12-16,18.0,Region 02,One year,No internet,Yes,24.0,2,16.55,$392.06,Yes
+C102142,2021-12-08,18.0,Region 02,Two year,DSL,Yes,36.0,2,50.59,"$1,875.69",No
+C102143,2018-12-29,19.0,Region 15,One year,Fiber,Yes,72.0,5,73.02,"$5,466.40",Yes
+C102144,2023-02-19,,Region 16,Month-to-month,DSL,No,22.0,2,39.31,$850.25,Yes
+C102145,2023-11-07,66.0,Region 05,Month-to-month,No internet,No,13.0,0,22.95,N/A,No
+C102146,2022-06-09,29.0,Region 07,Month-to-month,DSL,No,30.0,2,43.62,"$1,249.69",Yes
+C102147,2021-02-15,50.0,Region 06,One year,DSL,No,46.0,1,54.79,"$2,456.44",No
+C102148,2023-04-02,70.0,Region 09,month-to-month,Fiber,Yes,21.0,2,59.03,"$1,336.79",Yes
+C102149,2018-12-25,64.0,Region 12,Month-to-month,No internet,Yes,72.0,3,27.46,"$1,897.92",No
+C102150,2019-02-12,46.0,Region 10,Month-to-month,DSL,No,70.0,2,46.26,"$3,361.03",No
+C102151,2023-10-28,48.0,Region 04,One year,Fiber,No,14.0,1,66.59,$919.82,No
+C102152,2024-09-02,49.0,Region 08,Month-to-month,Fiber,No,3.0,3,60.85,$176.77,No
+C102153,2023-01-03,47.0,Region 03,Month-to-month,Fiber,No,23.0,1,71.05,"$1,631.12",Yes
+C102154,2022-11-03,34.0,Region 07,Month-to-month,DSL,Yes,25.0,0,56.76,"$1,378.08",No
+C102155,2020-06-29,53.0,Region 15,Month-to-month,Fiber,Yes,54.0,1,59.42,"$3,259.07",No
+C102156,2022-09-20,35.0,Region 04,Month-to-month,Fiber,Yes,27.0,3,73.12,"$1,934.46",Yes
+C102157,2024-02-11,51.0,Region 04,Month-to-month,Fiber,Yes,10.0,2,81.03,$893.97,Yes
+C102158,2023-01-28,73.0,Region 08,Month-to-month,No internet,Yes,23.0,1,15.0,$335.36,Yes
+C102159,2022-01-15,,Region 12,Month-to-month,Fiber,Yes,35.0,3,75.15,"$2,671.99",No
+C102160,2023-08-10,31.0,Region 13,Month-to-month,Fiber,Yes,16.0,3,66.93,"$1,070.24",No
+C102161,2023-12-16,69.0,Region 18,Month-to-month,DSL,Yes,12.0,1,40.97,$527.74,No
+C102162,2023-02-23,59.0,Region 12,Month-to-month,DSL,Yes,22.0,0,34.58,$756.44,No
+C102163,2023-12-31,18.0,Region 08,One year,DSL,No,12.0,0,41.86,$485.97,No
+C102164,2024-07-10,,Region 15,Month-to-month,DSL,Yes,5.0,0,44.43,$212.70,Yes
+C102165,2024-11-29,57.0,Region 13,One year,Fiber,No,1.0,4,71.72,$76.25,No
+C102166,2023-09-05,46.0,Region 11,Month-to-month,DSL,No,15.0,0,33.66,$504.36,No
+C102167,2022-01-21,18.0,Region 09,Month-to-month,Fiber,Yes,35.0,3,72.12,"$2,660.03",Yes
+C102168,2024-04-21,40.0,Region 06,Month-to-month,No internet,No,8.0,1,15.0,$127.05,No
+C102169,2024-09-21,86.0,Region 08,Month-to-month,Fiber,No,3.0,5,75.08,$221.80,Yes
+C102170,2020-05-05,41.0,Region 12,Month-to-month,DSL,Yes,55.0,1,44.34,"$2,421.43",No
+C102171,2020-08-29,34.0,Region 10,Month-to-month,Fiber,No,52.0,5,56.97,"$3,165.70",No
+C102172,2023-10-11,41.0,Region 18,Month-to-month,Fiber,No,14.0,2,64.67,N/A,Yes
+C102173,2020-09-26,41.0,Region 01,Two year,DSL,No,51.0,3,39.95,"$1,933.63",No
+C102174,2023-02-28,,Region 17,Two year,Fiber,No,22.0,0,73.61,"$1,605.91",No
+C102175,2018-12-28,18.0,Region 05,One year,No internet,No,72.0,2,17.83,"$1,298.85",Yes
+C102176,2022-01-22,39.0,Region 06,Two year,Fiber,Yes,35.0,3,60.09,"$2,048.94",No
+C102177,2021-10-06,37.0,Region 17,Two year,DSL,Yes,38.0,2,46.4,"$1,772.11",No
+C102178,2023-01-24,48.0,Region 17,Month-to-month,Fiber,Yes,23.0,1,79.3,"$1,906.62",No
+C102179,2022-03-22,50.0,Region 16,One year,Fiber,No,33.0,3,62.67,"$2,168.36",No
+C102180,2022-07-28,,Region 01,Month-to-month,No internet,No,29.0,0,16.56,$468.33,Yes
+C102181,2024-03-05,83.0,Region 18,One year,DSL,Yes,9.0,1,34.61,$315.70,No
+C102182,2024-03-01,60.0,Region 18,Month-to-month,Fiber,Yes,10.0,0,72.46,$737.30,No
+C102183,2023-08-16,45.0,Region 17,One year,Fiber,Yes,16.0,6,56.48,$919.46,Yes
+C102184,2021-12-23,68.0,Region 16,Month-to-month,DSL,No,36.0,2,39.97,"$1,539.18",No
+C102185,2024-04-15,26.0,Region 18,Two year,DSL,No,8.0,1,41.38,$318.34,No
+C102186,2022-12-16,39.0,Region 02,Month-to-month,DSL,Yes,24.0,0,47.14,"$1,022.96",Yes
+C102187,2019-09-10,57.0,Region 09,Two year,Fiber,Yes,63.0,0,71.81,"$4,251.27",No
+C102188,2024-05-17,44.0,Region 09,Month-to-month,Fiber,Yes,7.0,2,55.07,$407.30,Yes
+C102189,2023-12-09,40.0,Region 05,One year,No internet,Yes,12.0,3,15.0,$168.78,No
+C102190,2023-08-20,53.0,Region 04,Two year,Fiber,Yes,16.0,2,69.15,"$1,125.37",No
+C102191,2021-03-25,69.0,Region 09,Month-to-month,Fiber,Yes,45.0,0,69.47,"$3,258.18",Yes
+C102192,2022-07-09,32.0,Region 08,One year,Fiber,No,29.0,2,68.65,"$2,027.95",No
+C102193,2022-07-02,54.0,Region 03,Month-to-month,DSL,Yes,30.0,0,55.72,"$1,648.08",No
+C102194,2024-02-26,22.0,Region 15,One year,Fiber,No,10.0,1,79.66,$776.61,No
+C102195,2019-05-04,57.0,Region 01,One year,DSL,No,68.0,2,42.65,"$2,780.37",No
+C102196,2024-04-03,38.0,Region 07,Month-to-month,Fiber,Yes,8.0,9,54.64,$427.69,Yes
+C102197,2022-06-12,38.0,Region 04,Month-to-month,Fiber,Yes,30.0,2,56.04,"$1,760.93",No
+C102198,2022-11-10,53.0,Region 12,One year,DSL,No,25.0,2,40.73,"$1,104.00",No
+C102199,2019-03-18,,Region 01,Month-to-month,Fiber,No,69.0,3,68.87,"$4,987.48",No
+C102200,2022-10-30,41.0,Region 12,Month-to-month,DSL,No,26.0,0,35.19,$913.83,Yes
+C102201,2023-09-23,61.0,Region 14,One year,DSL,No,15.0,1,42.7,$603.01,No
+C102202,2024-02-29,24.0,Region 07,Month-to-month,DSL,No,10.0,1,46.4,$505.95,No
+C102203,2023-04-30,58.0,Region 15,Month-to-month,No internet,No,20.0,1,24.2,N/A,No
+C102204,2023-01-22,52.0,Region 17,Month-to-month,No internet,Yes,23.0,1,33.1,$861.64,No
+C102205,2021-01-05,56.0,Region 05,One year,DSL,Yes,47.0,2,60.35,"$2,859.55",No
+C102206,2022-05-24,25.0,Region 05,One year,Fiber,No,31.0,1,45.62,"$1,358.10",No
+C102207,2023-12-27,60.0,Region 09,Month-to-month,No internet,Yes,12.0,0,15.0,$181.32,No
+C102208,2022-05-17,61.0,Region 17,One year,DSL,Yes,31.0,1,53.36,"$1,557.08",No
+C102209,2022-09-10,39.0,Region 18,Month-to-month,DSL,No,27.0,0,56.32,"$1,318.85",Yes
+C102210,2021-11-26,47.0,Region 01,Month-to-month,DSL,Yes,37.0,2,45.07,"$1,693.13",No
+C102211,2023-06-22,35.0,Region 13,Month-to-month,Fiber,Yes,18.0,2,67.22,"$1,169.24",Yes
+C102212,2024-09-05,33.0,Region 15,Month-to-month,DSL,No,3.0,1,47.31,$149.21,No
+C102213,2023-05-16,43.0,Region 05,Month-to-month,DSL,No,19.0,5,42.16,$762.85,Yes
+C102214,2021-11-25,,Region 11,Month-to-month,Fiber,Yes,37.0,4,72.79,"$2,494.56",Yes
+C102215,2019-09-09,41.0,Region 10,Two year,DSL,No,63.0,2,35.36,"$2,376.61",No
+C102216,2021-01-17,52.0,Region 11,month-to-month,DSL,Yes,47.0,0,37.08,"$1,896.00",No
+C102217,2023-08-25,49.0,Region 13,One year,Fiber,No,16.0,2,75.23,"$1,144.33",Yes
+C102218,2022-09-20,64.0,Region 05,Month-to-month,DSL,Yes,27.0,3,46.13,"$1,241.48",No
+C102219,2020-09-17,41.0,Region 03,One year,Fiber,No,51.0,3,56.06,"$2,936.76",No
+C102220,2019-12-30,,Region 15,Month-to-month,DSL,No,60.0,2,30.39,"$1,752.10",No
+C102221,2022-06-26,56.0,Region 05,Month-to-month,Fiber,No,30.0,3,79.64,"$2,490.81",No
+C102222,2024-05-15,67.0,Region 07,month-to-month,DSL,Yes,7.0,2,49.55,$350.07,Yes
+C102223,2022-05-25,18.0,Region 08,One year,Fiber,Yes,31.0,2,55.64,"$1,699.80",No
+C102224,2021-07-20,45.0,Region 02,Month-to-month,Fiber,No,41.0,3,58.27,"$2,375.47",Yes
+C102225,2022-07-15,49.0,Region 15,Month-to-month,No internet,Yes,29.0,1,18.04,$579.82,No
+C102226,2023-09-28,37.0,Region 06,One year,Fiber,Yes,15.0,4,72.14,"$1,032.46",No
+C102227,2018-12-08,48.0,Region 07,One year,DSL,Yes,72.0,0,49.85,"$3,307.84",No
+C102228,2024-08-30,53.0,Region 12,One year,DSL,No,4.0,0,31.72,$115.40,No
+C102229,2023-05-20,53.0,Region 15,Two year,DSL,No,19.0,1,57.54,"$1,106.40",No
+C102230,2022-12-14,28.0,Region 09,Two year,Fiber,No,24.0,1,71.85,"$1,854.08",No
+C102231,2021-10-25,48.0,Region 08,Month-to-month,No internet,Yes,38.0,3,17.55,$649.65,No
+C102232,2023-06-06,81.0,Region 05,Two year,No internet,No,18.0,1,15.0,$259.45,No
+C102233,2023-02-17,24.0,Region 17,Two year,DSL,No,22.0,0,42.92,$948.72,No
+C102234,2022-04-01,32.0,Region 06,Month-to-month,DSL,Yes,33.0,1,50.73,"$1,738.51",No
+C102235,2023-05-13,60.0,Region 10,One year,Fiber,Yes,19.0,1,57.14,"$1,115.71",No
+C102236,2023-08-26,18.0,Region 17,Month-to-month,Fiber,Yes,16.0,3,71.45,"$1,226.33",No
+C102237,2024-01-20,47.0,Region 16,Month-to-month,DSL,Yes,11.0,1,48.97,$548.86,Yes
+C102238,2021-09-28,,Region 01,Month-to-month,Fiber,No,39.0,1,61.14,"$2,442.24",No
+C102239,2023-03-06,50.0,Region 17,Month-to-month,DSL,Yes,21.0,2,48.94,N/A,Yes
+C102240,2023-03-29,41.0,Region 18,Month-to-month,DSL,No,21.0,1,55.08,"$1,160.41",No
+C102241,2022-10-25,26.0,Region 13,Two year,Fiber,No,26.0,1,67.23,"$1,596.33",Yes
+C102242,2024-08-19,60.0,Region 05,Two year,Fiber,Yes,4.0,2,58.5,$239.46,No
+C102243,2021-01-26,40.0,Region 14,One year,DSL,No,47.0,1,43.0,"$2,071.16",No
+C102244,2020-06-05,67.0,Region 05,Month-to-month,No internet,No,54.0,1,15.0,$856.39,No
+C102245,2023-03-01,57.0,Region 03,Month-to-month,No internet,No,22.0,2,18.79,$396.70,No
+C102246,2023-12-26,34.0,Region 06,Two year,Fiber,Yes,12.0,2,76.38,$887.15,No
+C102247,2024-02-02,36.0,Region 05,One year,Fiber,No,10.0,0,57.39,$559.18,No
+C102248,2021-08-29,,Region 18,two year,DSL,Yes,40.0,0,62.87,"$2,488.47",No
+C102249,2023-02-17,55.0,Region 13,One year,DSL,Yes,22.0,1,35.19,$760.35,No
+C102250,2021-03-16,48.0,Region 01,Month-to-month,DSL,No,45.0,2,69.08,"$3,033.94",Yes
+C102251,2019-03-09,40.0,Region 03,One year,DSL,No,69.0,1,55.65,"$3,842.63",No
+C102252,2023-11-07,44.0,Region 01,One year,Fiber,No,13.0,4,65.11,$898.04,No
+C102253,2021-11-10,39.0,Region 09,One year,DSL,No,37.0,1,39.3,"$1,367.27",No
+C102254,2023-12-22,67.0,Region 04,Month-to-month,DSL,No,12.0,0,48.55,$528.88,Yes
+C102255,2018-12-18,42.0,Region 05,One year,No internet,Yes,72.0,4,15.0,"$1,096.31",No
+C102256,2021-04-09,43.0,Region 16,One year,Fiber,No,44.0,3,56.67,"$2,258.29",No
+C102257,2022-04-23,61.0,Region 12,Month-to-month,Fiber,Yes,32.0,0,79.14,"$2,551.95",No
+C102258,2024-08-27,20.0,Region 10,One year,DSL,No,4.0,0,43.75,$177.74,No
+C102259,2024-04-02,,Region 06,Month-to-month,DSL,No,8.0,0,45.77,$364.59,Yes
+C102260,2024-09-20,38.0,Region 05,Month-to-month,DSL,No,3.0,1,25.53,$78.91,No
+C102261,2023-01-22,82.0,Region 10,Month-to-month,Fiber,Yes,23.0,2,61.2,"$1,385.10",No
+C102262,2023-09-27,54.0,Region 13,Two year,Fiber,No,15.0,4,51.76,$744.02,Yes
+C102263,2022-10-29,32.0,Region 18,Two year,No internet,No,26.0,2,15.0,$390.36,No
+C102264,2023-05-26,54.0,Region 05,Month-to-month,No internet,Yes,19.0,2,15.0,$304.05,Yes
+C102265,2020-01-21,33.0,Region 17,Two year,DSL,Yes,59.0,3,36.7,"$2,384.83",No
+C102266,2022-04-14,43.0,Region 17,One year,No internet,No,32.0,0,32.56,"$1,068.77",No
+C102267,2022-06-22,46.0,Region 12,One year,Fiber,Yes,30.0,0,58.12,"$1,761.62",No
+C102268,2022-07-23,29.0,Region 16,Two year,No internet,No,29.0,2,21.22,$623.12,No
+C102269,2023-11-06,25.0,Region 05,Month-to-month,Fiber,Yes,13.0,3,72.45,$869.19,Yes
+C102270,2024-07-06,49.0,Region 15,One year,Fiber,No,5.0,1,75.77,$385.53,No
+C102271,2020-06-13,56.0,Region 06,Two year,Fiber,No,54.0,1,68.65,"$3,579.10",No
+C102272,2021-09-02,43.0,Region 08,One year,Fiber,Yes,40.0,5,52.59,"$2,104.10",Yes
+C102273,2021-03-25,38.0,Region 06,Month-to-month,No internet,Yes,45.0,0,29.46,"$1,360.96",No
+C102274,2022-02-09,36.0,Region 01,One year,No internet,Yes,34.0,0,20.99,$671.18,No
+C102275,2023-09-16,56.0,Region 15,Two year,DSL,Yes,15.0,0,53.43,$847.16,No
+C102276,2023-10-06,27.0,Region 01,Month-to-month,DSL,No,14.0,0,49.82,$707.30,No
+C102277,2024-02-22,,Region 17,One year,DSL,No,10.0,0,49.08,$463.20,Yes
+C102278,2024-05-24,61.0,Region 10,Month-to-month,DSL,No,7.0,3,45.22,$320.38,No
+C102279,2021-09-08,57.0,Region 17,Month-to-month,No internet,No,39.0,3,18.77,$775.57,No
+C102280,2023-10-17,54.0,Region 11,One year,No internet,Yes,14.0,3,15.0,$206.03,No
+C102281,2021-03-20,,Region 18,One year,Fiber,No,45.0,2,54.53,"$2,775.07",Yes
+C102282,2023-12-12,51.0,Region 18,One year,DSL,No,12.0,1,46.22,$545.10,No
+C102283,2022-06-17,,Region 08,Month-to-month,DSL,No,30.0,1,46.18,"$1,406.85",No
+C102284,2023-07-15,41.0,Region 13,One year,DSL,Yes,17.0,0,47.0,$752.87,No
+C102285,2023-04-12,38.0,Region 09,One year,No internet,No,20.0,3,23.32,$485.35,No
+C102286,2023-02-04,38.0,Region 13,Month-to-month,DSL,Yes,22.0,2,44.03,$989.91,Yes
+C102287,2021-11-07,22.0,Region 04,Month-to-month,No internet,No,37.0,1,15.0,$492.76,No
+C102288,2023-12-10,50.0,Region 15,Month-to-month,DSL,No,12.0,2,36.58,$430.01,Yes
+C102289,2023-07-22,30.0,Region 11,Two year,DSL,Yes,17.0,0,45.82,$821.10,No
+C102290,2022-03-12,58.0,Region 05,one year,Fiber,No,33.0,1,60.37,"$2,088.52",No
+C102291,2022-05-02,40.0,Region 18,Month-to-month,No internet,Yes,32.0,2,15.0,$431.94,Yes
+C102292,2022-02-11,53.0,Region 02,Month-to-month,Fiber,Yes,34.0,3,62.01,"$1,973.01",Yes
+C102293,2021-07-22,73.0,Region 14,Two year,DSL,No,41.0,2,46.43,"$1,873.39",No
+C102294,2022-10-22,49.0,Region 04,One year,Fiber,Yes,26.0,0,56.34,"$1,546.35",No
+C102295,2022-12-29,34.0,Region 15,Month-to-month,Fiber,Yes,24.0,3,69.87,"$1,634.02",Yes
+C102296,2023-01-03,18.0,Region 14,Month-to-month,Fiber,Yes,23.0,4,80.16,"$1,819.65",Yes
+C102297,2023-12-15,52.0,Region 17,Month-to-month,Fiber,Yes,12.0,1,63.36,$686.59,Yes
+C102298,2020-09-01,59.0,Region 15,One year,No internet,Yes,52.0,1,28.4,"$1,393.51",No
+C102299,2020-09-11,18.0,Region 08,Two year,DSL,Yes,51.0,2,49.86,"$2,622.36",No
+C102300,2023-12-25,46.0,Region 07,Month-to-month,Fiber,Yes,12.0,2,59.2,$752.70,Yes
+C102301,2024-08-06,41.0,Region 05,One year,No internet,No,4.0,2,37.04,$147.78,Yes
+C102302,2021-06-09,47.0,Region 01,Two year,Fiber,Yes,42.0,2,64.75,N/A,No
+C102303,2024-01-24,32.0,Region 07,Two year,DSL,No,11.0,2,45.33,$513.72,No
+C102304,2023-02-18,24.0,Region 05,Two year,DSL,Yes,22.0,0,45.36,"$1,051.76",No
+C102305,2023-12-19,37.0,Region 09,One year,Fiber,No,12.0,2,66.91,$828.25,No
+C102306,2024-11-11,22.0,Region 04,One year,No internet,No,1.0,2,23.83,$22.24,No
+C102307,2024-07-09,,Region 07,One year,DSL,No,5.0,0,49.29,$250.16,No
+C102308,2023-02-27,26.0,Region 13,Month-to-month,DSL,Yes,22.0,1,44.86,"$1,063.18",No
+C102309,2024-02-25,29.0,Region 03,One year,DSL,Yes,10.0,0,42.34,$423.07,No
+C102310,2021-02-15,78.0,Region 12,Month-to-month,Fiber,No,46.0,1,76.08,"$3,733.07",No
+C102311,2022-12-09,34.0,Region 10,Two year,Fiber,Yes,24.0,1,65.93,"$1,588.98",Yes
+C102312,2021-01-07,18.0,Region 08,One year,DSL,No,47.0,2,35.17,"$1,627.54",No
+C102313,2024-10-02,27.0,Region 18,Month-to-month,Fiber,Yes,2.0,1,64.17,$116.63,No
+C102314,2022-12-03,18.0,Region 13,One year,Fiber,No,24.0,2,69.11,"$1,726.48",No
+C102315,2024-03-25,,Region 06,one year,DSL,No,9.0,3,48.22,$376.97,No
+C102316,2022-08-20,,Region 10,One year,Fiber,Yes,28.0,1,61.65,"$1,718.19",Yes
+C102317,2022-01-04,31.0,Region 12,One year,DSL,No,35.0,2,43.57,"$1,525.65",No
+C102318,2020-09-19,48.0,Region 02,Month-to-month,DSL,Yes,51.0,1,35.91,"$1,741.49",No
+C102319,2024-01-30,,Region 12,Month-to-month,DSL,No,11.0,0,47.21,$519.33,No
+C102320,2024-05-27,57.0,Region 11,Month-to-month,Fiber,Yes,7.0,0,70.1,N/A,No
+C102321,2022-05-08,49.0,Region 02,Month-to-month,Fiber,Yes,31.0,2,80.3,"$2,476.36",No
+C102322,2023-05-24,62.0,Region 12,Month-to-month,Fiber,No,19.0,1,58.86,"$1,032.48",No
+C102323,2023-08-19,,Region 01,One year,DSL,No,16.0,1,47.17,$759.10,No
+C102324,2023-04-05,45.0,Region 15,Month-to-month,Fiber,Yes,20.0,3,65.66,"$1,337.61",No
+C102325,2023-08-29,51.0,Region 15,One year,No internet,No,16.0,1,15.0,$240.82,No
+C102326,2023-08-03,18.0,Region 16,month-to-month,Fiber,No,16.0,0,75.64,"$1,246.01",No
+C102327,2021-03-08,59.0,Region 04,Two year,DSL,Yes,45.0,0,54.1,"$2,191.88",No
+C102328,2020-07-28,59.0,Region 12,Month-to-month,DSL,Yes,53.0,0,48.95,"$2,694.06",No
+C102329,2024-03-29,42.0,Region 14,One year,Fiber,Yes,9.0,2,68.03,$592.92,No
+C102330,2018-12-09,61.0,Region 12,Month-to-month,Fiber,Yes,72.0,0,63.54,"$4,578.61",No
+C102331,2024-07-11,78.0,Region 15,One year,DSL,Yes,5.0,1,47.88,$226.58,Yes
+C102332,2021-12-21,68.0,Region 18,Two year,DSL,Yes,36.0,1,46.83,"$1,621.64",No
+C102333,2024-10-28,47.0,Region 06,One year,Fiber,No,2.0,4,67.19,$128.35,No
+C102334,2023-06-09,43.0,Region 17,Month-to-month,DSL,Yes,18.0,0,37.71,$654.80,No
+C102335,2023-07-09,50.0,Region 13,One year,Fiber,Yes,17.0,0,49.4,$925.92,No
+C102336,2023-07-09,22.0,Region 04,Month-to-month,Fiber,Yes,17.0,1,51.16,$982.08,Yes
+C102337,2024-09-02,38.0,Region 17,Month-to-month,DSL,Yes,3.0,1,52.57,$164.96,No
+C102338,2023-01-02,43.0,Region 02,One year,DSL,No,23.0,2,60.02,"$1,377.49",No
+C102339,2022-12-15,34.0,Region 03,One year,No internet,No,24.0,0,29.01,$717.01,No
+C102340,2022-09-03,53.0,Region 07,Month-to-month,DSL,No,27.0,1,44.88,"$1,260.50",No
+C102341,2021-11-07,24.0,Region 12,Two year,DSL,No,37.0,0,35.08,"$1,357.93",No
+C102342,2023-07-19,52.0,Region 09,Two year,Fiber,Yes,17.0,3,66.23,"$1,173.08",No
+C102343,2023-07-27,26.0,Region 14,One year,DSL,Yes,17.0,0,39.27,$655.30,No
+C102344,2022-06-08,61.0,Region 13,One year,Fiber,No,30.0,0,67.56,"$2,035.74",No
+C102345,2022-11-07,40.0,Region 12,One year,Fiber,Yes,25.0,0,65.77,"$1,515.14",No
+C102346,2023-06-24,35.0,Region 03,Month-to-month,Fiber,Yes,18.0,0,54.94,$971.69,Yes
+C102347,2022-02-25,45.0,Region 01,Month-to-month,DSL,Yes,34.0,1,51.17,"$1,716.55",No
+C102348,2021-05-13,61.0,Region 10,Month-to-month,No internet,Yes,43.0,1,24.97,"$1,020.04",No
+C102349,2022-05-24,37.0,Region 05,Month-to-month,Fiber,Yes,31.0,2,72.56,N/A,Yes
+C102350,2023-05-11,54.0,Region 10,Month-to-month,Fiber,Yes,19.0,2,65.83,"$1,213.40",No
+C102351,2022-03-19,48.0,Region 01,Month-to-month,Fiber,Yes,33.0,1,61.26,"$1,943.74",No
+C102352,2023-01-03,23.0,Region 11,Month-to-month,DSL,Yes,23.0,1,54.25,"$1,187.18",No
+C102353,2022-12-03,50.0,Region 02,Two year,Fiber,No,24.0,4,65.46,"$1,531.89",No
+C102354,2024-02-07,39.0,Region 08,Two year,Fiber,Yes,10.0,2,71.26,$688.92,Yes
+C102355,2024-07-20,52.0,Region 13,Month-to-month,No internet,Yes,5.0,0,19.57,$101.41,No
+C102356,2018-12-22,61.0,Region 13,Two year,Fiber,No,72.0,1,56.47,"$4,111.23",No
+C102357,2021-04-18,33.0,Region 05,Two year,No internet,Yes,44.0,2,16.77,$725.35,No
+C102358,2023-11-11,,Region 18,Month-to-month,DSL,No,13.0,1,34.6,$443.48,Yes
+C102359,2023-02-08,,Region 10,Two year,Fiber,Yes,22.0,2,57.67,"$1,282.14",No
+C102360,2020-06-04,38.0,Region 09,Month-to-month,DSL,Yes,54.0,0,41.56,"$2,180.18",No
+C102361,2023-05-07,55.0,Region 08,One year,No internet,Yes,19.0,1,15.07,$274.86,No
+C102362,2019-01-13,25.0,Region 02,Two year,Fiber,Yes,71.0,2,83.07,"$5,640.19",No
+C102363,2022-08-13,51.0,Region 01,Month-to-month,No internet,Yes,28.0,0,15.0,$422.33,No
+C102364,2023-11-11,37.0,Region 08,two year,DSL,Yes,13.0,0,41.79,$523.31,No
+C102365,2024-01-25,46.0,Region 07,Month-to-month,No internet,No,11.0,1,23.24,$273.96,Yes
+C102366,2022-08-27,36.0,Region 11,Month-to-month,DSL,No,28.0,3,61.34,"$1,854.95",No
+C102367,2020-05-15,27.0,Region 12,Two year,No internet,Yes,55.0,1,20.53,"$1,082.12",No
+C102368,2024-05-20,43.0,Region 18,Month-to-month,Fiber,Yes,7.0,4,69.62,$472.84,Yes
+C102369,2022-05-29,49.0,Region 11,Month-to-month,DSL,Yes,31.0,1,43.17,"$1,377.55",No
+C102370,2024-08-02,57.0,Region 01,Month-to-month,Fiber,Yes,4.0,3,57.71,$217.35,Yes
+C102371,2020-01-18,58.0,Region 13,Month-to-month,DSL,Yes,59.0,1,39.94,"$2,611.77",No
+C102372,2021-11-21,39.0,Region 13,Month-to-month,No internet,No,37.0,2,27.25,"$1,087.96",No
+C102373,2024-06-16,52.0,Region 04,Two year,No internet,No,6.0,1,19.14,$112.42,No
+C102374,2022-09-24,80.0,Region 18,Month-to-month,DSL,No,27.0,1,45.23,"$1,198.08",Yes
+C102375,2023-06-29,39.0,Region 06,Month-to-month,Fiber,No,18.0,2,64.77,"$1,173.10",Yes
+C102376,2019-12-18,72.0,Region 09,One year,No internet,No,60.0,2,30.04,"$1,876.70",No
+C102377,2023-03-31,18.0,Region 05,Month-to-month,Fiber,No,21.0,5,77.67,N/A,Yes
+C102378,2024-03-24,61.0,Region 17,Month-to-month,Fiber,Yes,9.0,4,65.38,$616.95,Yes
+C102379,2023-04-01,44.0,Region 13,Month-to-month,Fiber,No,21.0,3,61.05,"$1,279.52",No
+C102380,2024-11-27,51.0,Region 16,One year,DSL,Yes,1.0,0,41.93,$40.67,Yes
+C102381,2023-12-20,21.0,Region 12,Month-to-month,DSL,Yes,12.0,2,33.34,$410.98,No
+C102382,2023-02-22,54.0,Region 11,Month-to-month,No internet,No,22.0,1,17.69,$395.63,No
+C102383,2021-05-16,42.0,Region 16,Month-to-month,Fiber,Yes,43.0,2,69.72,"$2,813.55",No
+C102384,2021-01-24,45.0,Region 11,Month-to-month,DSL,No,47.0,1,49.48,"$2,418.74",No
+C102385,2021-08-24,35.0,Region 08,Two year,Fiber,No,40.0,1,60.4,"$2,317.63",Yes
+C102386,2022-07-14,19.0,Region 18,Month-to-month,Fiber,No,29.0,0,64.87,"$1,878.61",No
+C102387,2022-06-17,25.0,Region 13,Month-to-month,Fiber,Yes,30.0,1,61.78,N/A,No
+C102388,2022-11-08,44.0,Region 07,Month-to-month,Fiber,No,25.0,2,65.33,"$1,631.34",Yes
+C102389,2023-02-12,,Region 06,Two year,No internet,No,22.0,2,27.99,$585.39,No
+C102390,2024-01-08,52.0,Region 04,Two year,Fiber,Yes,11.0,3,67.11,$743.23,No
+C102391,2023-06-04,34.0,Region 09,Month-to-month,Fiber,No,18.0,3,59.14,"$1,021.51",Yes
+C102392,2023-09-11,34.0,Region 02,Month-to-month,DSL,No,15.0,0,41.82,$622.96,No
+C102393,2023-07-26,66.0,Region 13,Two year,DSL,Yes,17.0,1,39.53,$626.86,No
+C102394,2023-02-20,58.0,Region 01,Two year,DSL,Yes,22.0,0,45.94,"$1,053.18",No
+C102395,2021-10-06,63.0,Region 12,Two year,No internet,Yes,38.0,1,17.36,$606.21,No
+C102396,2023-10-07,58.0,Region 10,One year,Fiber,Yes,14.0,2,54.39,$660.36,No
+C102397,2024-08-14,42.0,Region 18,Two year,DSL,No,4.0,2,40.26,$164.34,No
+C102398,2022-10-04,57.0,Region 18,Two year,Fiber,Yes,26.0,1,70.53,"$1,751.50",No
+C102399,2021-10-28,26.0,Region 03,One year,No internet,Yes,38.0,0,15.0,$619.18,No

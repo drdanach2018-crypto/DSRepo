@@ -1,0 +1,16 @@
+# Runtime dependencies. Model files depend on the scikit-learn version, so it is pinned tightly.
+streamlit>=1.69,<2
+pandas>=3.0,<4
+numpy>=2.3,<3
+scipy>=1.17,<2
+scikit-learn~=1.10.0
+statsmodels>=0.15,<0.16
+shap>=0.54,<0.55
+plotly>=7.0,<8
+matplotlib>=3.10,<4
+joblib>=1.5,<2
+reportlab>=5.0,<6
+openpyxl>=3.1,<4
+pyarrow>=22
+Jinja2>=3.1,<4
+Pillow>=11

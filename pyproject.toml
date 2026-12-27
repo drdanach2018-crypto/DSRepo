@@ -1,0 +1,17 @@
+[project]
+name = "autods"
+description = "Intelligent, dataset-independent automated data science platform"
+requires-python = ">=3.12"
+dynamic = ["version"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501", "RUF001", "RUF002", "RUF003"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
