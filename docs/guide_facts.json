@@ -1,0 +1,86 @@
+{
+  "rows": 2400,
+  "columns": 12,
+  "best": "Logistic regression",
+  "cv": 0.7962616829194025,
+  "test": 0.8088791208791208,
+  "interval": [
+    0.7692474860913825,
+    0.8473915173043507
+  ],
+  "baseline": 0.5,
+  "metrics": {
+    "accuracy": 0.7854166666666667,
+    "balanced_accuracy": 0.6787912087912088,
+    "f1_macro": 0.6953395078845692,
+    "precision_macro": 0.7337710853760167,
+    "recall_macro": 0.6787912087912088,
+    "mcc": 0.408882452227096,
+    "precision": 0.651685393258427,
+    "recall": 0.4461538461538462,
+    "f1": 0.5296803652968036,
+    "roc_auc": 0.8088791208791208,
+    "average_precision": 0.5952680921034192,
+    "log_loss": 0.4570314383299797
+  },
+  "test_rows": 480,
+  "leaderboard": [
+    {
+      "model": "Logistic regression",
+      "cv_score": 0.7962616829194025,
+      "train_score": 0.8070634846305553
+    },
+    {
+      "model": "Support vector machine",
+      "cv_score": 0.7920431378860231,
+      "train_score": 0.8072992137573121
+    },
+    {
+      "model": "Extra trees",
+      "cv_score": 0.7785964092268509,
+      "train_score": 0.8414196491103443
+    },
+    {
+      "model": "Random forest",
+      "cv_score": 0.759211475790992,
+      "train_score": 0.9955842708377377
+    },
+    {
+      "model": "Gradient boosting",
+      "cv_score": 0.7473023072917478,
+      "train_score": 0.9902837823869515
+    },
+    {
+      "model": "K-nearest neighbours",
+      "cv_score": 0.7283104231868398,
+      "train_score": 0.8024625844508831
+    }
+  ],
+  "importance": [
+    "contract",
+    "support_calls",
+    "signup_date"
+  ],
+  "new_rows": 400,
+  "new_yes": 66,
+  "labelled_auc": 0.7701466781708369,
+  "labelled_accuracy": 0.815,
+  "drift_message": "2 of 10 features changed strongly. Retrain before relying on new predictions.",
+  "drift_top": [
+    {
+      "feature": "monthly_charges",
+      "psi": 1.231503426578687,
+      "drift": "major"
+    },
+    {
+      "feature": "contract",
+      "psi": 0.42357361373669905,
+      "drift": "major"
+    },
+    {
+      "feature": "(model predictions)",
+      "psi": 0.18622440438720075,
+      "drift": "moderate"
+    }
+  ]
+}

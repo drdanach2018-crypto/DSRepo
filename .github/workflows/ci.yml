@@ -54,3 +54,20 @@ jobs:
           name: sample-results-py${{ matrix.python-version }}
           path: results/
           if-no-files-found: ignore
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the image
+        run: docker build -t autods .
+      - name: Start it and check that it is healthy
+        run: |
+          docker run -d --name autods -p 8501:8501 autods
+          for attempt in $(seq 30); do
+            if curl -fs http://localhost:8501/_stcore/health; then exit 0; fi
+            sleep 1
+          done
+          docker logs autods
+          exit 1
